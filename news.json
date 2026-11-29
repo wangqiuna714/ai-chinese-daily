@@ -1,88 +1,77 @@
 {
-  "updated_at": "2026-11-28T16:01:54.485030+08:00",
-  "daily_summary_zh": "今日共采集 14 条近 10 天资讯。赛道分布：AI Agent 5 条；行业与研究 5 条；AI Coding 2 条；端侧 AI 与硬件 2 条。优先浏览：Unkernel：真正的 Linux 内核，编译为 WebAssembly；雅达利自制软件奖取消；Google 的 DeepCrossAttention 实现可比模型质量的速度提高了 3 倍。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
+  "updated_at": "2026-11-29T15:41:02.560120+08:00",
+  "daily_summary_zh": "今日共采集 13 条近 10 天资讯。赛道分布：AI Agent 5 条；行业与研究 5 条；端侧 AI 与硬件 2 条；AI Coding 1 条。优先浏览：在浮点运算的领域超越浮点运算：Posit 算术 [pdf]；《拉斐姆季刊》最新消息；Show HN：运行未修改的Armbian镜像的RK3588 QEMU模拟器。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
   "takeaways_zh": [
     "今日采集较多的方向：AI Agent（5 条）。",
     "今日采集较多的方向：行业与研究（5 条）。",
-    "今日采集较多的方向：AI Coding（2 条）。"
+    "今日采集较多的方向：端侧 AI 与硬件（2 条）。"
   ],
   "news": [
     {
-      "title_en": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "title_zh": "Unkernel：真正的 Linux 内核，编译为 WebAssembly",
-      "summary_zh": "文章网址：https://unkernel.dev 评论网址：https://news.ycombinator.com/item?id=50674218 积分：191 # 评论：29",
+      "title_en": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "title_zh": "在浮点运算的领域超越浮点运算：Posit 算术 [pdf]",
+      "summary_zh": "文章网址： http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf 评论网址： https://news.ycombinator.com/item?id=50685334 点赞数：25 评论数：5",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://unkernel.dev",
+      "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-11-28T11:19:20+08:00"
+      "published_at": "2026-11-29T13:43:28+08:00"
     },
     {
-      "title_en": "Atari Homebrew Awards Cancelled",
-      "title_zh": "雅达利自制软件奖取消",
-      "summary_zh": "文章网址：https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/ 评论网址：https://news.ycombinator.com/item?id=50673688 积分：178 # 评论：177",
+      "title_en": "An Update from Lapham's Quarterly",
+      "title_zh": "《拉斐姆季刊》最新消息",
+      "summary_zh": "文章网址：https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next评论网址：https://news.ycombinator.com/item?id=50685172积分：26 # 评论数：0",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
+      "url": "https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-11-28T10:03:25+08:00"
+      "published_at": "2026-11-29T13:08:56+08:00"
     },
     {
-      "title_en": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "title_zh": "Google 的 DeepCrossAttention 实现可比模型质量的速度提高了 3 倍",
-      "summary_zh": "文章网址：https://research.google/blog/supercharging-transformer-residual-connections/ 评论网址：https://news.ycombinator.com/item?id=50672565 积分：325 # 评论：134",
+      "title_en": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+      "title_zh": "Show HN：运行未修改的Armbian镜像的RK3588 QEMU模拟器",
+      "summary_zh": "文章网址：https://github.com/petabyt/clanker-rkqemu评论网址：https://news.ycombinator.com/item?id=50685105积分：21 #评论：5",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "url": "https://github.com/petabyt/clanker-rkqemu",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-11-28T07:06:29+08:00"
+      "published_at": "2026-11-29T12:52:21+08:00"
     },
     {
-      "title_en": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
-      "title_zh": "Tabernetes：一个 Kubernetes 集群，其节点是浏览器选项卡",
-      "summary_zh": "文章网址：https://tabernet.es/ 评论网址：https://news.ycombinator.com/item?id=50672521 积分：99 # 评论：33",
+      "title_en": "Hacker Laws",
+      "title_zh": "黑客定律",
+      "summary_zh": "文章网址：https://github.com/dwmkerr/hacker-laws评论网址：https://news.ycombinator.com/item?id=50684792积分：19 #评论：2",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://tabernet.es/",
+      "url": "https://github.com/dwmkerr/hacker-laws",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-11-28T07:00:30+08:00"
+      "published_at": "2026-11-29T11:42:13+08:00"
     },
     {
-      "title_en": "9/UX: a Macintosh-inspired desktop for 9front",
-      "title_zh": "9/UX：受 Macintosh 启发的 9front 桌面",
-      "summary_zh": "文章网址：https://progrium.github.io/9ux/ 评论网址：https://news.ycombinator.com/item?id=50672008 积分：116 # 评论：27",
+      "title_en": "Attention Kmart shoppers – music played over the store PA",
+      "title_zh": "Kmart顾客请注意——店内广播播放音乐",
+      "summary_zh": "文章网址：https://www.attentionshoppers.net/评论网址：https://news.ycombinator.com/item?id=50684400积分：214 # 评论数：59",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://progrium.github.io/9ux/",
+      "url": "https://www.attentionshoppers.net/",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-11-28T05:48:14+08:00"
+      "published_at": "2026-11-29T10:24:23+08:00"
     },
     {
-      "title_en": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
-      "title_zh": "SessionGraph：在一张交互式图表中可视化所有编码代理会话",
-      "summary_zh": "文章网址：https://sessiongraph.ai/ 评论网址：https://news.ycombinator.com/item?id=50671651 积分：47 # 评论：23",
+      "title_en": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "title_zh": "Show HN：Venndetta，关于现实世界数据的每日文氏图谜题",
+      "summary_zh": "HN，大家好！我制作了一个小型的每日益智/智力/现实世界知识游戏，您需要拖动文恩图来匹配数据。这是对您对现实世界统计数据和数据的直觉的考验！请查看：https://trost.co/venndetta/ 每个谜题都来自已发布的来源（皮尤、盖洛普、疾控中心、TRAC等），链接会在您回答后显示。重叠部分必须来自真实的交叉表或计数。结构得分40分（其中c",
       "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://sessiongraph.ai/",
+      "url": "https://trost.co/venndetta/",
       "source": "Hacker News",
       "source_type": "community",
       "category": "AI Agent",
-      "published_at": "2026-11-28T05:07:34+08:00"
-    },
-    {
-      "title_en": "Prospero: Bloat-free, native AI coding harness with ImGui",
-      "title_zh": "Prospero：使用 ImGui 的无膨胀原生 AI 编码工具",
-      "summary_zh": "文章网址：https://github.com/skeeto/prospero 评论网址：https://news.ycombinator.com/item?id=50671275 积分：56 # 评论：21",
-      "why_it_matters": "关注它对开发效率、代码质量、测试能力和软件开发流程的实际影响。",
-      "url": "https://github.com/skeeto/prospero",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "AI Coding",
-      "published_at": "2026-11-28T04:23:14+08:00"
+      "published_at": "2026-11-29T05:47:13+08:00"
     },
     {
       "title_en": "Nvidia hits pause on chip shipments to Southeast Asia",
