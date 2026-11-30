@@ -1,77 +1,88 @@
 {
-  "updated_at": "2026-11-29T15:41:02.560120+08:00",
-  "daily_summary_zh": "今日共采集 13 条近 10 天资讯。赛道分布：AI Agent 5 条；行业与研究 5 条；端侧 AI 与硬件 2 条；AI Coding 1 条。优先浏览：在浮点运算的领域超越浮点运算：Posit 算术 [pdf]；《拉斐姆季刊》最新消息；Show HN：运行未修改的Armbian镜像的RK3588 QEMU模拟器。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
+  "updated_at": "2026-11-30T16:40:38.986901+08:00",
+  "daily_summary_zh": "今日共采集 15 条近 10 天资讯。赛道分布：AI Agent 5 条；行业与研究 5 条；端侧 AI 与硬件 4 条；AI Coding 1 条。优先浏览：Symbolics XL-1200 Lisp 机器的模拟器；数独的隐藏规则；查理·芒格哈佛毕业典礼演讲的教训。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
   "takeaways_zh": [
     "今日采集较多的方向：AI Agent（5 条）。",
     "今日采集较多的方向：行业与研究（5 条）。",
-    "今日采集较多的方向：端侧 AI 与硬件（2 条）。"
+    "今日采集较多的方向：端侧 AI 与硬件（4 条）。"
   ],
   "news": [
     {
-      "title_en": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-      "title_zh": "在浮点运算的领域超越浮点运算：Posit 算术 [pdf]",
-      "summary_zh": "文章网址： http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf 评论网址： https://news.ycombinator.com/item?id=50685334 点赞数：25 评论数：5",
+      "title_en": "Emulator for Symbolics XL-1200 Lisp machine",
+      "title_zh": "Symbolics XL-1200 Lisp 机器的模拟器",
+      "summary_zh": "文章网址：https://unya.github.io/xl1200-emu/ 评论网址：https://news.ycombinator.com/item?id=50695689 积分：24 # 评论：3",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "url": "https://unya.github.io/xl1200-emu/",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-11-29T13:43:28+08:00"
+      "published_at": "2026-11-30T12:17:15+08:00"
     },
     {
-      "title_en": "An Update from Lapham's Quarterly",
-      "title_zh": "《拉斐姆季刊》最新消息",
-      "summary_zh": "文章网址：https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next评论网址：https://news.ycombinator.com/item?id=50685172积分：26 # 评论数：0",
+      "title_en": "Sudoku's Hidden Rule",
+      "title_zh": "数独的隐藏规则",
+      "summary_zh": "文章网址：https://cyrusjavan.com/posts/solving-with-uniqueness/ 评论网址：https://news.ycombinator.com/item?id=50695539 ​​积分：177 # 评论：73",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next",
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-11-29T13:08:56+08:00"
+      "published_at": "2026-11-30T11:49:48+08:00"
     },
     {
-      "title_en": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
-      "title_zh": "Show HN：运行未修改的Armbian镜像的RK3588 QEMU模拟器",
-      "summary_zh": "文章网址：https://github.com/petabyt/clanker-rkqemu评论网址：https://news.ycombinator.com/item?id=50685105积分：21 #评论：5",
+      "title_en": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+      "title_zh": "查理·芒格哈佛毕业典礼演讲的教训",
+      "summary_zh": "文章网址：https://www.umr.io/blog/charlie-munger-harvard-speech 评论网址：https://news.ycombinator.com/item?id=50694650 积分：74 # 评论：17",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://github.com/petabyt/clanker-rkqemu",
+      "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-11-29T12:52:21+08:00"
+      "published_at": "2026-11-30T09:40:11+08:00"
     },
     {
-      "title_en": "Hacker Laws",
-      "title_zh": "黑客定律",
-      "summary_zh": "文章网址：https://github.com/dwmkerr/hacker-laws评论网址：https://news.ycombinator.com/item?id=50684792积分：19 #评论：2",
+      "title_en": "Looped Models are Fast Multi-Token Predictors",
+      "title_zh": "循环模型是快速的多标记预测器",
+      "summary_zh": "文章网址：https://arxiv.org/abs/2611.33896 评论网址：https://news.ycombinator.com/item?id=50694426 积分：93 # 评论：15",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://github.com/dwmkerr/hacker-laws",
+      "url": "https://arxiv.org/abs/2611.33896",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-11-29T11:42:13+08:00"
+      "published_at": "2026-11-30T09:08:47+08:00"
     },
     {
-      "title_en": "Attention Kmart shoppers – music played over the store PA",
-      "title_zh": "Kmart顾客请注意——店内广播播放音乐",
-      "summary_zh": "文章网址：https://www.attentionshoppers.net/评论网址：https://news.ycombinator.com/item?id=50684400积分：214 # 评论数：59",
+      "title_en": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "title_zh": "据报道 Nvidia 第四季度游戏 GPU 供应量再削减 20-30%",
+      "summary_zh": "文章网址：https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4 评论网址：https://news.ycombinator.com/item?id=50694304 积分：169 # 评论：96",
+      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
+      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "端侧 AI 与硬件",
+      "published_at": "2026-11-30T08:53:27+08:00"
+    },
+    {
+      "title_en": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "title_zh": "Ozempic 间接提高生育能力，导致意外怀孕",
+      "summary_zh": "文章网址：https://health.clevelandclinic.org/ozempic-babies 评论网址：https://news.ycombinator.com/item?id=50693701 积分：190 # 评论：143",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://www.attentionshoppers.net/",
+      "url": "https://health.clevelandclinic.org/ozempic-babies",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-11-29T10:24:23+08:00"
+      "published_at": "2026-11-30T07:42:42+08:00"
     },
     {
-      "title_en": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-      "title_zh": "Show HN：Venndetta，关于现实世界数据的每日文氏图谜题",
-      "summary_zh": "HN，大家好！我制作了一个小型的每日益智/智力/现实世界知识游戏，您需要拖动文恩图来匹配数据。这是对您对现实世界统计数据和数据的直觉的考验！请查看：https://trost.co/venndetta/ 每个谜题都来自已发布的来源（皮尤、盖洛普、疾控中心、TRAC等），链接会在您回答后显示。重叠部分必须来自真实的交叉表或计数。结构得分40分（其中c",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://trost.co/venndetta/",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "AI Agent",
-      "published_at": "2026-11-29T05:47:13+08:00"
+      "title_en": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "title_zh": "从智能隐形眼镜到智能绷带，科技离人体越来越近",
+      "summary_zh": "两家初创公司正在探索可穿戴技术的下一个前沿领域，将电子产品直接带入人眼和皮肤。",
+      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "source": "TechCrunch AI",
+      "source_type": "media",
+      "category": "端侧 AI 与硬件",
+      "published_at": "2026-11-30T05:54:57+08:00"
     },
     {
       "title_en": "Nvidia hits pause on chip shipments to Southeast Asia",
@@ -149,6 +160,17 @@
       "source_type": "media",
       "category": "AI Agent",
       "published_at": "2026-11-25T22:12:33+08:00"
+    },
+    {
+      "title_en": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
+      "title_zh": "据报道，亚马逊和 Meta 正在谈判解除对人工智能代理 Muse 的封锁",
+      "summary_zh": "亚马逊和 Meta 正在讨论一项可能的交易，该交易将结束 Muse 长达两个月的封锁。",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
+      "source": "TechCrunch AI",
+      "source_type": "media",
+      "category": "AI Agent",
+      "published_at": "2026-11-25T22:10:18+08:00"
     }
   ],
   "source_count": 12,
