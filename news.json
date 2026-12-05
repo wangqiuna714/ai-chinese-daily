@@ -1,17 +1,116 @@
 {
-  "updated_at": "2026-12-04T09:12:53.423111+08:00",
-  "daily_summary_zh": "今日共采集 25 条近 10 天资讯。赛道分布：AI Agent 5 条；多模态与视频生成 5 条；端侧 AI 与硬件 5 条；行业与研究 5 条；AI Coding 3 条。优先浏览：Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate；The post-quantum right answers for December 2026；Personal Finance in Claude。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
+  "updated_at": "2026-12-05T16:00:35.676482+08:00",
+  "daily_summary_zh": "今日共采集 23 条近 10 天资讯。赛道分布：AI Agent 5 条；端侧 AI 与硬件 5 条；行业与研究 5 条；AI Coding 3 条；AI 具身智能 3 条。优先浏览：在新的 SEC 文件中，随着黄的调查继续进行，英伟达指责自己的老板；据报道 OpenAI 年化收入徘徊在 $50B；关于加密人工智能末日的谣言不断出现。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
   "takeaways_zh": [
     "今日采集较多的方向：AI Agent（5 条）。",
-    "今日采集较多的方向：多模态与视频生成（5 条）。",
-    "今日采集较多的方向：端侧 AI 与硬件（5 条）。"
+    "今日采集较多的方向：端侧 AI 与硬件（5 条）。",
+    "今日采集较多的方向：行业与研究（5 条）。"
   ],
   "news": [
     {
+      "title_en": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "title_zh": "在新的 SEC 文件中，随着黄的调查继续进行，英伟达指责自己的老板",
+      "summary_zh": "在解释季度报告为何迟到时，该公司指出了“高层基调”的问题。",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch AI",
+      "source_type": "media",
+      "category": "行业与研究",
+      "published_at": "2026-12-05T09:29:08+08:00"
+    },
+    {
+      "title_en": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "title_zh": "据报道 OpenAI 年化收入徘徊在 $50B",
+      "summary_zh": "据报道，该季度收入停滞不前，但该公司表示，其两款新的前沿模型也存在计费问题，广告收入可能正在改善。",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch AI",
+      "source_type": "media",
+      "category": "行业与研究",
+      "published_at": "2026-12-05T08:14:47+08:00"
+    },
+    {
+      "title_en": "Rumors of the encryption AI apocalypse keep coming",
+      "title_zh": "关于加密人工智能末日的谣言不断出现",
+      "summary_zh": "警告已经变得可怕。 “不要忽视这一点。不要低估它，”Cloudflare 首席执行官 Matthew Prince 在 X 上写道。“听说……[比特币]可能已经结束了，”一篇流行的 X 帖子写道。一些世界上最强大的科技公司宣称，“尽快”需要更先进的加密标准。谣言[…]",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "source": "The Verge AI",
+      "source_type": "media",
+      "category": "行业与研究",
+      "published_at": "2026-12-05T06:09:09+08:00"
+    },
+    {
+      "title_en": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "title_zh": "台积电为亚利桑那州工厂增资 100B 美元，因为每个人都渴望芯片",
+      "summary_zh": "你想要筹码吗？台积电将再投资 1000 亿美元建设位于亚利桑那州的新芯片工厂。",
+      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source": "TechCrunch AI",
+      "source_type": "media",
+      "category": "端侧 AI 与硬件",
+      "published_at": "2026-12-05T06:07:35+08:00"
+    },
+    {
+      "title_en": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "title_zh": "阿波罗研究公司高管表示，OpenAI 正在限制其独立评估人员",
+      "summary_zh": "OpenAI 在其实验室中托管独立评估员的试点已经遭到投诉。",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch AI",
+      "source_type": "media",
+      "category": "行业与研究",
+      "published_at": "2026-12-05T05:02:42+08:00"
+    },
+    {
+      "title_en": "Silicon Valley, is this your king?",
+      "title_zh": "硅谷，这是你的王吗？",
+      "summary_zh": "你知道，很多人工智能支持者告诉我，黄仁勋是一位不可或缺的天才，英伟达——不，整个人工智能行业——不可能没有他，他非常有能力，并且谈判了其他人不可能谈判的供应链交易。我在参议院银行业看到的[…]",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "source": "The Verge AI",
+      "source_type": "media",
+      "category": "行业与研究",
+      "published_at": "2026-12-05T03:15:02+08:00"
+    },
+    {
+      "title_en": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "title_zh": "黄仁勋的证词让英伟达的烂摊子变得更大了",
+      "summary_zh": "黄仁勋前往国会山阻止了芯片走私事件，但效果却适得其反。",
+      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source": "TechCrunch AI",
+      "source_type": "media",
+      "category": "端侧 AI 与硬件",
+      "published_at": "2026-12-05T02:52:15+08:00"
+    },
+    {
+      "title_en": "Ash: a leading Physical AI model built for the edge",
+      "title_zh": "Ash：专为边缘构建的领先物理 AI 模型",
+      "summary_zh": "该来源未提供摘要；请点击“阅读原文”查看详情。",
+      "why_it_matters": "关注系统在真实物理环境中的感知、规划和动作能力，而不只看演示视频。",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face",
+      "source_type": "official",
+      "category": "AI 具身智能",
+      "published_at": "2026-12-04T23:30:06+08:00"
+    },
+    {
+      "title_en": "The biggest obstacle to runaway AI is paying for compute",
+      "title_zh": "人工智能失控的最大障碍是计算费用",
+      "summary_zh": "一个令人惊讶的平凡障碍可能是阻止人工智能代理不受限制地传播：寻找并支付它们生存所需的计算能力。",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source": "TechCrunch AI",
+      "source_type": "media",
+      "category": "AI Agent",
+      "published_at": "2026-12-04T21:00:00+08:00"
+    },
+    {
       "title_en": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "title_zh": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。 标题翻译暂不可用，请结合英文原文判断。",
+      "title_zh": "英伟达首席执行官黄仁勋在参议院的信誉受到打击",
+      "summary_zh": "两党参议员都对英伟达首席执行官黄仁勋的信誉提出质疑，就芯片走私到中国、他与特朗普的关系以及他与 Megaspeed 前高管的风流韵事等问题向他施压。",
+      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
       "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
       "source": "TechCrunch AI",
       "source_type": "media",
@@ -19,65 +118,21 @@
       "published_at": "2026-12-04T08:35:52+08:00"
     },
     {
-      "title_en": "The post-quantum right answers for December 2026",
-      "title_zh": "The post-quantum right answers for December 2026",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-04T08:33:40+08:00"
-    },
-    {
-      "title_en": "Personal Finance in Claude",
-      "title_zh": "Personal Finance in Claude",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-04T08:23:05+08:00"
-    },
-    {
-      "title_en": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "title_zh": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "category": "行业与研究",
-      "published_at": "2026-12-04T08:14:12+08:00"
-    },
-    {
-      "title_en": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-      "title_zh": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-      "source": "NVIDIA Blog",
+      "title_en": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "title_zh": "欢迎Qwen 4：尖端智能设备",
+      "summary_zh": "该来源未提供摘要；请点击“阅读原文”查看详情。",
+      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face",
       "source_type": "official",
-      "category": "行业与研究",
-      "published_at": "2026-12-04T07:53:06+08:00"
-    },
-    {
-      "title_en": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
-      "title_zh": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-04T07:44:49+08:00"
+      "category": "端侧 AI 与硬件",
+      "published_at": "2026-12-04T08:00:00+08:00"
     },
     {
       "title_en": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "title_zh": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注它对开发效率、代码质量、测试能力和软件开发流程的实际影响。 标题翻译暂不可用，请结合英文原文判断。",
+      "title_zh": "Vibe 编码初创公司希望通过广告来实现增长，但垃圾邮件风险迫在眉睫",
+      "summary_zh": "谷歌支持的 Emergent 和硅谷初创公司 Replit 正在将 Google Ads 集成到他们的人工智能编码平台中，以帮助用户吸引客户。",
+      "why_it_matters": "关注它对开发效率、代码质量、测试能力和软件开发流程的实际影响。",
       "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
       "source": "TechCrunch AI",
       "source_type": "media",
@@ -85,21 +140,10 @@
       "published_at": "2026-12-04T06:22:38+08:00"
     },
     {
-      "title_en": "Honeypots that hack the hacking agent back",
-      "title_zh": "Honeypots that hack the hacking agent back",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://github.com/NebuSec/ArtexPot",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "AI Agent",
-      "published_at": "2026-12-04T05:20:34+08:00"
-    },
-    {
       "title_en": "The most important indicator in AI hasn’t turned red yet",
-      "title_zh": "The most important indicator in AI hasn’t turned red yet",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。 标题翻译暂不可用，请结合英文原文判断。",
+      "title_zh": "AI最重要的指标还没有变红",
+      "summary_zh": "随着计算市场评估 Nvidia 的状况，备受关注的 GPU 租赁价格保持稳定。",
+      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
       "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
       "source": "TechCrunch AI",
       "source_type": "media",
@@ -107,21 +151,10 @@
       "published_at": "2026-12-04T03:59:55+08:00"
     },
     {
-      "title_en": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "title_zh": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "category": "端侧 AI 与硬件",
-      "published_at": "2026-12-04T03:52:11+08:00"
-    },
-    {
       "title_en": "My AI shopping agent failed me on Black Friday",
-      "title_zh": "My AI shopping agent failed me on Black Friday",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。 标题翻译暂不可用，请结合英文原文判断。",
+      "title_zh": "我的人工智能购物代理在黑色星期五让我失望了",
+      "summary_zh": "在假日购物季到来之前，科技公司推出了面向消费者的机器人，这些机器人可以读取用户的电子邮件、浏览网页，并据称可以代表他们进行购物。承诺是人工智能可以搜索商品，在零售商网站上完成结帐流程，并在人类用户批准后自动完成购买[...]",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
       "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
       "source": "The Verge AI",
       "source_type": "media",
@@ -129,43 +162,10 @@
       "published_at": "2026-12-04T01:50:09+08:00"
     },
     {
-      "title_en": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-      "title_zh": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
-      "source": "NVIDIA Blog",
-      "source_type": "official",
-      "category": "端侧 AI 与硬件",
-      "published_at": "2026-12-04T01:43:50+08:00"
-    },
-    {
-      "title_en": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
-      "title_zh": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://arktype.io/docs/blog/3.0",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "AI Agent",
-      "published_at": "2026-12-04T01:15:40+08:00"
-    },
-    {
-      "title_en": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "title_zh": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "category": "端侧 AI 与硬件",
-      "published_at": "2026-12-04T00:40:08+08:00"
-    },
-    {
       "title_en": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "title_zh": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。 标题翻译暂不可用，请结合英文原文判断。",
+      "title_zh": "NVIDIA 的 Rory Kelleher：在医疗保健领域，人工智能代理走向临床和工作台",
+      "summary_zh": "NVIDIA 的 Rory Kelleher 周三在 NVIDIA GTC 华盛顿特区举行的医疗保健聚焦会议上表示，预计到 2030 年，全球将面临 1100 万医疗保健工作者的短缺，超级智能可以帮助为每位患者提供更多护理和更多突破。全球医疗保健和生命科学总监 Kelleher [...]",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
       "source": "NVIDIA Blog",
       "source_type": "official",
@@ -174,9 +174,9 @@
     },
     {
       "title_en": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "title_zh": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "title_zh": "Molmo 3：将 3D 理解和基础引入开放视觉语言模型",
       "summary_zh": "该来源未提供摘要；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注图像、视频和声音处理能力，以及生成质量、可控性与应用成本。 标题翻译暂不可用，请结合英文原文判断。",
+      "why_it_matters": "关注图像、视频和声音处理能力，以及生成质量、可控性与应用成本。",
       "url": "https://huggingface.co/blog/allenai/molmo3",
       "source": "Hugging Face",
       "source_type": "official",
@@ -184,59 +184,26 @@
       "published_at": "2026-12-03T23:55:32+08:00"
     },
     {
-      "title_en": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "title_zh": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注图像、视频和声音处理能力，以及生成质量、可控性与应用成本。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "多模态与视频生成",
-      "published_at": "2026-12-03T23:52:34+08:00"
-    },
-    {
-      "title_en": "The head of Zocdoc is preparing for a world without websites",
-      "title_zh": "The head of Zocdoc is preparing for a world without websites",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-      "source": "The Verge AI",
+      "title_en": "Dew’s new web browser is an Arc alternative with AI agents",
+      "title_zh": "Dew 的新网络浏览器是带有 AI 代理的 Arc 替代品",
+      "summary_zh": "Dew 的新浏览器是带有 AI 代理的 Arc 替代品，仅在 Mac 上可用，并计划支持 Linux 和 Windows。",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "source": "TechCrunch AI",
       "source_type": "media",
       "category": "AI Agent",
-      "published_at": "2026-12-03T23:28:29+08:00"
+      "published_at": "2026-12-03T23:17:42+08:00"
     },
     {
-      "title_en": "Multimodal AI Detection In Two Words",
-      "title_zh": "Multimodal AI Detection In Two Words",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注图像、视频和声音处理能力，以及生成质量、可控性与应用成本。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://arxiv.org/abs/2612.02621",
-      "source": "arXiv AI",
-      "source_type": "research",
-      "category": "多模态与视频生成",
-      "published_at": "2026-12-03T13:00:00+08:00"
-    },
-    {
-      "title_en": "Language as a First-Class Citizen in Multimodal Representation Learning",
-      "title_zh": "Language as a First-Class Citizen in Multimodal Representation Learning",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注图像、视频和声音处理能力，以及生成质量、可控性与应用成本。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://arxiv.org/abs/2612.02712",
-      "source": "arXiv AI",
-      "source_type": "research",
-      "category": "多模态与视频生成",
-      "published_at": "2026-12-03T13:00:00+08:00"
-    },
-    {
-      "title_en": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
-      "title_zh": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注图像、视频和声音处理能力，以及生成质量、可控性与应用成本。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://arxiv.org/abs/2612.02720",
-      "source": "arXiv AI",
-      "source_type": "research",
-      "category": "多模态与视频生成",
-      "published_at": "2026-12-03T13:00:00+08:00"
+      "title_en": "Momentic builds software tests that adapt as products change",
+      "title_zh": "Momentic 构建可适应产品变化的软件测试",
+      "summary_zh": "Momentic 的代理使用 GPT-6.2 Sol 和 GPT-6 Luna 来测试工作流程、bug-bash 应用程序、诊断故障等，从而使工程师能够腾出时间进行构建。",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "source": "OpenAI",
+      "source_type": "official",
+      "category": "AI Agent",
+      "published_at": "2026-12-02T08:00:00+08:00"
     },
     {
       "title_en": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
@@ -281,6 +248,17 @@
       "source_type": "official",
       "category": "AI Coding",
       "published_at": "2026-12-01T18:00:02+08:00"
+    },
+    {
+      "title_en": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "title_zh": "Granite Dodling V2：用于端到端文档转换的紧凑视觉语言模型",
+      "summary_zh": "该来源未提供摘要；请点击“阅读原文”查看详情。",
+      "why_it_matters": "关注图像、视频和声音处理能力，以及生成质量、可控性与应用成本。",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "Hugging Face",
+      "source_type": "official",
+      "category": "多模态与视频生成",
+      "published_at": "2026-11-30T23:10:01+08:00"
     }
   ],
   "source_count": 12,
