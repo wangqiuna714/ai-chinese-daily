@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T16:00:35.676482+08:00",
-  "daily_summary_zh": "今日共采集 23 条近 10 天资讯。赛道分布：AI Agent 5 条；端侧 AI 与硬件 5 条；行业与研究 5 条；AI Coding 3 条；AI 具身智能 3 条。优先浏览：在新的 SEC 文件中，随着黄的调查继续进行，英伟达指责自己的老板；据报道 OpenAI 年化收入徘徊在 $50B；关于加密人工智能末日的谣言不断出现。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
+  "updated_at": "2026-12-06T15:47:43.873143+08:00",
+  "daily_summary_zh": "今日共采集 24 条近 10 天资讯。赛道分布：AI Agent 5 条；端侧 AI 与硬件 5 条；行业与研究 5 条；AI Coding 3 条；AI 具身智能 3 条。优先浏览：Minisign 2 来了；WordPress 插件 WP Rocket CVE-2026-125812：野外漏洞利用，剖析；OpenSSH 增加了对复合 ML-DSA 87 / ECDSA p384 的支持。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
   "takeaways_zh": [
     "今日采集较多的方向：AI Agent（5 条）。",
     "今日采集较多的方向：端侧 AI 与硬件（5 条）。",
@@ -8,37 +8,92 @@
   ],
   "news": [
     {
-      "title_en": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "title_zh": "在新的 SEC 文件中，随着黄的调查继续进行，英伟达指责自己的老板",
-      "summary_zh": "在解释季度报告为何迟到时，该公司指出了“高层基调”的问题。",
+      "title_en": "Minisign 2 Is Here",
+      "title_zh": "Minisign 2 来了",
+      "summary_zh": "文章网址：https://00f.net/2026/12/04/minisign2/ 评论网址：https://news.ycombinator.com/item?id=50781605 积分：4 # 评论：0",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
+      "url": "https://00f.net/2026/12/04/minisign2/",
+      "source": "Hacker News",
+      "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-05T09:29:08+08:00"
+      "published_at": "2026-12-06T14:49:14+08:00"
     },
     {
-      "title_en": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "title_zh": "据报道 OpenAI 年化收入徘徊在 $50B",
-      "summary_zh": "据报道，该季度收入停滞不前，但该公司表示，其两款新的前沿模型也存在计费问题，广告收入可能正在改善。",
+      "title_en": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+      "title_zh": "WordPress 插件 WP Rocket CVE-2026-125812：野外漏洞利用，剖析",
+      "summary_zh": "文章网址：https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812 评论网址：https://news.ycombinator.com/item?id=50781441 积分：3 # 评论：0",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
+      "url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
+      "source": "Hacker News",
+      "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-05T08:14:47+08:00"
+      "published_at": "2026-12-06T14:12:48+08:00"
     },
     {
-      "title_en": "Rumors of the encryption AI apocalypse keep coming",
-      "title_zh": "关于加密人工智能末日的谣言不断出现",
-      "summary_zh": "警告已经变得可怕。 “不要忽视这一点。不要低估它，”Cloudflare 首席执行官 Matthew Prince 在 X 上写道。“听说……[比特币]可能已经结束了，”一篇流行的 X 帖子写道。一些世界上最强大的科技公司宣称，“尽快”需要更先进的加密标准。谣言[…]",
+      "title_en": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "title_zh": "OpenSSH 增加了对复合 ML-DSA 87 / ECDSA p384 的支持",
+      "summary_zh": "文章网址：https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94 评论网址：https://news.ycombinator.com/item?id=50781297 积分：54 # 评论：13",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "行业与研究",
+      "published_at": "2026-12-06T13:37:18+08:00"
+    },
+    {
+      "title_en": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
+      "title_zh": "关于替换 Ed25519 和量子安全 Polyproto 的声明",
+      "summary_zh": "文章网址：https://polyproto.org/blog/2026/12/04/pqc-situation/ 评论网址：https://news.ycombinator.com/item?id=50781274 积分：9 # 评论：3",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "行业与研究",
+      "published_at": "2026-12-06T13:32:56+08:00"
+    },
+    {
+      "title_en": "Pioneer Head Unit Animations",
+      "title_zh": "先锋主机动画",
+      "summary_zh": "文章网址：https://github.com/youxufkhan/carozerra 评论网址：https://news.ycombinator.com/item?id=50781172 积分：13 # 评论：4",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://github.com/youxufkhan/carozerra",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "行业与研究",
+      "published_at": "2026-12-06T13:08:43+08:00"
+    },
+    {
+      "title_en": "The bitter lesson for agent memory",
+      "title_zh": "特工记忆的惨痛教训",
+      "summary_zh": "文章网址：https://hatchery.build/blog/the-bitter-lesson-for-agent-memory 评论网址：https://news.ycombinator.com/item?id=50779419 积分：260 # 评论：86",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "AI Agent",
+      "published_at": "2026-12-06T08:06:28+08:00"
+    },
+    {
+      "title_en": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "title_zh": "克劳德·可口可乐：阿尔特工会从暗网上购买可卡因吗？",
+      "summary_zh": "文章网址：https://ghollbeck.github.io/claude-coke-blog/ 评论网址：https://news.ycombinator.com/item?id=50779417 积分：57 # 评论：29",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "AI Agent",
+      "published_at": "2026-12-06T08:06:27+08:00"
+    },
+    {
+      "title_en": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "title_zh": "与奥德赛首席执行官奥利弗·卡梅伦一起训练你的机器人",
+      "summary_zh": "今天我们有一个有趣的 Decoder 节目 - 我们在 AWS re:Invent 会议上与 Oliver Cameron 进行了现场录音。他是 Odyssey 的首席执行官，这是一家人工智能公司，该公司构建了所谓的世界模型，可以控制现实世界中的机器人和其他机械设备。奥利弗花了数年时间研究自动驾驶 [...]",
+      "why_it_matters": "关注图像、视频和声音处理能力，以及生成质量、可控性与应用成本。",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
       "source": "The Verge AI",
       "source_type": "media",
-      "category": "行业与研究",
-      "published_at": "2026-12-05T06:09:09+08:00"
+      "category": "多模态与视频生成",
+      "published_at": "2026-12-05T22:09:12+08:00"
     },
     {
       "title_en": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
@@ -50,28 +105,6 @@
       "source_type": "media",
       "category": "端侧 AI 与硬件",
       "published_at": "2026-12-05T06:07:35+08:00"
-    },
-    {
-      "title_en": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "title_zh": "阿波罗研究公司高管表示，OpenAI 正在限制其独立评估人员",
-      "summary_zh": "OpenAI 在其实验室中托管独立评估员的试点已经遭到投诉。",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "category": "行业与研究",
-      "published_at": "2026-12-05T05:02:42+08:00"
-    },
-    {
-      "title_en": "Silicon Valley, is this your king?",
-      "title_zh": "硅谷，这是你的王吗？",
-      "summary_zh": "你知道，很多人工智能支持者告诉我，黄仁勋是一位不可或缺的天才，英伟达——不，整个人工智能行业——不可能没有他，他非常有能力，并且谈判了其他人不可能谈判的供应链交易。我在参议院银行业看到的[…]",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "source": "The Verge AI",
-      "source_type": "media",
-      "category": "行业与研究",
-      "published_at": "2026-12-05T03:15:02+08:00"
     },
     {
       "title_en": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
@@ -151,17 +184,6 @@
       "published_at": "2026-12-04T03:59:55+08:00"
     },
     {
-      "title_en": "My AI shopping agent failed me on Black Friday",
-      "title_zh": "我的人工智能购物代理在黑色星期五让我失望了",
-      "summary_zh": "在假日购物季到来之前，科技公司推出了面向消费者的机器人，这些机器人可以读取用户的电子邮件、浏览网页，并据称可以代表他们进行购物。承诺是人工智能可以搜索商品，在零售商网站上完成结帐流程，并在人类用户批准后自动完成购买[...]",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-      "source": "The Verge AI",
-      "source_type": "media",
-      "category": "AI Agent",
-      "published_at": "2026-12-04T01:50:09+08:00"
-    },
-    {
       "title_en": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
       "title_zh": "NVIDIA 的 Rory Kelleher：在医疗保健领域，人工智能代理走向临床和工作台",
       "summary_zh": "NVIDIA 的 Rory Kelleher 周三在 NVIDIA GTC 华盛顿特区举行的医疗保健聚焦会议上表示，预计到 2030 年，全球将面临 1100 万医疗保健工作者的短缺，超级智能可以帮助为每位患者提供更多护理和更多突破。全球医疗保健和生命科学总监 Kelleher [...]",
@@ -193,17 +215,6 @@
       "source_type": "media",
       "category": "AI Agent",
       "published_at": "2026-12-03T23:17:42+08:00"
-    },
-    {
-      "title_en": "Momentic builds software tests that adapt as products change",
-      "title_zh": "Momentic 构建可适应产品变化的软件测试",
-      "summary_zh": "Momentic 的代理使用 GPT-6.2 Sol 和 GPT-6 Luna 来测试工作流程、bug-bash 应用程序、诊断故障等，从而使工程师能够腾出时间进行构建。",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "source": "OpenAI",
-      "source_type": "official",
-      "category": "AI Agent",
-      "published_at": "2026-12-02T08:00:00+08:00"
     },
     {
       "title_en": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
