@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T16:32:03.993087+08:00",
-  "daily_summary_zh": "今日共采集 25 条近 10 天资讯。赛道分布：AI Agent 5 条；端侧 AI 与硬件 5 条；行业与研究 5 条；AI Coding 4 条；AI 具身智能 4 条。优先浏览：A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit；Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single；FreeCAD 26.3 released, moving to three releases a year。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
+  "updated_at": "2026-12-08T19:00:30.809447+08:00",
+  "daily_summary_zh": "今日共采集 25 条近 10 天资讯。赛道分布：AI Agent 5 条；端侧 AI 与硬件 5 条；行业与研究 5 条；AI 具身智能 4 条；AI Coding 3 条。优先浏览：为什么怀旧和复古科技今年成为主流；十年前我向HN寻求帮助；Jeveration：一种冻结的视觉语言模型 –> 512 px 图像作为一个决定。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
   "takeaways_zh": [
     "今日采集较多的方向：AI Agent（5 条）。",
     "今日采集较多的方向：端侧 AI 与硬件（5 条）。",
@@ -8,103 +8,125 @@
   ],
   "news": [
     {
-      "title_en": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
-      "title_zh": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注系统在真实物理环境中的感知、规划和动作能力，而不只看演示视频。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "AI 具身智能",
-      "published_at": "2026-12-07T11:57:18+08:00"
+      "title_en": "Why nostalgia and retro tech went mainstream this year",
+      "title_zh": "为什么怀旧和复古科技今年成为主流",
+      "summary_zh": "Kari Lawler不是一个典型的二十多岁年轻人。谈论最新的智能手机不是她的风格。但一提到1987年发布的Commodore Amiga A500电脑，她的眼睛就亮了起来。Lawler是一位YouTuber，通过摆弄从Game Boy到20世纪80年代初的语音合成器等各种老式科技产品，她吸引了10万名粉丝。 正如一位……的主播所应有的那样。",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+      "source": "MIT Technology Review",
+      "source_type": "media",
+      "category": "行业与研究",
+      "published_at": "2026-12-08T17:40:15+08:00"
     },
     {
-      "title_en": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
-      "title_zh": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://chetaslua.github.io/pelican-ride/",
+      "title_en": "Ten years ago I asked HN for help",
+      "title_zh": "十年前我向HN寻求帮助",
+      "summary_zh": "2016：https://news.ycombinator.com/item?id=13134183 2018：https://news.ycombinator.com/item?id=17745688 10年前的今天，我在这里发帖，因为我不知道还能做什么。三个月前，我获得了软件工程学位，并回到了父母身边。起初，我主要申请的是我想从事的领域的工作，几个月后，我就申请了任何需要我的工作。我很早就收到了一些工作机会，Java 和 PHP 的维护工作每年的工资约为 3 万欧元，勉强够付房租和吃饭。我拒绝了他们，随着拒绝的次数越来越多，我开始后悔了。我问HN什么",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://news.ycombinator.com/item?id=50805617",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-07T11:41:28+08:00"
+      "published_at": "2026-12-08T16:17:34+08:00"
     },
     {
-      "title_en": "FreeCAD 26.3 released, moving to three releases a year",
-      "title_zh": "FreeCAD 26.3 released, moving to three releases a year",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "title_en": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+      "title_zh": "Jeveration：一种冻结的视觉语言模型 –> 512 px 图像作为一个决定",
+      "summary_zh": "文章网址：https://carol-lyh.github.io/Jeveration/ 评论网址：https://news.ycombinator.com/item?id=50805459 积分：23 # 评论：2",
+      "why_it_matters": "关注图像、视频和声音处理能力，以及生成质量、可控性与应用成本。",
+      "url": "https://carol-lyh.github.io/Jeveration/",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "多模态与视频生成",
+      "published_at": "2026-12-08T15:54:20+08:00"
+    },
+    {
+      "title_en": "Zeit AI (YC S24) is hiring a product engineer (London)",
+      "title_zh": "Zeit AI (YC S24) 正在招聘产品工程师（伦敦）",
+      "summary_zh": "文章网址： https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593 评论网址： https://news.ycombinator.com/item?id=50805124 点赞数：0 # 评论数：0",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-07T11:31:52+08:00"
+      "published_at": "2026-12-08T15:00:38+08:00"
     },
     {
-      "title_en": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-      "title_zh": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "title_en": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "title_zh": "神经可变形优化器：用于布料仿真的学习型迭代求解器",
+      "summary_zh": "文章网址：https://zhoujingyu.com/nedo/评论网址：https://news.ycombinator.com/item?id=50803387积分：125评论数：14",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://zhoujingyu.com/nedo/",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-07T11:19:31+08:00"
+      "published_at": "2026-12-08T10:03:23+08:00"
     },
     {
-      "title_en": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-      "title_zh": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://www.cnas.org/publications/reports/sovereign-agents",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "AI Agent",
-      "published_at": "2026-12-07T11:10:45+08:00"
-    },
-    {
-      "title_en": "The Proof in the Code",
-      "title_zh": "The Proof in the Code",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://www.quantabooks.org/books/the-proof-in-the-code/",
+      "title_en": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "title_zh": "Allstate首席执行官：大范围的技术中断是“必要的”并且是“故意的”",
+      "summary_zh": "文章网址：https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/评论网址：https://news.ycombinator.com/item?id=50803268积分：260 # 评论数：137",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-07T10:03:46+08:00"
+      "published_at": "2026-12-08T09:43:08+08:00"
     },
     {
-      "title_en": "Anonymous Lean proof of resolution of singularities",
-      "title_zh": "Anonymous Lean proof of resolution of singularities",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-07T09:58:58+08:00"
-    },
-    {
-      "title_en": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "title_zh": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注它对开发效率、代码质量、测试能力和软件开发流程的实际影响。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "title_en": "Instinct and DoorDash team up for agent-led deliveries",
+      "title_zh": "Instinct 和 DoorDash 联手进行代理主导的交付",
+      "summary_zh": "想要人工智能为你点一份墨西哥卷饼吗？ Instinct 和 DoorDash 之间的新合作伙伴关系有望将食品配送自动化提升到一个新的水平。",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
       "source": "TechCrunch AI",
       "source_type": "media",
-      "category": "AI Coding",
-      "published_at": "2026-12-07T05:42:49+08:00"
+      "category": "AI Agent",
+      "published_at": "2026-12-08T07:21:34+08:00"
     },
     {
-      "title_en": "Apple could build an App Store for AI agents",
-      "title_zh": "Apple could build an App Store for AI agents",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "title_en": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "title_zh": "NVIDIA 供应商表示，美国制造业需要您",
+      "summary_zh": "从许多方面来看，正在进行的新工业革命似乎是遥远未来的事情。详细的模拟展示了如何在第一把建筑铲落地之前建造和运营工厂。机器人与工厂车间的人们一起工作，使从汽车到超级计算机的一切事物尽可能安全、高效。但 […]",
+      "why_it_matters": "关注系统在真实物理环境中的感知、规划和动作能力，而不只看演示视频。",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "source": "NVIDIA Blog",
+      "source_type": "official",
+      "category": "AI 具身智能",
+      "published_at": "2026-12-08T07:05:46+08:00"
+    },
+    {
+      "title_en": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "title_zh": "Nvidia、微软和 OpenAI 联手连接人工智能代理",
+      "summary_zh": "据彭博社早些时候报道，OpenAI、Nvidia、微软和 Notion 正在支持一项新计划，旨在跨平台连接人工智能代理。在周一的公告中，两家公司承诺采用新的和现有的“可互操作上下文”标准，这将使他们能够在不同的人工智能代理之间共享技能、插件和指令：展望未来，[...]",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
       "source": "The Verge AI",
       "source_type": "media",
       "category": "AI Agent",
-      "published_at": "2026-12-07T03:11:59+08:00"
+      "published_at": "2026-12-08T04:41:43+08:00"
+    },
+    {
+      "title_en": "They are vibecoding in the field",
+      "title_zh": "他们在现场进行振动编码",
+      "summary_zh": "文章网址：https://fig.blue/posts/they-are-vibecoding-in-the-field/ 评论网址：https://news.ycombinator.com/item?id=50797510 积分：577 # 评论：315",
+      "why_it_matters": "关注它对开发效率、代码质量、测试能力和软件开发流程的实际影响。",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "AI Coding",
+      "published_at": "2026-12-08T01:00:54+08:00"
+    },
+    {
+      "title_en": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "title_zh": "Copilot Fusion：编码代理中排名第一，成本仅为其三分之一",
+      "summary_zh": "Copilot Fusion 为代理编码任务的每一轮选择模型、工作流程和推理工作。以下是我们如何构建它，以及它如何在人工分析编码代理指数上排名第一的原因。 Copilot Fusion 后：编码代理中排名第一，成本仅为三分之一，首先出现在 GitHub 博客上。",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "source": "GitHub Blog",
+      "source_type": "official",
+      "category": "AI Agent",
+      "published_at": "2026-12-08T00:54:29+08:00"
     },
     {
       "title_en": "How to train your robot, with Odyssey CEO Oliver Cameron",
@@ -115,7 +137,29 @@
       "source": "The Verge AI",
       "source_type": "media",
       "category": "多模态与视频生成",
-      "published_at": "2026-12-05T22:09:12+08:00"
+      "published_at": "2026-12-07T21:52:25+08:00"
+    },
+    {
+      "title_en": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "title_zh": "Vibe-coding 初创公司 Anything 在估值达到 1 亿美元一年后关闭了其人工智能应用程序构建器",
+      "summary_zh": "一切都在建议其应用程序构建客户迁移到竞争对手 Replit。",
+      "why_it_matters": "关注它对开发效率、代码质量、测试能力和软件开发流程的实际影响。",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch AI",
+      "source_type": "media",
+      "category": "AI Coding",
+      "published_at": "2026-12-07T05:42:49+08:00"
+    },
+    {
+      "title_en": "Apple could build an App Store for AI agents",
+      "title_zh": "苹果可以为人工智能代理建立一个应用商店",
+      "summary_zh": "我们知道苹果正在竞相将 Siri 转变为完全代理的人工智能聊天机器人，并正在努力将其与第三方服务集成。有人猜测这些第三方扩展可能会在 App Store 中拥有自己的部分。但彭博社马克·古尔曼的最新消息表明，该公司可能会走得更远，本质上是捆绑[…]",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "The Verge AI",
+      "source_type": "media",
+      "category": "AI Agent",
+      "published_at": "2026-12-07T03:11:59+08:00"
     },
     {
       "title_en": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
@@ -162,17 +206,6 @@
       "published_at": "2026-12-04T21:00:00+08:00"
     },
     {
-      "title_en": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "title_zh": "英伟达首席执行官黄仁勋在参议院的信誉受到打击",
-      "summary_zh": "两党参议员都对英伟达首席执行官黄仁勋的信誉提出质疑，就芯片走私到中国、他与特朗普的关系以及他与 Megaspeed 前高管的风流韵事等问题向他施压。",
-      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "category": "端侧 AI 与硬件",
-      "published_at": "2026-12-04T08:35:52+08:00"
-    },
-    {
       "title_en": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "title_zh": "欢迎Qwen 4：尖端智能设备",
       "summary_zh": "该来源未提供摘要；请点击“阅读原文”查看详情。",
@@ -184,37 +217,15 @@
       "published_at": "2026-12-04T08:00:00+08:00"
     },
     {
-      "title_en": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "title_zh": "Vibe 编码初创公司希望通过广告来实现增长，但垃圾邮件风险迫在眉睫",
-      "summary_zh": "谷歌支持的 Emergent 和硅谷初创公司 Replit 正在将 Google Ads 集成到他们的人工智能编码平台中，以帮助用户吸引客户。",
-      "why_it_matters": "关注它对开发效率、代码质量、测试能力和软件开发流程的实际影响。",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "category": "AI Coding",
-      "published_at": "2026-12-04T06:22:38+08:00"
-    },
-    {
-      "title_en": "The most important indicator in AI hasn’t turned red yet",
-      "title_zh": "AI最重要的指标还没有变红",
-      "summary_zh": "随着计算市场评估 Nvidia 的状况，备受关注的 GPU 租赁价格保持稳定。",
+      "title_en": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "title_zh": "NVIDIA 的 Sam Stanwyck：超级智能、模拟和纠错突破加速了量子时间线",
+      "summary_zh": "加速计算正在帮助缩小当今的量子处理器和能够解决一些最困难的科学问题的机器之间的差距。周三，在华盛顿特区的 NVIDIA GTC 上，NVIDIA 量子产品总监 Sam Stanwyck 概述了两个方面的进展：更快地构建更好的量子硬件以及减少化学应用所需的资源，[...]",
       "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "category": "端侧 AI 与硬件",
-      "published_at": "2026-12-04T03:59:55+08:00"
-    },
-    {
-      "title_en": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "title_zh": "NVIDIA 的 Rory Kelleher：在医疗保健领域，人工智能代理走向临床和工作台",
-      "summary_zh": "NVIDIA 的 Rory Kelleher 周三在 NVIDIA GTC 华盛顿特区举行的医疗保健聚焦会议上表示，预计到 2030 年，全球将面临 1100 万医疗保健工作者的短缺，超级智能可以帮助为每位患者提供更多护理和更多突破。全球医疗保健和生命科学总监 Kelleher [...]",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
       "source": "NVIDIA Blog",
       "source_type": "official",
-      "category": "AI Agent",
-      "published_at": "2026-12-04T00:00:33+08:00"
+      "category": "端侧 AI 与硬件",
+      "published_at": "2026-12-04T01:43:50+08:00"
     },
     {
       "title_en": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
@@ -228,15 +239,15 @@
       "published_at": "2026-12-03T23:55:32+08:00"
     },
     {
-      "title_en": "Momentic builds software tests that adapt as products change",
-      "title_zh": "Momentic builds software tests that adapt as products change",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "source": "OpenAI",
+      "title_en": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "title_zh": "VisionPsy2：推动设备上 VLM 的 Sub-1B 前沿",
+      "summary_zh": "该来源未提供摘要；请点击“阅读原文”查看详情。",
+      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source": "Hugging Face",
       "source_type": "official",
-      "category": "AI Agent",
-      "published_at": "2026-12-02T08:00:00+08:00"
+      "category": "端侧 AI 与硬件",
+      "published_at": "2026-12-03T13:01:31+08:00"
     },
     {
       "title_en": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
@@ -270,17 +281,6 @@
       "source_type": "official",
       "category": "AI 具身智能",
       "published_at": "2026-12-01T18:00:08+08:00"
-    },
-    {
-      "title_en": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
-      "title_zh": "NVIDIA 凭借 Groq 3 LPX 在量子纠错方面取得的突破巩固了美国量子领域的领先地位",
-      "summary_zh": "使用 NVIDIA Groq 3 LPX 系统的首创量子纠错方法可将精度提高高达 5 倍，并在运行构建有用的量子超级计算机所需的关键量子纠错解码算法时将性能提高近 14 倍。 LPX 最初是为推理而设计的，但在量子计算解码方面取得了突破，NVIDIA 研究 [...]",
-      "why_it_matters": "关注它对开发效率、代码质量、测试能力和软件开发流程的实际影响。",
-      "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
-      "source": "NVIDIA Blog",
-      "source_type": "official",
-      "category": "AI Coding",
-      "published_at": "2026-12-01T18:00:02+08:00"
     }
   ],
   "source_count": 12,
