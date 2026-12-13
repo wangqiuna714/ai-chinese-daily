@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T22:54:51.099507+08:00",
-  "daily_summary_zh": "今日共采集 20 条近 10 天资讯。赛道分布：AI Agent 5 条；端侧 AI 与硬件 5 条；行业与研究 5 条；AI 具身智能 3 条；AI Coding 2 条。优先浏览：Show HN：Egron，一款秉承 Little Snitch 精神的开源 macOS 防火墙；哪个英国城市给你留下的租金后最多的钱？；旧互联网是什么以及为什么它更好。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
+  "updated_at": "2026-12-13T21:35:30.854102+08:00",
+  "daily_summary_zh": "今日共采集 20 条近 10 天资讯。赛道分布：AI Agent 5 条；端侧 AI 与硬件 5 条；行业与研究 5 条；AI 具身智能 3 条；AI Coding 2 条。优先浏览：随着医疗费用压垮美国人，医疗保健首席执行官带回家 $4.3B；工程面料在极热条件下可使皮肤降温高达 12°C；消失的白色圣诞节。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
   "takeaways_zh": [
     "今日采集较多的方向：AI Agent（5 条）。",
     "今日采集较多的方向：端侧 AI 与硬件（5 条）。",
@@ -8,59 +8,70 @@
   ],
   "news": [
     {
-      "title_en": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
-      "title_zh": "Show HN：Egron，一款秉承 Little Snitch 精神的开源 macOS 防火墙",
-      "summary_zh": "文章网址：https://github.com/Azzurriii/egron 评论网址：https://news.ycombinator.com/item?id=50865651 积分：5 # 评论：0",
+      "title_en": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+      "title_zh": "随着医疗费用压垮美国人，医疗保健首席执行官带回家 $4.3B",
+      "summary_zh": "文章网址：https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/ 评论网址：https://news.ycombinator.com/item?id=50875995 积分：7 # 评论：0",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://github.com/Azzurriii/egron",
+      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-12T22:06:24+08:00"
+      "published_at": "2026-12-13T21:10:05+08:00"
     },
     {
-      "title_en": "Which UK city leaves you with the most money after rent?",
-      "title_zh": "哪个英国城市给你留下的租金后最多的钱？",
-      "summary_zh": "文章网址：https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026 评论网址：https://news.ycombinator.com/item?id=50865159 积分：18 # 评论：20",
+      "title_en": "Engineered fabric cools skin by up to 12°C in extreme heat",
+      "title_zh": "工程面料在极热条件下可使皮肤降温高达 12°C",
+      "summary_zh": "文章网址：https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12- Degrees-celsius-in-extreme-heat 评论网址：https://news.ycombinator.com/item?id=50875205 积分：30 # 评论：21",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
+      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-12T20:44:34+08:00"
+      "published_at": "2026-12-13T19:30:43+08:00"
     },
     {
-      "title_en": "What the Old Internet Was and Why It Was Better",
-      "title_zh": "旧互联网是什么以及为什么它更好",
-      "summary_zh": "文章网址：https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html 评论网址：https://news.ycombinator.com/item?id=50864711 积分：37 # 评论：26",
+      "title_en": "Disappearing White Christmas",
+      "title_zh": "消失的白色圣诞节",
+      "summary_zh": "文章网址：https://www.adriankrebs.ch/blog/white-christmas/ 评论网址：https://news.ycombinator.com/item?id=50874752 积分：61 # 评论：35",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-12T19:29:24+08:00"
+      "published_at": "2026-12-13T18:33:27+08:00"
     },
     {
-      "title_en": "Majority of proposed data centres in Texas do not have customers",
-      "title_zh": "德克萨斯州拟建的大多数数据中心都没有客户",
-      "summary_zh": "文章网址：https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914 评论网址：https://news.ycombinator.com/item?id=50864702 积分：47 # 评论：22",
+      "title_en": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+      "title_zh": "使用 eBPF 和 Dwarf 跟踪 PostgreSQL 生产构建",
+      "summary_zh": "文章网址：https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-product-builds-ebpf-dwarf.html 评论网址：https://news.ycombinator.com/item?id=50874099 积分：24 # 评论：0",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
+      "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-12T19:27:47+08:00"
+      "published_at": "2026-12-13T16:54:24+08:00"
     },
     {
-      "title_en": "Show HN: Building a Peer to Peer \"Internet\"",
-      "title_zh": "Show HN：构建点对点“互联网”",
-      "summary_zh": "文章网址：https://github.com/plainprince/pwb 评论网址：https://news.ycombinator.com/item?id=50864434 积分：60 # 评论：28",
+      "title_en": "Oxford Handbooks",
+      "title_zh": "牛津手册",
+      "summary_zh": "文章网址：https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk 评论网址：https://news.ycombinator.com/item?id=50873458 积分：56 # 评论：33",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://github.com/plainprince/pwb",
+      "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-12T18:35:10+08:00"
+      "published_at": "2026-12-13T14:54:47+08:00"
+    },
+    {
+      "title_en": "Researchers derailed AI cyberattacks with video games",
+      "title_zh": "研究人员通过视频游戏阻止人工智能网络攻击",
+      "summary_zh": "安全公司 Tracebit 证明，在某些情况下，视频游戏可能会分散负责执行网络攻击的人工智能代理的注意力。在实验环境中，研究人员要求多个代理对易受攻击的 AWS 环境进行安全评估。但研究人员在他们的道路上留下了障碍，以俄罗斯方块、太空入侵者、突破等为模型的游戏，[…]",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge AI",
+      "source_type": "media",
+      "category": "AI Agent",
+      "published_at": "2026-12-13T03:13:34+08:00"
     },
     {
       "title_en": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
@@ -83,17 +94,6 @@
       "source_type": "media",
       "category": "AI Agent",
       "published_at": "2026-12-11T15:41:20+08:00"
-    },
-    {
-      "title_en": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "title_zh": "黄仁勋表示，英伟达将“保留人工智能云系统的所有权”，以打击芯片走私",
-      "summary_zh": "英伟达首席执行官黄仁勋表示，该公司将采取新的合规政策，以应对芯片走私的担忧。据彭博社早些时候报道，黄仁勋在为美国众议院情报委员会闭门听证会准备的讲话中表示，英伟达将“保留其向地区云提供商提供的计算机系统的所有权”。 “有 […]",
-      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "source": "The Verge AI",
-      "source_type": "media",
-      "category": "端侧 AI 与硬件",
-      "published_at": "2026-12-11T05:28:16+08:00"
     },
     {
       "title_en": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
@@ -162,17 +162,6 @@
       "published_at": "2026-12-10T10:00:00+08:00"
     },
     {
-      "title_en": "Former product chief at X launches trust infrastructure startup called Foil",
-      "title_zh": "X 前产品主管推出了名为 Foil 的信任基础设施初创公司",
-      "summary_zh": "随着代理越来越多地融入数字生活流程，一家新的初创公司致力于帮助公司区分好机器人和坏机器人。",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "category": "AI Agent",
-      "published_at": "2026-12-10T06:26:39+08:00"
-    },
-    {
       "title_en": "Creative coding from algoraves to quantum computing",
       "title_zh": "从算法到量子计算的创意编码",
       "summary_zh": "我们与计算艺术家和开发人员 Char Stiles 坐下来讨论了不断学习而不限制自己意味着什么。从算法到量子计算的创意编码一文首先出现在 GitHub 博客上。",
@@ -226,6 +215,17 @@
       "source_type": "official",
       "category": "端侧 AI 与硬件",
       "published_at": "2026-12-04T08:00:00+08:00"
+    },
+    {
+      "title_en": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "title_zh": "NVIDIA 的 Sam Stanwyck：超级智能、模拟和纠错突破加速了量子时间线",
+      "summary_zh": "加速计算正在帮助缩小当今的量子处理器和能够解决一些最困难的科学问题的机器之间的差距。周三，在华盛顿特区的 NVIDIA GTC 上，NVIDIA 量子产品总监 Sam Stanwyck 概述了两个方面的进展：更快地构建更好的量子硬件以及减少化学应用所需的资源，[...]",
+      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+      "source": "NVIDIA Blog",
+      "source_type": "official",
+      "category": "端侧 AI 与硬件",
+      "published_at": "2026-12-04T01:43:50+08:00"
     }
   ],
   "source_count": 12,
