@@ -1,77 +1,165 @@
 {
-  "updated_at": "2026-12-13T21:35:30.854102+08:00",
-  "daily_summary_zh": "今日共采集 20 条近 10 天资讯。赛道分布：AI Agent 5 条；端侧 AI 与硬件 5 条；行业与研究 5 条；AI 具身智能 3 条；AI Coding 2 条。优先浏览：随着医疗费用压垮美国人，医疗保健首席执行官带回家 $4.3B；工程面料在极热条件下可使皮肤降温高达 12°C；消失的白色圣诞节。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
+  "updated_at": "2026-12-14T22:28:46.205084+08:00",
+  "daily_summary_zh": "今日共采集 20 条近 10 天资讯。赛道分布：AI Agent 5 条；行业与研究 5 条；多模态与视频生成 4 条；AI 具身智能 3 条；端侧 AI 与硬件 2 条。优先浏览：程序员对字体的误解（2018）；极简手机开始解决这个问题；下载：人工智能克隆医生和尚未取得的突破。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
   "takeaways_zh": [
     "今日采集较多的方向：AI Agent（5 条）。",
-    "今日采集较多的方向：端侧 AI 与硬件（5 条）。",
-    "今日采集较多的方向：行业与研究（5 条）。"
+    "今日采集较多的方向：行业与研究（5 条）。",
+    "今日采集较多的方向：多模态与视频生成（4 条）。"
   ],
   "news": [
     {
-      "title_en": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
-      "title_zh": "随着医疗费用压垮美国人，医疗保健首席执行官带回家 $4.3B",
-      "summary_zh": "文章网址：https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/ 评论网址：https://news.ycombinator.com/item?id=50875995 积分：7 # 评论：0",
+      "title_en": "Falsehoods programmers believe about fonts (2018)",
+      "title_zh": "程序员对字体的误解（2018）",
+      "summary_zh": "文章网址：https://github.com/RoelN/Font-Falsehoods 评论网址：https://news.ycombinator.com/item?id=50889875 积分：10 # 评论：5",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+      "url": "https://github.com/RoelN/Font-Falsehoods",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-13T21:10:05+08:00"
+      "published_at": "2026-12-14T21:47:14+08:00"
     },
     {
-      "title_en": "Engineered fabric cools skin by up to 12°C in extreme heat",
-      "title_zh": "工程面料在极热条件下可使皮肤降温高达 12°C",
-      "summary_zh": "文章网址：https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12- Degrees-celsius-in-extreme-heat 评论网址：https://news.ycombinator.com/item?id=50875205 积分：30 # 评论：21",
+      "title_en": "The minimalist phones are starting to figure it out",
+      "title_zh": "极简手机开始解决这个问题",
+      "summary_zh": "十多年来，构建 Light Phone 的团队一遍又一遍地听到同样的反馈。人们总是说，我喜欢你的手机，一旦它有了另外一件事，我就会加入。随着时间的推移，Light 已经在其手机中添加了一些这样的功能；轻型电话 [...]",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-13T19:30:43+08:00"
-    },
-    {
-      "title_en": "Disappearing White Christmas",
-      "title_zh": "消失的白色圣诞节",
-      "summary_zh": "文章网址：https://www.adriankrebs.ch/blog/white-christmas/ 评论网址：https://news.ycombinator.com/item?id=50874752 积分：61 # 评论：35",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-13T18:33:27+08:00"
-    },
-    {
-      "title_en": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
-      "title_zh": "使用 eBPF 和 Dwarf 跟踪 PostgreSQL 生产构建",
-      "summary_zh": "文章网址：https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-product-builds-ebpf-dwarf.html 评论网址：https://news.ycombinator.com/item?id=50874099 积分：24 # 评论：0",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-13T16:54:24+08:00"
-    },
-    {
-      "title_en": "Oxford Handbooks",
-      "title_zh": "牛津手册",
-      "summary_zh": "文章网址：https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk 评论网址：https://news.ycombinator.com/item?id=50873458 积分：56 # 评论：33",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-13T14:54:47+08:00"
-    },
-    {
-      "title_en": "Researchers derailed AI cyberattacks with video games",
-      "title_zh": "研究人员通过视频游戏阻止人工智能网络攻击",
-      "summary_zh": "安全公司 Tracebit 证明，在某些情况下，视频游戏可能会分散负责执行网络攻击的人工智能代理的注意力。在实验环境中，研究人员要求多个代理对易受攻击的 AWS 环境进行安全评估。但研究人员在他们的道路上留下了障碍，以俄罗斯方块、太空入侵者、突破等为模型的游戏，[…]",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
       "source": "The Verge AI",
       "source_type": "media",
+      "category": "行业与研究",
+      "published_at": "2026-12-14T21:45:49+08:00"
+    },
+    {
+      "title_en": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "title_zh": "下载：人工智能克隆医生和尚未取得的突破",
+      "summary_zh": "这是今天版本的《下载》，这是我们的工作日时事通讯，每天提供技术世界中正在发生的事情。医生每小时获得 500 美元的报酬，以创建自己的人工智能克隆体。制药公司每年向医生支付数十亿美元的市场研究费用。但一波初创公司正在……",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+      "source": "MIT Technology Review",
+      "source_type": "media",
+      "category": "行业与研究",
+      "published_at": "2026-12-14T21:10:00+08:00"
+    },
+    {
+      "title_en": "HashiCorp HCP Terraform is still down after the weekend",
+      "title_zh": "HashiCorp HCP Terraform 周末后仍处于关闭状态",
+      "summary_zh": "文章网址：https://status.hashicorp.com 评论网址：https://news.ycombinator.com/item?id=50889233 积分：31 # 评论：9",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://status.hashicorp.com",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "行业与研究",
+      "published_at": "2026-12-14T20:58:59+08:00"
+    },
+    {
+      "title_en": "DeepSeek-v4.1-Flash-1214",
+      "title_zh": "DeepSeek-v4.1-Flash-1214",
+      "summary_zh": "文章网址：https://api-docs.deepseek.com/zh-cn/updates/ 评论网址：https://news.ycombinator.com/item?id=50889013 积分：462 # 评论：213",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。 标题翻译暂不可用，请结合英文原文判断。",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "行业与研究",
+      "published_at": "2026-12-14T20:40:17+08:00"
+    },
+    {
+      "title_en": "LLMs as Automated Trading Strategy Generators",
+      "title_zh": "法学硕士作为自动交易策略生成器",
+      "summary_zh": "arXiv:2612.17405v1 公告类型：新 摘要：尽管设计空间很大且模型上下文有限，但许多领域都需要将大型数据集转换为可执行且可解释的解决方案。纯粹的法学硕士提示通常是脆弱的、不透明的和不确定的。我们提出了一个用于合成可检查的可执行工件的代理框架。该框架使用外部上下文和由法学硕士生成的代码从历史数据中提取的摘要统计进行推理，将数值计算委托给代码执行工具，生成配对的解决方案表示、人类可读的规范和相应的机器执行文件",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://arxiv.org/abs/2612.17405",
+      "source": "arXiv AI",
+      "source_type": "research",
       "category": "AI Agent",
-      "published_at": "2026-12-13T03:13:34+08:00"
+      "published_at": "2026-12-14T13:00:00+08:00"
+    },
+    {
+      "title_en": "Learning Reusable Partial-Order Skills from Agent Traces",
+      "title_zh": "从代理跟踪中学习可重用的偏序技能",
+      "summary_zh": "arXiv:2612.17451v1 公告类型：新摘要：代理跟踪是连续的，但它们记录的过程可能允许替代操作顺序、重复和修复。我们引入了可重用偏序技能（RPOS），这是一种概率模型，可以从动作标记的轨迹中联合推断技能边界、分配和共享优先级约束。动作词典、技能数量，都是预先指定的；推断技能分解和偏序。每个技能实例都会跟踪动作输出的有效性，对重复和修复进行建模，而无需在其共享图表中添加循环。半马尔可夫动态规划和 ex",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://arxiv.org/abs/2612.17451",
+      "source": "arXiv AI",
+      "source_type": "research",
+      "category": "AI Agent",
+      "published_at": "2026-12-14T13:00:00+08:00"
+    },
+    {
+      "title_en": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+      "title_zh": "谁说了什么？多模态思想链中模态信息的分解",
+      "summary_zh": "arXiv:2612.17452v1 发布类型：新 摘要：多模态大语言模型（MLLM）表现出强大的推理能力，但其内部推理过程和显式思维链之间的关系仍不清楚。特别是，很难确定模型对模态的语言推理是否反映了对该模态信息的真正依赖。为了解决这一差距，我们引入了部分信息分解（PID）框架来表征 MLLM 的推理信息谱。在每个推理步骤中，我们将多模态信息分解为冗余、唯一和协同信息",
+      "why_it_matters": "关注图像、视频和声音处理能力，以及生成质量、可控性与应用成本。",
+      "url": "https://arxiv.org/abs/2612.17452",
+      "source": "arXiv AI",
+      "source_type": "research",
+      "category": "多模态与视频生成",
+      "published_at": "2026-12-14T13:00:00+08:00"
+    },
+    {
+      "title_en": "When Should Agents Build Reusable Tools?",
+      "title_zh": "代理应该何时构建可重用工具？",
+      "summary_zh": "arXiv:2612.17463v1 公告类型：新 摘要：现代代理可以通过将已解决的任务转变为持久的可重用工具来随着时间的推移进行改进，但构建此类功能需要前期投资，而这种投资可能不会带来回报。我们研究在不确定的任务重现和随机工具质量的情况下，在线代理何时应该构建一个新工具，而不是修补当前任务或重用现有工具。我们将其表述为成本敏感的能力获取，并开发了需求敏感的获取（DSA），这是一种将重复估计与当前成功、持久准入和未来重用的不确定性结合起来的控制器。在可分离模型中",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://arxiv.org/abs/2612.17463",
+      "source": "arXiv AI",
+      "source_type": "research",
+      "category": "AI Agent",
+      "published_at": "2026-12-14T13:00:00+08:00"
+    },
+    {
+      "title_en": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
+      "title_zh": "MetaEnv：在工具环境综合中扩展世界复杂性",
+      "summary_zh": "arXiv:2612.17495v1 公告类型：新 摘要：训练基于大型语言模型 (LLM) 的工具使用代理需要可执行环境。最近的工作扩大了综合环境和工具的数量，但忽略了世界的复杂性、每个环境中的状态和规则的数量。因此，这些环境比它们模仿的真实服务要简单得多。为了缩小这一差距，我们建议扩大世界的复杂性，这提出了两个挑战。首先，源文档（例如 API 参考）描述了服务的接口而不是其世界。其次，复杂的世界需要针对每项服务量身定制的综合管道。",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://arxiv.org/abs/2612.17495",
+      "source": "arXiv AI",
+      "source_type": "research",
+      "category": "AI Agent",
+      "published_at": "2026-12-14T13:00:00+08:00"
+    },
+    {
+      "title_en": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
+      "title_zh": "ToolVisor：AI 代理推测工具执行的接口虚拟化",
+      "summary_zh": "arXiv:2612.17637v1 公告类型：新 摘要：AI 代理越来越多地调用修改外部服务的工具。培训、评估和规划通常需要推测性地执行此类调用：观察其后果而不暴露其副作用。由于实时写入可能是不可逆的，因此当前的实践用模拟代替了真实的工具，而模拟缺乏实时状态并且与真实服务行为存在偏差。我们推出了 ToolVisor，它通过虚拟化工具接口而不是底层服务，使实时写入工具能够安全地进行推测执行。在不释放写入或复制服务状态的情况下，ToolVisor 会保留每次写入的效果",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://arxiv.org/abs/2612.17637",
+      "source": "arXiv AI",
+      "source_type": "research",
+      "category": "AI Agent",
+      "published_at": "2026-12-14T13:00:00+08:00"
+    },
+    {
+      "title_en": "IIT Patna at \"ICDAR 2026 Competition on Information Extraction from Atomic Layer Deposition/Etching (ALD/E) Scientific Figures\"",
+      "title_zh": "IIT 巴特那参加“ICDAR 2026 从原子层沉积/蚀刻 (ALD/E) 科学图形中提取信息的竞赛”",
+      "summary_zh": "arXiv:2612.17751v1 公告类型：新 摘要：材料科学领域的科学出版物广泛依赖由不同子图面板组成的复合图来传达实验数据。将这些单独的面板自动分类为结构化的、特定领域的分类法是下游学术文档理解任务的基本先决条件，包括结构化数据提取、知识图谱填充和科学视觉问答。本文针对 ICDAR Sci-ImageMiner 竞赛的任务 1（分类）对三种视觉语言方法进行了统一比较研究",
+      "why_it_matters": "关注图像、视频和声音处理能力，以及生成质量、可控性与应用成本。",
+      "url": "https://arxiv.org/abs/2612.17751",
+      "source": "arXiv AI",
+      "source_type": "research",
+      "category": "多模态与视频生成",
+      "published_at": "2026-12-14T13:00:00+08:00"
+    },
+    {
+      "title_en": "SpectraNet: An Experimental Multimodal Spectroscopy Benchmark for Material Identification",
+      "title_zh": "SpectraNet：用于材料识别的实验性多模态光谱基准",
+      "summary_zh": "arXiv:2612.17756v1 公告类型：新 摘要：光谱材料识别结合了测量信号、参考库和化学解释。评估这些能力需要具有明确材料特性和参考空间的实验数据。我们推出了 SpectraNet，这是一个多模式资源，包含 241,194 个实验拉曼、X 射线衍射 (XRD)、红外和质谱，涵盖 50,046 个发布级材料特性。精心策划的拉曼/XRD 基准测试支持五项检索任务，具有独立的查询测量和完整的参考库。 Ram 的确定性峰值匹配实现了 60.12% 的 Recall@1",
+      "why_it_matters": "关注图像、视频和声音处理能力，以及生成质量、可控性与应用成本。",
+      "url": "https://arxiv.org/abs/2612.17756",
+      "source": "arXiv AI",
+      "source_type": "research",
+      "category": "多模态与视频生成",
+      "published_at": "2026-12-14T13:00:00+08:00"
+    },
+    {
+      "title_en": "CALM: Construct Alignment in Language Models",
+      "title_zh": "CALM：构建语言模型的一致性",
+      "summary_zh": "arXiv:2612.17769v1 公告类型：新 摘要：大型语言模型 (LLM) 和视觉语言模型 (VLM) 的评估依赖于这样的假设：评估衡量的是他们声称要评估的结构。然而，这些测量是否与构造一致仍然很大程度上未被探索，这可能导致对模型能力的错误假设。我们将构造对齐形式化为目标构造、模型行为及其评估测量之间的一致性，并引入 CALM，一个用于跨黑盒和开源基础模型评估构造对齐的框架。 CALM 使用原子语义干预",
+      "why_it_matters": "关注图像、视频和声音处理能力，以及生成质量、可控性与应用成本。",
+      "url": "https://arxiv.org/abs/2612.17769",
+      "source": "arXiv AI",
+      "source_type": "research",
+      "category": "多模态与视频生成",
+      "published_at": "2026-12-14T13:00:00+08:00"
     },
     {
       "title_en": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
@@ -85,17 +173,6 @@
       "published_at": "2026-12-12T08:11:21+08:00"
     },
     {
-      "title_en": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "title_zh": "AI 代理 Instinct 在 WhatsApp 下架之前推出了自己的应用程序",
-      "summary_zh": "Instinct 并不是唯一一个被 WhatsApp 淘汰的人工智能代理。 Twin 这样的初创公司也是如此。",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "category": "AI Agent",
-      "published_at": "2026-12-11T15:41:20+08:00"
-    },
-    {
       "title_en": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
       "title_zh": "这是黄仁勋阻止 Nvidia 芯片转移的计划",
       "summary_zh": "陷入困境的英伟达首席执行官本月第三次在国会作证。",
@@ -105,39 +182,6 @@
       "source_type": "media",
       "category": "端侧 AI 与硬件",
       "published_at": "2026-12-11T05:20:03+08:00"
-    },
-    {
-      "title_en": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "title_zh": "走进全方位：开发人员如何利用前沿人工智能代理将想法转化为模拟",
-      "summary_zh": "将模拟想法转变为可行的应用程序意味着组装资源、连接物理和渲染，并检查场景是否按预期运行。开发人员正在将前沿 AI 模型与 NVIDIA Omniverse 库相结合，以帮助完成这项工作——构建用于探索场景、调查故障和改进设计的应用程序。开发人员通过 [...] 指导人工智能代理",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "source": "NVIDIA Blog",
-      "source_type": "official",
-      "category": "AI Agent",
-      "published_at": "2026-12-11T01:00:35+08:00"
-    },
-    {
-      "title_en": "Instinct brings its AI agent to Google Messages with RCS support",
-      "title_zh": "Instinct 将其 AI 代理引入 Google Messages，并提供 RCS 支持",
-      "summary_zh": "这款人工智能助手正在通过与谷歌的合作伙伴关系扩大其影响范围，用户可以通过 RCS 与其进行交互，而无需下载新的应用程序。",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "category": "AI Agent",
-      "published_at": "2026-12-11T00:39:55+08:00"
-    },
-    {
-      "title_en": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "title_zh": "Palantir 校友押注人工智能编码工具错过了什么，估值达到 1.35B 美元",
-      "summary_zh": "随着投资者加倍投资人工智能驱动的企业软件现代化，Conduct 的估值在不到六个月的时间里上涨了 4.5 倍。",
-      "why_it_matters": "关注它对开发效率、代码质量、测试能力和软件开发流程的实际影响。",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "category": "AI Coding",
-      "published_at": "2026-12-10T21:00:00+08:00"
     },
     {
       "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
@@ -151,17 +195,6 @@
       "published_at": "2026-12-10T17:18:08+08:00"
     },
     {
-      "title_en": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "title_zh": "Carl Pei 表示，没有什么计划比人工智能可穿戴设备的挑战者更重要",
-      "summary_zh": "Pei 表示，Nothing 在其流程中还不是一家人工智能本土公司，他希望它能更快地发展。",
-      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "category": "端侧 AI 与硬件",
-      "published_at": "2026-12-10T10:00:00+08:00"
-    },
-    {
       "title_en": "Creative coding from algoraves to quantum computing",
       "title_zh": "从算法到量子计算的创意编码",
       "summary_zh": "我们与计算艺术家和开发人员 Char Stiles 坐下来讨论了不断学习而不限制自己意味着什么。从算法到量子计算的创意编码一文首先出现在 GitHub 博客上。",
@@ -171,17 +204,6 @@
       "source_type": "official",
       "category": "AI Coding",
       "published_at": "2026-12-10T02:29:37+08:00"
-    },
-    {
-      "title_en": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "title_zh": "醒来的特工：CUGA 如何倾听、行动和报告",
-      "summary_zh": "该来源未提供摘要；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "source": "Hugging Face",
-      "source_type": "official",
-      "category": "AI Agent",
-      "published_at": "2026-12-10T01:04:49+08:00"
     },
     {
       "title_en": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
@@ -204,28 +226,6 @@
       "source_type": "official",
       "category": "AI 具身智能",
       "published_at": "2026-12-04T23:30:06+08:00"
-    },
-    {
-      "title_en": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "title_zh": "欢迎Qwen 4：尖端智能设备",
-      "summary_zh": "该来源未提供摘要；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
-      "url": "https://huggingface.co/blog/qwen4",
-      "source": "Hugging Face",
-      "source_type": "official",
-      "category": "端侧 AI 与硬件",
-      "published_at": "2026-12-04T08:00:00+08:00"
-    },
-    {
-      "title_en": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-      "title_zh": "NVIDIA 的 Sam Stanwyck：超级智能、模拟和纠错突破加速了量子时间线",
-      "summary_zh": "加速计算正在帮助缩小当今的量子处理器和能够解决一些最困难的科学问题的机器之间的差距。周三，在华盛顿特区的 NVIDIA GTC 上，NVIDIA 量子产品总监 Sam Stanwyck 概述了两个方面的进展：更快地构建更好的量子硬件以及减少化学应用所需的资源，[...]",
-      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
-      "source": "NVIDIA Blog",
-      "source_type": "official",
-      "category": "端侧 AI 与硬件",
-      "published_at": "2026-12-04T01:43:50+08:00"
     }
   ],
   "source_count": 12,
