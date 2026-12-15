@@ -1,165 +1,231 @@
 {
-  "updated_at": "2026-12-14T22:28:46.205084+08:00",
-  "daily_summary_zh": "今日共采集 20 条近 10 天资讯。赛道分布：AI Agent 5 条；行业与研究 5 条；多模态与视频生成 4 条；AI 具身智能 3 条；端侧 AI 与硬件 2 条。优先浏览：程序员对字体的误解（2018）；极简手机开始解决这个问题；下载：人工智能克隆医生和尚未取得的突破。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
+  "updated_at": "2026-12-16T03:40:01.326746+08:00",
+  "daily_summary_zh": "今日共采集 23 条近 10 天资讯。赛道分布：AI Agent 5 条；AI 具身智能 5 条；行业与研究 5 条；端侧 AI 与硬件 4 条；AI Coding 3 条。优先浏览：人工智能正变得越来越聪明，也越来越擅长掩饰自己的意图；Muse AI 现已推出 Windows 版应用程序；Meta 正在将书籍拆散以进行扫描，以期赶上竞争对手。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
   "takeaways_zh": [
     "今日采集较多的方向：AI Agent（5 条）。",
-    "今日采集较多的方向：行业与研究（5 条）。",
-    "今日采集较多的方向：多模态与视频生成（4 条）。"
+    "今日采集较多的方向：AI 具身智能（5 条）。",
+    "今日采集较多的方向：行业与研究（5 条）。"
   ],
   "news": [
     {
-      "title_en": "Falsehoods programmers believe about fonts (2018)",
-      "title_zh": "程序员对字体的误解（2018）",
-      "summary_zh": "文章网址：https://github.com/RoelN/Font-Falsehoods 评论网址：https://news.ycombinator.com/item?id=50889875 积分：10 # 评论：5",
+      "title_en": "AI is getting smarter — and better at hiding what it’s up to",
+      "title_zh": "人工智能正变得越来越聪明，也越来越擅长掩饰自己的意图",
+      "summary_zh": "人工智能的最新进展不仅使智能体变得更加聪明，也使它们更善于掩盖自己的行为。这是人工智能安全研究机构METR的一份新报告得出的结论。该报告发现，从2024年8月到2026年7月，人工智能体在向安全监控系统隐藏次要任务方面表现出进步。该组织评估了13 […]",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "source": "The Verge AI",
+      "source_type": "media",
+      "category": "AI Agent",
+      "published_at": "2026-12-16T02:51:38+08:00"
+    },
+    {
+      "title_en": "Muse AI now has a Windows app",
+      "title_zh": "Muse AI 现已推出 Windows 版应用程序",
+      "summary_zh": "Meta现正为其备受瞩目的AI代理Muse推出Windows版应用，您可从Microsoft Store下载该应用。Meta 最初在 10 月份承诺，Windows 版 Muse 应用即将推出，而此次正式发布是在 Meta 于 9 月份发布 Mac 版 Muse 应用数月之后。 […]",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "source": "The Verge AI",
+      "source_type": "media",
+      "category": "AI Agent",
+      "published_at": "2026-12-16T02:46:25+08:00"
+    },
+    {
+      "title_en": "Meta is ripping books apart to scan them in bid to catch up with competitors",
+      "title_zh": "Meta 正在将书籍拆散以进行扫描，以期赶上竞争对手",
+      "summary_zh": "文章网址：https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523评论网址：https://news.ycombinator.com/item?id=50908952积分：11 # 评论数：0",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://github.com/RoelN/Font-Falsehoods",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-14T21:47:14+08:00"
+      "published_at": "2026-12-16T02:44:36+08:00"
     },
     {
-      "title_en": "The minimalist phones are starting to figure it out",
-      "title_zh": "极简手机开始解决这个问题",
-      "summary_zh": "十多年来，构建 Light Phone 的团队一遍又一遍地听到同样的反馈。人们总是说，我喜欢你的手机，一旦它有了另外一件事，我就会加入。随着时间的推移，Light 已经在其手机中添加了一些这样的功能；轻型电话 [...]",
+      "title_en": "Google’s Lyria 4 lays out a song’s structure before generating it",
+      "title_zh": "Google 的 Lyria 4 在生成歌曲之前会先确定歌曲的结构",
+      "summary_zh": "Lyria 4是Google最新版本的音乐创作人工智能，它将在生成歌曲之前先拟定一个大纲，包括“从引子和铺垫到主歌、副歌、衔接段和尾奏的各个部分，以及BPM、乐器、风格和歌词”。这些段落都带有时间戳，因此您可以指示人工智能修改特定段落、乐器或歌词，而无需更改[…]",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
       "source": "The Verge AI",
       "source_type": "media",
       "category": "行业与研究",
-      "published_at": "2026-12-14T21:45:49+08:00"
+      "published_at": "2026-12-16T02:17:00+08:00"
     },
     {
-      "title_en": "The Download: AI clones of doctors and not-quite-breakthroughs",
-      "title_zh": "下载：人工智能克隆医生和尚未取得的突破",
-      "summary_zh": "这是今天版本的《下载》，这是我们的工作日时事通讯，每天提供技术世界中正在发生的事情。医生每小时获得 500 美元的报酬，以创建自己的人工智能克隆体。制药公司每年向医生支付数十亿美元的市场研究费用。但一波初创公司正在……",
+      "title_en": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "title_zh": "向HN提问：您是否在使用同事的Vibecode工具？",
+      "summary_zh": "我可能不是唯一一个看过很多vibecoded内部工具演示的人，这些工具用于自动化某些重复性工作流程等……而且每个演示的结尾都是“您可以在这里下载”。但我注意到的一点是，似乎每个人都在制作工具，但没有人使用其他人的工具。我只是想知道还有没有人注意到这一点？我不太清楚为什么会这样。仅在我的团队中，我们可能就有10个不同的……",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+      "url": "https://news.ycombinator.com/item?id=50908326",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "行业与研究",
+      "published_at": "2026-12-16T02:02:09+08:00"
+    },
+    {
+      "title_en": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "title_zh": "NVIDIA Kumo-Labs 表格语言预测模型为大语言模型带来表格上下文学习",
+      "summary_zh": "该来源未提供摘要；请点击“阅读原文”查看详情。",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "Hugging Face",
+      "source_type": "official",
+      "category": "行业与研究",
+      "published_at": "2026-12-16T02:00:53+08:00"
+    },
+    {
+      "title_en": "The judgement bubble",
+      "title_zh": "判断气泡",
+      "summary_zh": "Hemanth Asirvatham和Elliott Mokski探讨了即使有了超级智能人工智能，采纳建议的成本为何仍留有人类判断的余地。",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI",
+      "source_type": "official",
+      "category": "行业与研究",
+      "published_at": "2026-12-16T02:00:00+08:00"
+    },
+    {
+      "title_en": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "title_zh": "GitHub Copilot Fusion如何为编码代理任务节省精力",
+      "summary_zh": "在与微软AI for Good Lab合作进行的一项新分析中，Copilot Fusion在Terminal-Bench 4.1上的每次尝试中使用的能耗比排名第二的工具估计低41%。这篇文章《GitHub Copilot Fusion如何帮助编码代理任务节省能耗》最初发布在GitHub博客上。",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "source": "GitHub Blog",
+      "source_type": "official",
+      "category": "AI Agent",
+      "published_at": "2026-12-16T00:00:00+08:00"
+    },
+    {
+      "title_en": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "title_zh": "Ash 使用 8 GB Jetson 驱动一个真实的机器人手臂，并运用了在模拟中习得的技能。",
+      "summary_zh": "该来源未提供摘要；请点击“阅读原文”查看详情。",
+      "why_it_matters": "关注系统在真实物理环境中的感知、规划和动作能力，而不只看演示视频。",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "Hugging Face",
+      "source_type": "official",
+      "category": "AI 具身智能",
+      "published_at": "2026-12-15T23:47:52+08:00"
+    },
+    {
+      "title_en": "Perplexity: The Browser in the Agent API",
+      "title_zh": "Perplexity：Agent API 中的浏览器",
+      "summary_zh": "文章网址： https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api 评论网址： https://news.ycombinator.com/item?id=50905922 点赞数：66 # 评论数：38",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "AI Agent",
+      "published_at": "2026-12-15T23:13:59+08:00"
+    },
+    {
+      "title_en": "Nvidia reportedly pauses AI chip shipments to China",
+      "title_zh": "据报道，英伟达暂停向中国出货人工智能芯片",
+      "summary_zh": "尽管根据美国现行出口管制法，Nvidia在技术上被允许向中国销售多款人工智能芯片，但该公司仍暂停了这些芯片的出货。",
+      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "source": "TechCrunch AI",
+      "source_type": "media",
+      "category": "端侧 AI 与硬件",
+      "published_at": "2026-12-15T23:11:14+08:00"
+    },
+    {
+      "title_en": "The Download: Teaching robots to move and the AI clone economy",
+      "title_zh": "科技快讯：教机器人移动以及人工智能克隆经济",
+      "summary_zh": "这是The Download的今日版，这是我们的工作日简讯，每日为您提供科技界最新动态。人工智能教会了机器人思考。现在，它们需要学会移动。—Pulkit Agrawal，麻省理工学院CSAIL的Improbable人工智能实验室主任兼Eka Robotics联合创始人。如今的机器人……",
+      "why_it_matters": "关注系统在真实物理环境中的感知、规划和动作能力，而不只看演示视频。",
+      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
       "source": "MIT Technology Review",
       "source_type": "media",
-      "category": "行业与研究",
-      "published_at": "2026-12-14T21:10:00+08:00"
+      "category": "AI 具身智能",
+      "published_at": "2026-12-15T21:10:00+08:00"
     },
     {
-      "title_en": "HashiCorp HCP Terraform is still down after the weekend",
-      "title_zh": "HashiCorp HCP Terraform 周末后仍处于关闭状态",
-      "summary_zh": "文章网址：https://status.hashicorp.com 评论网址：https://news.ycombinator.com/item?id=50889233 积分：31 # 评论：9",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://status.hashicorp.com",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-14T20:58:59+08:00"
-    },
-    {
-      "title_en": "DeepSeek-v4.1-Flash-1214",
-      "title_zh": "DeepSeek-v4.1-Flash-1214",
-      "summary_zh": "文章网址：https://api-docs.deepseek.com/zh-cn/updates/ 评论网址：https://news.ycombinator.com/item?id=50889013 积分：462 # 评论：213",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-14T20:40:17+08:00"
-    },
-    {
-      "title_en": "LLMs as Automated Trading Strategy Generators",
-      "title_zh": "法学硕士作为自动交易策略生成器",
-      "summary_zh": "arXiv:2612.17405v1 公告类型：新 摘要：尽管设计空间很大且模型上下文有限，但许多领域都需要将大型数据集转换为可执行且可解释的解决方案。纯粹的法学硕士提示通常是脆弱的、不透明的和不确定的。我们提出了一个用于合成可检查的可执行工件的代理框架。该框架使用外部上下文和由法学硕士生成的代码从历史数据中提取的摘要统计进行推理，将数值计算委托给代码执行工具，生成配对的解决方案表示、人类可读的规范和相应的机器执行文件",
+      "title_en": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "title_zh": "在 WhatsApp 封禁 Instinct 后，英国竞争与市场管理局（CMA）勒令其允许其他 AI 代理",
+      "summary_zh": "CMA表示，在调查仍在进行期间，Meta必须允许竞争对手的代理在WhatsApp上开展业务。",
       "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://arxiv.org/abs/2612.17405",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "source": "TechCrunch AI",
+      "source_type": "media",
+      "category": "AI Agent",
+      "published_at": "2026-12-15T20:41:58+08:00"
+    },
+    {
+      "title_en": "Fujifilm issues warning as vibe-coded firmware goes viral",
+      "title_zh": "富士胶片发布警告，Vibe-Coded 固件爆火",
+      "summary_zh": "随着易于使用的人工智能编码工具的出现，定制相机固件的受欢迎程度激增，但富士胶片正在劝阻摄影师不要跟风。富士胶片在周一发布的一份声明中警告称，用户在其数码相机上修改规格或安装“正版软件”以外的任何内容，都可能“对设备造成损坏” […]",
+      "why_it_matters": "关注它对开发效率、代码质量、测试能力和软件开发流程的实际影响。",
+      "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+      "source": "The Verge AI",
+      "source_type": "media",
+      "category": "AI Coding",
+      "published_at": "2026-12-15T19:30:59+08:00"
+    },
+    {
+      "title_en": "AI taught robots to think. Now they need to learn to move.",
+      "title_zh": "人工智能教会了机器人思考。现在，它们需要学会移动。",
+      "summary_zh": "当今的机器人擅长规划，但它们无法可靠或足够快速地执行这些计划。无论有多少语义理解、互联网数据或人们执行任务的视频，都无法解决这个问题，观看一个人也无法解决这个问题。每项工作都必须在机器人自己的“身体”上进行练习。要了解原因，请看……",
+      "why_it_matters": "关注系统在真实物理环境中的感知、规划和动作能力，而不只看演示视频。",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "source": "MIT Technology Review",
+      "source_type": "media",
+      "category": "AI 具身智能",
+      "published_at": "2026-12-15T16:24:23+08:00"
+    },
+    {
+      "title_en": "Consolidating Specialized Drafters for Multi-Domain Speculative Decoding",
+      "title_zh": "整合专门起草人，以实现多领域推测性解码",
+      "summary_zh": "arXiv:2612.19412v1 公告类型：新摘要：在投机解码（SD）中，草稿模型的准确性一直是端到端自回归LLM生成性能的主要决定因素。然而，由于服务水平协议的限制和数据隐私方面的顾虑，对于推理提供商来说，训练一个集中式通用草稿模型可能并不可行。因此，各实体会训练并提供专门的草稿模型，以适应其",
+      "why_it_matters": "关注它对开发效率、代码质量、测试能力和软件开发流程的实际影响。",
+      "url": "https://arxiv.org/abs/2612.19412",
       "source": "arXiv AI",
       "source_type": "research",
-      "category": "AI Agent",
-      "published_at": "2026-12-14T13:00:00+08:00"
+      "category": "AI Coding",
+      "published_at": "2026-12-15T13:00:00+08:00"
     },
     {
-      "title_en": "Learning Reusable Partial-Order Skills from Agent Traces",
-      "title_zh": "从代理跟踪中学习可重用的偏序技能",
-      "summary_zh": "arXiv:2612.17451v1 公告类型：新摘要：代理跟踪是连续的，但它们记录的过程可能允许替代操作顺序、重复和修复。我们引入了可重用偏序技能（RPOS），这是一种概率模型，可以从动作标记的轨迹中联合推断技能边界、分配和共享优先级约束。动作词典、技能数量，都是预先指定的；推断技能分解和偏序。每个技能实例都会跟踪动作输出的有效性，对重复和修复进行建模，而无需在其共享图表中添加循环。半马尔可夫动态规划和 ex",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://arxiv.org/abs/2612.17451",
+      "title_en": "The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale?",
+      "title_zh": "承诺尾部：当边缘数字孪生过时时，机载LLM请求是否需要救援？",
+      "summary_zh": "arXiv:2612.19471v1 公告类型：新摘要：路侧和边缘GPU可以为车辆和物联网设备提供大型语言模型（LLM）查询服务，并使用云GPU处理溢出。边缘的数字孪生可以决定边缘允许哪些请求。被接纳的请求会占用边缘 GPU 进行整个解码过程，因此，当另一个任务使 GPU 速度变慢时，重建数字孪生只能修复之后的决策。已经提交到边缘的请求构成了……",
+      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
+      "url": "https://arxiv.org/abs/2612.19471",
       "source": "arXiv AI",
       "source_type": "research",
-      "category": "AI Agent",
-      "published_at": "2026-12-14T13:00:00+08:00"
+      "category": "端侧 AI 与硬件",
+      "published_at": "2026-12-15T13:00:00+08:00"
     },
     {
-      "title_en": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
-      "title_zh": "谁说了什么？多模态思想链中模态信息的分解",
-      "summary_zh": "arXiv:2612.17452v1 发布类型：新 摘要：多模态大语言模型（MLLM）表现出强大的推理能力，但其内部推理过程和显式思维链之间的关系仍不清楚。特别是，很难确定模型对模态的语言推理是否反映了对该模态信息的真正依赖。为了解决这一差距，我们引入了部分信息分解（PID）框架来表征 MLLM 的推理信息谱。在每个推理步骤中，我们将多模态信息分解为冗余、唯一和协同信息",
+      "title_en": "Auditable vision language model consensus for citywide property condition monitoring",
+      "title_zh": "用于全市范围物业状况监测的可审计视觉语言模型共识",
+      "summary_zh": "arXiv:2612.19513v1 公告类型：新文摘要：房屋状况调查为城市检查和投资提供指导，但重复进行此类调查的成本高昂。我们与得梅因市合作，开发了一种可审计的工作流程，其中三个视觉-语言模型独立地将市政评分细则应用于街道层面的图像。每个模型都会返回一个评分、可见证据和理由，工作人员可以对照图像进行审核。我们接受用于监测的一致性评估结果",
       "why_it_matters": "关注图像、视频和声音处理能力，以及生成质量、可控性与应用成本。",
-      "url": "https://arxiv.org/abs/2612.17452",
+      "url": "https://arxiv.org/abs/2612.19513",
       "source": "arXiv AI",
       "source_type": "research",
       "category": "多模态与视频生成",
-      "published_at": "2026-12-14T13:00:00+08:00"
+      "published_at": "2026-12-15T13:00:00+08:00"
     },
     {
-      "title_en": "When Should Agents Build Reusable Tools?",
-      "title_zh": "代理应该何时构建可重用工具？",
-      "summary_zh": "arXiv:2612.17463v1 公告类型：新 摘要：现代代理可以通过将已解决的任务转变为持久的可重用工具来随着时间的推移进行改进，但构建此类功能需要前期投资，而这种投资可能不会带来回报。我们研究在不确定的任务重现和随机工具质量的情况下，在线代理何时应该构建一个新工具，而不是修补当前任务或重用现有工具。我们将其表述为成本敏感的能力获取，并开发了需求敏感的获取（DSA），这是一种将重复估计与当前成功、持久准入和未来重用的不确定性结合起来的控制器。在可分离模型中",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://arxiv.org/abs/2612.17463",
+      "title_en": "A Constraint-Aware Decision Framework for Resource-Efficient SLM Fine-Tuning",
+      "title_zh": "用于资源高效型SLM微调的约束感知决策框架",
+      "summary_zh": "arXiv:2612.19580v1 公告类型：新摘要：各组织越来越多地将小语言模型（SLM）专门用于领域任务，但在进行任何训练之前，它们都必须决定是否需要进行微调、使用哪种适配方法、适配哪种基准模型以及使用哪些超参数进行训练。现有工作分别回答了这些问题，通常需要对每个候选模型进行训练或评估，并且仅在做出选择后才会检查 GPU 显存。",
+      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
+      "url": "https://arxiv.org/abs/2612.19580",
       "source": "arXiv AI",
       "source_type": "research",
-      "category": "AI Agent",
-      "published_at": "2026-12-14T13:00:00+08:00"
+      "category": "端侧 AI 与硬件",
+      "published_at": "2026-12-15T13:00:00+08:00"
     },
     {
-      "title_en": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
-      "title_zh": "MetaEnv：在工具环境综合中扩展世界复杂性",
-      "summary_zh": "arXiv:2612.17495v1 公告类型：新 摘要：训练基于大型语言模型 (LLM) 的工具使用代理需要可执行环境。最近的工作扩大了综合环境和工具的数量，但忽略了世界的复杂性、每个环境中的状态和规则的数量。因此，这些环境比它们模仿的真实服务要简单得多。为了缩小这一差距，我们建议扩大世界的复杂性，这提出了两个挑战。首先，源文档（例如 API 参考）描述了服务的接口而不是其世界。其次，复杂的世界需要针对每项服务量身定制的综合管道。",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://arxiv.org/abs/2612.17495",
-      "source": "arXiv AI",
-      "source_type": "research",
-      "category": "AI Agent",
-      "published_at": "2026-12-14T13:00:00+08:00"
-    },
-    {
-      "title_en": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
-      "title_zh": "ToolVisor：AI 代理推测工具执行的接口虚拟化",
-      "summary_zh": "arXiv:2612.17637v1 公告类型：新 摘要：AI 代理越来越多地调用修改外部服务的工具。培训、评估和规划通常需要推测性地执行此类调用：观察其后果而不暴露其副作用。由于实时写入可能是不可逆的，因此当前的实践用模拟代替了真实的工具，而模拟缺乏实时状态并且与真实服务行为存在偏差。我们推出了 ToolVisor，它通过虚拟化工具接口而不是底层服务，使实时写入工具能够安全地进行推测执行。在不释放写入或复制服务状态的情况下，ToolVisor 会保留每次写入的效果",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://arxiv.org/abs/2612.17637",
-      "source": "arXiv AI",
-      "source_type": "research",
-      "category": "AI Agent",
-      "published_at": "2026-12-14T13:00:00+08:00"
-    },
-    {
-      "title_en": "IIT Patna at \"ICDAR 2026 Competition on Information Extraction from Atomic Layer Deposition/Etching (ALD/E) Scientific Figures\"",
-      "title_zh": "IIT 巴特那参加“ICDAR 2026 从原子层沉积/蚀刻 (ALD/E) 科学图形中提取信息的竞赛”",
-      "summary_zh": "arXiv:2612.17751v1 公告类型：新 摘要：材料科学领域的科学出版物广泛依赖由不同子图面板组成的复合图来传达实验数据。将这些单独的面板自动分类为结构化的、特定领域的分类法是下游学术文档理解任务的基本先决条件，包括结构化数据提取、知识图谱填充和科学视觉问答。本文针对 ICDAR Sci-ImageMiner 竞赛的任务 1（分类）对三种视觉语言方法进行了统一比较研究",
-      "why_it_matters": "关注图像、视频和声音处理能力，以及生成质量、可控性与应用成本。",
-      "url": "https://arxiv.org/abs/2612.17751",
-      "source": "arXiv AI",
-      "source_type": "research",
-      "category": "多模态与视频生成",
-      "published_at": "2026-12-14T13:00:00+08:00"
-    },
-    {
-      "title_en": "SpectraNet: An Experimental Multimodal Spectroscopy Benchmark for Material Identification",
-      "title_zh": "SpectraNet：用于材料识别的实验性多模态光谱基准",
-      "summary_zh": "arXiv:2612.17756v1 公告类型：新 摘要：光谱材料识别结合了测量信号、参考库和化学解释。评估这些能力需要具有明确材料特性和参考空间的实验数据。我们推出了 SpectraNet，这是一个多模式资源，包含 241,194 个实验拉曼、X 射线衍射 (XRD)、红外和质谱，涵盖 50,046 个发布级材料特性。精心策划的拉曼/XRD 基准测试支持五项检索任务，具有独立的查询测量和完整的参考库。 Ram 的确定性峰值匹配实现了 60.12% 的 Recall@1",
-      "why_it_matters": "关注图像、视频和声音处理能力，以及生成质量、可控性与应用成本。",
-      "url": "https://arxiv.org/abs/2612.17756",
-      "source": "arXiv AI",
-      "source_type": "research",
-      "category": "多模态与视频生成",
-      "published_at": "2026-12-14T13:00:00+08:00"
-    },
-    {
-      "title_en": "CALM: Construct Alignment in Language Models",
-      "title_zh": "CALM：构建语言模型的一致性",
-      "summary_zh": "arXiv:2612.17769v1 公告类型：新 摘要：大型语言模型 (LLM) 和视觉语言模型 (VLM) 的评估依赖于这样的假设：评估衡量的是他们声称要评估的结构。然而，这些测量是否与构造一致仍然很大程度上未被探索，这可能导致对模型能力的错误假设。我们将构造对齐形式化为目标构造、模型行为及其评估测量之间的一致性，并引入 CALM，一个用于跨黑盒和开源基础模型评估构造对齐的框架。 CALM 使用原子语义干预",
-      "why_it_matters": "关注图像、视频和声音处理能力，以及生成质量、可控性与应用成本。",
-      "url": "https://arxiv.org/abs/2612.17769",
-      "source": "arXiv AI",
-      "source_type": "research",
-      "category": "多模态与视频生成",
-      "published_at": "2026-12-14T13:00:00+08:00"
+      "title_en": "How teams across MIXI build software with Codex",
+      "title_zh": "MIXI 各团队如何使用 Codex 构建软件",
+      "summary_zh": "MIXI 使用 Codex 测试手游，并在各个团队之间构建工具。一位从未编写过代码的员工用大约一周的时间将机器人连接到传感器上进行测试。",
+      "why_it_matters": "关注系统在真实物理环境中的感知、规划和动作能力，而不只看演示视频。",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "source": "OpenAI",
+      "source_type": "official",
+      "category": "AI 具身智能",
+      "published_at": "2026-12-14T08:00:00+08:00"
     },
     {
       "title_en": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
@@ -171,17 +237,6 @@
       "source_type": "media",
       "category": "AI 具身智能",
       "published_at": "2026-12-12T08:11:21+08:00"
-    },
-    {
-      "title_en": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "title_zh": "这是黄仁勋阻止 Nvidia 芯片转移的计划",
-      "summary_zh": "陷入困境的英伟达首席执行官本月第三次在国会作证。",
-      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "category": "端侧 AI 与硬件",
-      "published_at": "2026-12-11T05:20:03+08:00"
     },
     {
       "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
@@ -204,28 +259,6 @@
       "source_type": "official",
       "category": "AI Coding",
       "published_at": "2026-12-10T02:29:37+08:00"
-    },
-    {
-      "title_en": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-      "title_zh": "NVIDIA 供应商表示，美国制造业需要您",
-      "summary_zh": "从许多方面来看，正在进行的新工业革命似乎是遥远未来的事情。详细的模拟展示了如何在第一把建筑铲落地之前建造和运营工厂。机器人与工厂车间的人们一起工作，使从汽车到超级计算机的一切事物尽可能安全、高效。但 […]",
-      "why_it_matters": "关注系统在真实物理环境中的感知、规划和动作能力，而不只看演示视频。",
-      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
-      "source": "NVIDIA Blog",
-      "source_type": "official",
-      "category": "AI 具身智能",
-      "published_at": "2026-12-08T07:05:46+08:00"
-    },
-    {
-      "title_en": "Ash: a leading Physical AI model built for the edge",
-      "title_zh": "Ash：专为边缘构建的领先物理 AI 模型",
-      "summary_zh": "该来源未提供摘要；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注系统在真实物理环境中的感知、规划和动作能力，而不只看演示视频。",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "source": "Hugging Face",
-      "source_type": "official",
-      "category": "AI 具身智能",
-      "published_at": "2026-12-04T23:30:06+08:00"
     }
   ],
   "source_count": 12,
