@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T19:48:30.894633+08:00",
-  "daily_summary_zh": "今日共采集 25 条近 10 天资讯。赛道分布：AI Agent 5 条；AI 具身智能 5 条；行业与研究 5 条；多模态与视频生成 4 条；AI Coding 3 条。优先浏览：“停止培训放射科医生”10 年后，AI 未能完成 81-93% 的完整 CT 报告；Pwned Rewind：回顾您的数据泄露历史；WebGL 2 中的体积云，在浏览器中实时渲染。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
+  "updated_at": "2026-12-17T14:06:08.317549+08:00",
+  "daily_summary_zh": "今日共采集 18 条近 10 天资讯。赛道分布：AI Agent 5 条；AI 具身智能 5 条；行业与研究 5 条；AI Coding 2 条；端侧 AI 与硬件 1 条。优先浏览：Higgsfield 如何围绕 AI 视频打造快速增长的业务；谴责 Alpöge 和 Anthropic 的反科学行为；2.3万年前埋葬在法国的一名妇女携带西伯利亚DNA。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
   "takeaways_zh": [
     "今日采集较多的方向：AI Agent（5 条）。",
     "今日采集较多的方向：AI 具身智能（5 条）。",
@@ -8,202 +8,125 @@
   ],
   "news": [
     {
-      "title_en": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-      "title_zh": "“停止培训放射科医生”10 年后，AI 未能完成 81-93% 的完整 CT 报告",
-      "summary_zh": "文章网址：https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ 评论网址：https://news.ycombinator.com/item?id=50917761 积分：88 # 评论：42",
+      "title_en": "How Higgsfield built a fast-growing business around AI video",
+      "title_zh": "Higgsfield 如何围绕 AI 视频打造快速增长的业务",
+      "summary_zh": "Higgsfield 的联合创始人解释了是什么推动了这家人工智能视频初创公司的快速增长，以及它如何保持领先于竞争对手的目标。",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-16T19:02:32+08:00"
-    },
-    {
-      "title_en": "Pwned Rewind: Your Data Breach History in Review",
-      "title_zh": "Pwned Rewind：回顾您的数据泄露历史",
-      "summary_zh": "文章网址：https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/ 评论网址：https://news.ycombinator.com/item?id=50917420 积分：14 # 评论：1",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-16T18:19:51+08:00"
-    },
-    {
-      "title_en": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-      "title_zh": "WebGL 2 中的体积云，在浏览器中实时渲染",
-      "summary_zh": "文章网址：https://cloud-lab-lovis.vercel.app 评论网址：https://news.ycombinator.com/item?id=50917360 积分：56 # 评论：10",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://cloud-lab-lovis.vercel.app",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-16T18:14:21+08:00"
-    },
-    {
-      "title_en": "Introducing AI @ Work",
-      "title_zh": "介绍人工智能@工作",
-      "summary_zh": "125 年来，我们一直在撰写有关技术如何改变世界的文章。近年来，这意味着我们将大部分注意力集中在人工智能上。我们的新闻报道深入探讨了这项技术是如何开发的、谁在建造它、它是如何工作的以及它产生了什么影响……",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
-      "source": "MIT Technology Review",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "source": "TechCrunch AI",
       "source_type": "media",
       "category": "行业与研究",
-      "published_at": "2026-12-16T18:00:00+08:00"
+      "published_at": "2026-12-17T12:53:24+08:00"
     },
     {
-      "title_en": "Fiat EV for €9990",
-      "title_zh": "菲亚特电动车售价 9990 欧元",
-      "summary_zh": "文章网址：https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore 评论网址：https://news.ycombinator.com/item?id=50917218 积分：79 # 评论：123",
+      "title_en": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "title_zh": "谴责 Alpöge 和 Anthropic 的反科学行为",
+      "summary_zh": "文章网址：https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/ 评论网址：https://news.ycombinator.com/item?id=50930674 积分：56 # 评论：37",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore",
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-16T17:57:20+08:00"
+      "published_at": "2026-12-17T12:20:49+08:00"
     },
     {
-      "title_en": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-      "title_zh": "新的 DeepSeek Flash 在人工分析编码代理指数上上涨 12 点",
-      "summary_zh": "文章网址：https://twitter.com/ArtificialAnlys/status/2133008110524805444 评论网址：https://news.ycombinator.com/item?id=50916885 积分：41 # 评论：9",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "title_en": "A woman buried in France 23k years ago carried Siberian DNA",
+      "title_zh": "2.3万年前埋葬在法国的一名妇女携带西伯利亚DNA",
+      "summary_zh": "文章网址：https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635 评论网址：https://news.ycombinator.com/item?id=50929378 积分：48 # 评论：7",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
       "source": "Hacker News",
       "source_type": "community",
-      "category": "AI Agent",
-      "published_at": "2026-12-16T17:15:56+08:00"
+      "category": "行业与研究",
+      "published_at": "2026-12-17T09:49:38+08:00"
     },
     {
-      "title_en": "Show HN: WikiTV – Watch any Wikipedia article as a live-generated TV show",
-      "title_zh": "Show HN：WikiTV – 将任何维基百科文章作为实时生成的电视节目观看",
-      "summary_zh": "你好，HN，我是 Alberto，Reactor 的联合创始人之一。我和 pen.dev 的创始人 Tom Krcha 一起制作了 WikiTV。汤姆和我都花了相当多的时间思考世界模型和实时视频，以及一旦您能够以与观看视频一样快的速度生成视频，您实际上可以构建什么。我们认为尝试这个简单的想法会很有趣：如果每篇维基百科文章都有一个观看按钮怎么办？因此我们使用 Reactor 构建了 WikiTV 作为实验。您打开一篇维基百科文章，单击“观看”，它会根据该文章编写一个剧集，并在您观看时生成实时视频。我特别喜欢维基百科的一件事是",
-      "why_it_matters": "关注图像、视频和声音处理能力，以及生成质量、可控性与应用成本。",
-      "url": "https://television.wiki/",
+      "title_en": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "title_zh": "PgBouncer 1.26.2 修复了 10 个 CVE，包括使用密码“MD5”登录",
+      "summary_zh": "文章网址：https://www.pgbouncer.org/changelog.html#pgbouncer-126x 评论网址：https://news.ycombinator.com/item?id=50928992 积分：112 # 评论：13",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
       "source": "Hacker News",
       "source_type": "community",
-      "category": "多模态与视频生成",
-      "published_at": "2026-12-16T16:57:42+08:00"
+      "category": "行业与研究",
+      "published_at": "2026-12-17T09:12:08+08:00"
     },
     {
-      "title_en": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
-      "title_zh": "由法学硕士驱动的证据约束多代理框架，用于具有闭环设计分析验证的可审计机械设计",
-      "summary_zh": "arXiv:2612.22966v1 公告类型：新摘要：解决将大语言模型（LLM）代理应用于长周期机械设计的问题，例如通过检索增强生成（RAG）检索的知识未作为计算先决条件强制执行、通过对话历史记录工程状态的不可靠表示、由于缺乏参数更改的依赖感知故障机制而传播过时的结果，以及依赖于脆弱提示而不是代码级的流程标准为了加强执行，本文提出了一种基于 LLM 的证据约束多智能体框架，以支持可审计的机械设计。时间",
+      "title_en": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "title_zh": "Meta 的 Muse 现在可以制作图像和视频，因此请做好迎接假期 AI 衰退的准备",
+      "summary_zh": "Meta 的 Muse 代理的用户现在可以生成图像和视频，并在社交媒体巨头的各种应用程序之间共享它们。",
       "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://arxiv.org/abs/2612.22966",
-      "source": "arXiv AI",
-      "source_type": "research",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "source": "TechCrunch AI",
+      "source_type": "media",
       "category": "AI Agent",
-      "published_at": "2026-12-16T13:00:00+08:00"
+      "published_at": "2026-12-17T09:09:22+08:00"
     },
     {
-      "title_en": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-      "title_zh": "SkillRefiner：根据历史特工痕迹进行离线技能精炼",
-      "summary_zh": "arXiv:2612.22969v1 公告类型：新 摘要：技能捕获帮助代理解决复杂任务的程序知识。现有的技能细化方法通过生成具有候选技能的新部署来改进这些指令，当环境不可重播或监督仅在部署后到达时，这可能成本高昂或不切实际。我们引入了 SkillRefiner，这是一种离线方法，可以根据历史执行跟踪和观察到的结果来完善已部署的代理技能。 SkillRefiner 总结长轨迹、对重复行为和故障模式进行聚类，并从每个聚类中进行有针对性的编辑。成功的集群重组",
+      "title_en": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "title_zh": "前人工智能研究人员声称 OpenAI 和 Anthropic 扭曲安全标准以保持竞争力",
+      "summary_zh": "前 OpenAI 和 Anthropic 研究人员的宣誓声明提出了商业压力、员工经济激励和激烈竞争是否会削弱公司监管自身人工智能安全实践的能力的问题。",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch AI",
+      "source_type": "media",
+      "category": "行业与研究",
+      "published_at": "2026-12-17T08:21:58+08:00"
+    },
+    {
+      "title_en": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "title_zh": "Cyera 是一家专注于代理安全的网络安全初创公司，筹集了 10 亿美元",
+      "summary_zh": "Cyera 销售一款旨在帮助公司监控和批准代理行为的软件平台，目前估值为 200 亿美元。",
       "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://arxiv.org/abs/2612.22969",
-      "source": "arXiv AI",
-      "source_type": "research",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source": "TechCrunch AI",
+      "source_type": "media",
       "category": "AI Agent",
-      "published_at": "2026-12-16T13:00:00+08:00"
+      "published_at": "2026-12-17T03:13:34+08:00"
     },
     {
-      "title_en": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
-      "title_zh": "超越完成任务：将特工的成就与他们的看法和行为脱钩",
-      "summary_zh": "arXiv:2612.22981v1 公告类型：新 摘要：任务完成和基于视觉的界面控制是计算机使用代理的相关但不同的目标。当代理在计算机任务中失败时，仅结果并不能揭示困难是否在于解决任务或与其界面交互。我们引入了 ScreenPlay，这是来自 6 个原生开源游戏项目的 90 项任务的基准测试，具有屏幕截图观察、键盘和鼠标控制以及原生结果验证。对于 45 个任务，我们还提供自然语言状态和有界符号动作，同时保留初始场景、游戏规则和 g",
+      "title_en": "OpenAI thinks AI agents need to get simpler",
+      "title_zh": "OpenAI 认为人工智能代理需要变得更简单",
+      "summary_zh": "自从围绕人工智能代理的炒作加速以来，业界为该技术的发展宣布了一个宽松的年度主题：有构思年、实验年、部署年，以及最近的真正能够处理现实世界任务的一年。 Thibault Sottiaux，OpenAI 的负责人 [...]",
       "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://arxiv.org/abs/2612.22981",
-      "source": "arXiv AI",
-      "source_type": "research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "source": "The Verge AI",
+      "source_type": "media",
       "category": "AI Agent",
-      "published_at": "2026-12-16T13:00:00+08:00"
+      "published_at": "2026-12-17T02:36:51+08:00"
     },
     {
-      "title_en": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems",
-      "title_zh": "OPTAgent：从独立求解器到部署感知求解器生态系统",
-      "summary_zh": "arXiv:2612.23020v1 公告类型：新 摘要：许多数值优化研究在固定问题设置中开发和评估单个算法或求解器组件。因此，数值优化的不断进步稳步扩展了潜在求解器方法、配置和补充程序的工具箱。这使得确定在特定问题实例上使用哪种方法变得越来越困难。此外，可用的计算资源为方法选择和配置增加了重要维度，特别是当许多问题必须使用以下方法在有限的时间内解决时",
+      "title_en": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "title_zh": "Cognition 收购 Zellic，这是几个月内第二次网络收购",
+      "summary_zh": "人工智能编码代理 Devin 的制造商收购了另一家初创公司，以开发其网络安全产品。",
       "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://arxiv.org/abs/2612.23020",
-      "source": "arXiv AI",
-      "source_type": "research",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "source": "TechCrunch AI",
+      "source_type": "media",
       "category": "AI Agent",
-      "published_at": "2026-12-16T13:00:00+08:00"
+      "published_at": "2026-12-17T02:00:00+08:00"
     },
     {
-      "title_en": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
-      "title_zh": "像 Jev 一样快速决策：剖析多模态医学推理的系统一建模",
-      "summary_zh": "arXiv:2612.23041v1 公告类型：新摘要：许多医疗决策自然是有界限的：在诊断替代方案中进行选择、回答结构化临床问题或在预定义的结果中进行选择不需要生成任意文本。然而，现代视觉语言模型 (VLM) 通常通过自回归 (AR) 生成来解决这些问题，在将其映射回决策之前逐个生成答案标记。新兴的 System One 范式（例如 Typesafe 的 Jev）提供了一种不同的方法：当已知可能的结果时，模型可以直接做出决策。然而，这些设计选择尚未得到证实。",
-      "why_it_matters": "关注图像、视频和声音处理能力，以及生成质量、可控性与应用成本。",
-      "url": "https://arxiv.org/abs/2612.23041",
-      "source": "arXiv AI",
-      "source_type": "research",
-      "category": "多模态与视频生成",
-      "published_at": "2026-12-16T13:00:00+08:00"
-    },
-    {
-      "title_en": "Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller",
-      "title_zh": "无需生成的推理：使用冻结决策模型和符号控制器求解约束",
-      "summary_zh": "arXiv:2612.23085v1 发布类型：新 摘要：大多数语言模型推理方法都有模型编写。我们询问冻结的 4B 决策模型（仅返回调用者提供的选项的校准分布并且不生成文本）可以解决多步骤约束问题到什么程度。符号控制器拥有状态、调度查询、锁定和删除答案，但从不检查约束或删除选项；每一个判断都来自于模型。它确实重申了每个数独单元包含的数字，并且大部分增益取决于这些单元列表。每次求解校准会先删除标签，然后进行置信度排序解码，ma",
+      "title_en": "How to use evals to make GitHub Copilot more effective",
+      "title_zh": "如何使用 evals 使 GitHub Copilot 更有效",
+      "summary_zh": "本分步指南将帮助您培养和提高日常使用的技能。 How to use evals to make GitHub Copilot more effective 这篇文章首先出现在 GitHub 博客上。",
       "why_it_matters": "关注它对开发效率、代码质量、测试能力和软件开发流程的实际影响。",
-      "url": "https://arxiv.org/abs/2612.23085",
-      "source": "arXiv AI",
-      "source_type": "research",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "source": "GitHub Blog",
+      "source_type": "official",
       "category": "AI Coding",
-      "published_at": "2026-12-16T13:00:00+08:00"
+      "published_at": "2026-12-17T01:31:44+08:00"
     },
     {
-      "title_en": "Seeing Between the Lines: Measuring Visual Similarity from Text Alone",
-      "title_zh": "洞察字里行间：仅从文本测量视觉相似度",
-      "summary_zh": "arXiv:2612.23330v1 公告类型：新 摘要：多模态嵌入模型将图像与其文本描述对齐，表明它们还应该捕获文本之间的视觉相似性。令人惊讶的是，我们表明情况往往并非如此：现有模型很难区分视觉上的重大变化和文本特定但感知上的次要细节。我们将这种能力正式化为一项新任务，即文本之间的视觉相似度，并引入了 VISTA（仅文本的视觉相似度），这是一个针对常见故障模式的大规模对比基准。我们进一步推出了 VISTA-CLIP，它大大提高了性能",
-      "why_it_matters": "关注图像、视频和声音处理能力，以及生成质量、可控性与应用成本。",
-      "url": "https://arxiv.org/abs/2612.23330",
-      "source": "arXiv AI",
-      "source_type": "research",
-      "category": "多模态与视频生成",
-      "published_at": "2026-12-16T13:00:00+08:00"
-    },
-    {
-      "title_en": "Where Coders Disagree: Locating the Active--Constructive Boundary in the Requested Cognitive Demand of AI Writing Feedback",
-      "title_zh": "编码员意见不一致的地方：在人工智能写作反馈的认知需求中找到主动-建设性边界",
-      "summary_zh": "arXiv:2612.23360v1 公告类型：新 摘要：人工智能工具越来越多地为 K--12 学生编写形成性反馈，但人们对如何可靠地编码此类反馈以满足其所要求的认知需求知之甚少。我们将 ICAP 框架改编成满足所要求的认知需求的标题，并将其应用于公共 6--12 年级论文 (PERSUADE 2.0) 上的 500 条人工智能生成的反馈消息。每条消息都以请求结束，因此编码实际上是在主动和建设性之间进行选择。两名人类编码员看到了反馈，但没有看到论文，他们的意见比较一致（$\\kappa = 0.48$，95\\% CI 0.33--0.63）。在 27 个分歧中，25 个分开了 Acti",
-      "why_it_matters": "关注它对开发效率、代码质量、测试能力和软件开发流程的实际影响。",
-      "url": "https://arxiv.org/abs/2612.23360",
-      "source": "arXiv AI",
-      "source_type": "research",
-      "category": "AI Coding",
-      "published_at": "2026-12-16T13:00:00+08:00"
-    },
-    {
-      "title_en": "Semi-Privileged Critics for Real-World RL",
-      "title_zh": "现实世界强化学习的半特权批评者",
-      "summary_zh": "arXiv:2612.23433v1 公告类型：新 摘要：我们引入了带有半特权批评者（SPC）的强化学习，它使用前沿视觉语言模型不仅可以分配中间奖励，而且还可以为现实世界的离策略强化学习中的批评者学习提供不对称状态调节。 SPC 建议使用前沿 VLM 为评论家提取两个信号：（i）经过验证的子任务完成后的二进制中间奖励，以及（ii）与任务进度相关的基于文本的高级状态属性，专门附加到评论家输入。中间奖励通过缩短学习期限来简化学分分配",
-      "why_it_matters": "关注图像、视频和声音处理能力，以及生成质量、可控性与应用成本。",
-      "url": "https://arxiv.org/abs/2612.23433",
-      "source": "arXiv AI",
-      "source_type": "research",
-      "category": "多模态与视频生成",
-      "published_at": "2026-12-16T13:00:00+08:00"
-    },
-    {
-      "title_en": "MANTA: Medical Answers, Natively from Text And images",
-      "title_zh": "MANTA：来自文本和图像的医学答案",
-      "summary_zh": "arXiv:2612.23439v1 公告类型：新 摘要：医疗人工智能系统通常面临一组封闭答案的决策，例如是否存在异常发现或哪种诊断适合病例。然而，生成语言模型以必须解析的自由文本来回答此类问题，并且它们缺乏处理不确定情况所需的校准置信度。我们通过 MANTA（一系列多模式决策模型）解决了这两个限制。 MANTA 采用带有结构化问题的案例（文本、图像或两者），并在一次前向传递中返回每个答案选项的校准概率，而不生成文本。 MANTA 接受 8.5 的训练",
-      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
-      "url": "https://arxiv.org/abs/2612.23439",
-      "source": "arXiv AI",
-      "source_type": "research",
-      "category": "端侧 AI 与硬件",
-      "published_at": "2026-12-16T13:00:00+08:00"
-    },
-    {
-      "title_en": "QIFSXAI-CGM: Reliability-Aware Quantum-Inspired Feature Selection for Glucose Estimation and Glycemic State Classification from Multimodal Wearable Signals",
-      "title_zh": "QIFSXAI-CGM：基于多模态可穿戴信号的葡萄糖估计和血糖状态分类的可靠性感知量子启发特征选择",
-      "summary_zh": "arXiv:2612.23494v1 公告类型：新 摘要：根据可穿戴生理信号准确估计血糖仍然具有挑战性，特别是在代表性不足的血糖范围内。传统的特征选择方法主要优化总体预测性能，可能会忽略血糖极端情况下的重大错误。本研究介绍了 QIFSXAI-CGM，这是一种可靠性感知的量子启发特征选择框架，在精确的特征预算约束下集成了全局和最差范围回归误差、特征冗余、选择器共识和模态感知采集负担。初步的可靠性意识本地",
-      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
-      "url": "https://arxiv.org/abs/2612.23494",
-      "source": "arXiv AI",
-      "source_type": "research",
-      "category": "端侧 AI 与硬件",
-      "published_at": "2026-12-16T13:00:00+08:00"
+      "title_en": "Gemini’s computer use is now free on Mac",
+      "title_zh": "Gemini 的电脑现在在 Mac 上免费使用",
+      "summary_zh": "谷歌表示，既然 macOS Gemini 应用程序中可以免费使用计算机，那么您可以让 Gemini 在桌面上处理繁琐或重复的任务。它在后台窗口中运行，您可以从聊天中观看实时预览，例如“从 PDF 中提取规格以填写网络 [...]",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "source": "The Verge AI",
+      "source_type": "media",
+      "category": "AI Agent",
+      "published_at": "2026-12-16T07:20:39+08:00"
     },
     {
       "title_en": "Will a cuter robot get physical AI into homes faster?",
@@ -228,17 +151,6 @@
       "published_at": "2026-12-15T23:47:52+08:00"
     },
     {
-      "title_en": "Nvidia reportedly pauses AI chip shipments to China",
-      "title_zh": "据报道，英伟达暂停向中国出货人工智能芯片",
-      "summary_zh": "尽管根据美国现行出口管制法，Nvidia在技术上被允许向中国销售多款人工智能芯片，但该公司仍暂停了这些芯片的出货。",
-      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "category": "端侧 AI 与硬件",
-      "published_at": "2026-12-15T23:11:14+08:00"
-    },
-    {
       "title_en": "The Download: Teaching robots to move and the AI clone economy",
       "title_zh": "科技快讯：教机器人移动以及人工智能克隆经济",
       "summary_zh": "这是The Download的今日版，这是我们的工作日简讯，每日为您提供科技界最新动态。人工智能教会了机器人思考。现在，它们需要学会移动。—Pulkit Agrawal，麻省理工学院CSAIL的Improbable人工智能实验室主任兼Eka Robotics联合创始人。如今的机器人……",
@@ -248,17 +160,6 @@
       "source_type": "media",
       "category": "AI 具身智能",
       "published_at": "2026-12-15T21:10:00+08:00"
-    },
-    {
-      "title_en": "Fujifilm issues warning as vibe-coded firmware goes viral",
-      "title_zh": "富士胶片发布警告，Vibe-Coded 固件爆火",
-      "summary_zh": "随着易于使用的人工智能编码工具的出现，定制相机固件的受欢迎程度激增，但富士胶片正在劝阻摄影师不要跟风。富士胶片在周一发布的一份声明中警告称，用户在其数码相机上修改规格或安装“正版软件”以外的任何内容，都可能“对设备造成损坏” […]",
-      "why_it_matters": "关注它对开发效率、代码质量、测试能力和软件开发流程的实际影响。",
-      "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-      "source": "The Verge AI",
-      "source_type": "media",
-      "category": "AI Coding",
-      "published_at": "2026-12-15T19:30:59+08:00"
     },
     {
       "title_en": "AI taught robots to think. Now they need to learn to move.",
@@ -281,6 +182,28 @@
       "source_type": "official",
       "category": "AI 具身智能",
       "published_at": "2026-12-14T08:00:00+08:00"
+    },
+    {
+      "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "title_zh": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别",
+      "summary_zh": "该来源未提供摘要；请点击“阅读原文”查看详情。",
+      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "Hugging Face",
+      "source_type": "official",
+      "category": "端侧 AI 与硬件",
+      "published_at": "2026-12-10T17:18:08+08:00"
+    },
+    {
+      "title_en": "Creative coding from algoraves to quantum computing",
+      "title_zh": "从算法到量子计算的创意编码",
+      "summary_zh": "我们与计算艺术家和开发人员 Char Stiles 坐下来讨论了不断学习而不限制自己意味着什么。从算法到量子计算的创意编码一文首先出现在 GitHub 博客上。",
+      "why_it_matters": "关注它对开发效率、代码质量、测试能力和软件开发流程的实际影响。",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "source": "GitHub Blog",
+      "source_type": "official",
+      "category": "AI Coding",
+      "published_at": "2026-12-10T02:29:37+08:00"
     }
   ],
   "source_count": 12,
