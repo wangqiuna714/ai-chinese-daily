@@ -1,55 +1,132 @@
 {
-  "updated_at": "2026-12-17T14:06:08.317549+08:00",
-  "daily_summary_zh": "今日共采集 18 条近 10 天资讯。赛道分布：AI Agent 5 条；AI 具身智能 5 条；行业与研究 5 条；AI Coding 2 条；端侧 AI 与硬件 1 条。优先浏览：Higgsfield 如何围绕 AI 视频打造快速增长的业务；谴责 Alpöge 和 Anthropic 的反科学行为；2.3万年前埋葬在法国的一名妇女携带西伯利亚DNA。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
+  "updated_at": "2026-12-18T13:36:47.894152+08:00",
+  "daily_summary_zh": "今日共采集 20 条近 10 天资讯。赛道分布：AI Agent 5 条；行业与研究 5 条；AI Coding 4 条；AI 具身智能 3 条；端侧 AI 与硬件 3 条。优先浏览：使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要；您所在城市的Hacker News社区；Relic-Y2K 是一个新模型，其知识截止日期为 1999 年 12 月 31 日。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
   "takeaways_zh": [
     "今日采集较多的方向：AI Agent（5 条）。",
-    "今日采集较多的方向：AI 具身智能（5 条）。",
-    "今日采集较多的方向：行业与研究（5 条）。"
+    "今日采集较多的方向：行业与研究（5 条）。",
+    "今日采集较多的方向：AI Coding（4 条）。"
   ],
   "news": [
     {
-      "title_en": "How Higgsfield built a fast-growing business around AI video",
-      "title_zh": "Higgsfield 如何围绕 AI 视频打造快速增长的业务",
-      "summary_zh": "Higgsfield 的联合创始人解释了是什么推动了这家人工智能视频初创公司的快速增长，以及它如何保持领先于竞争对手的目标。",
+      "title_en": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "title_zh": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要",
+      "summary_zh": "该来源未提供摘要；请点击“阅读原文”查看详情。",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face",
+      "source_type": "official",
+      "category": "行业与研究",
+      "published_at": "2026-12-18T13:00:13+08:00"
+    },
+    {
+      "title_en": "The Hacker News community in your city",
+      "title_zh": "您所在城市的Hacker News社区",
+      "summary_zh": "文章网址：https://meet.hn 评论网址：https://news.ycombinator.com/item?id=50947153 积分：14 # 评论：1",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://meet.hn",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "行业与研究",
+      "published_at": "2026-12-18T12:55:30+08:00"
+    },
+    {
+      "title_en": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "title_zh": "Relic-Y2K 是一个新模型，其知识截止日期为 1999 年 12 月 31 日",
+      "summary_zh": "文章网址：https://www.gr.inc/releases/relic 评论网址：https://news.ycombinator.com/item?id=50946994 积分：6 # 评论：2",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://www.gr.inc/releases/relic",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "行业与研究",
+      "published_at": "2026-12-18T12:32:10+08:00"
+    },
+    {
+      "title_en": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "title_zh": "在机器代码级别正式验证信号的安全性",
+      "summary_zh": "文章网址：https://arxiv.org/abs/2612.26424 评论网址：https://news.ycombinator.com/item?id=50946331 积分：33 # 评论：7",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://arxiv.org/abs/2612.26424",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "行业与研究",
+      "published_at": "2026-12-18T10:53:49+08:00"
+    },
+    {
+      "title_en": "GCC, Clang and Rust string sorting is quadratically slow",
+      "title_zh": "GCC、Clang 和 Rust 字符串排序速度呈二次方慢",
+      "summary_zh": "文章网址：https://github.com/tczajka/slow-sort 评论网址：https://news.ycombinator.com/item?id=50946046 积分：18 # 评论：7",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://github.com/tczajka/slow-sort",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "行业与研究",
+      "published_at": "2026-12-18T10:14:33+08:00"
+    },
+    {
+      "title_en": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "title_zh": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题",
+      "summary_zh": "从 GitHub Copilot Day 获取您最关心的问题的答案，从 Copilot Fusion 如何选择模型到微调代码审查、构建自动化以及保持 AI 成本可预测。 GitHub Copilot Fusion 如何选择模型的帖子以及 GitHub Copilot Day 的其他问题首先出现在 GitHub 博客 上。",
+      "why_it_matters": "关注它对开发效率、代码质量、测试能力和软件开发流程的实际影响。",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "source": "GitHub Blog",
+      "source_type": "official",
+      "category": "AI Coding",
+      "published_at": "2026-12-18T07:34:10+08:00"
+    },
+    {
+      "title_en": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "title_zh": "卢特尼克表示，他将需要技术来“破坏”走私到中国的芯片和 GPU",
+      "summary_zh": "卢特尼克希望要求芯片制造商在受出口管制的芯片中添加软件，如果这些芯片最终被运往禁止地点，那么这些软件将无法使用。",
+      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
       "source": "TechCrunch AI",
       "source_type": "media",
-      "category": "行业与研究",
-      "published_at": "2026-12-17T12:53:24+08:00"
+      "category": "端侧 AI 与硬件",
+      "published_at": "2026-12-18T03:55:41+08:00"
     },
     {
-      "title_en": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-      "title_zh": "谴责 Alpöge 和 Anthropic 的反科学行为",
-      "summary_zh": "文章网址：https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/ 评论网址：https://news.ycombinator.com/item?id=50930674 积分：56 # 评论：37",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+      "title_en": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "title_zh": "显示 HN：白板 (YC W26) – 10k 行 PR 的代码审查",
+      "summary_zh": "您好，我们是 Whiteboard 的联合创始人，该工具可将 Pull 请求转化为视觉效果丰富的交互式 RFC。它类似于 Anthropic [1] 的内部代码审查工具。每个白板都以侧重于软件架构的视频和图表开始。您可以单击每个图表来缩小到实际的逐行差异，就像在地图上所做的那样。由于它是一个相当直观的工具，我们的网站上有很多示例您可以仔细阅读：https://whiteboard.build。我们为自己构建了白板。尽管使用了AI编码和代码审查工具，如CodeRabbit或Greptile，我们仍然发现很难通过Mitchell Hashimoto的“白板”",
+      "why_it_matters": "关注它对开发效率、代码质量、测试能力和软件开发流程的实际影响。",
+      "url": "https://whiteboard.build/",
       "source": "Hacker News",
       "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-17T12:20:49+08:00"
+      "category": "AI Coding",
+      "published_at": "2026-12-18T03:35:30+08:00"
     },
     {
-      "title_en": "A woman buried in France 23k years ago carried Siberian DNA",
-      "title_zh": "2.3万年前埋葬在法国的一名妇女携带西伯利亚DNA",
-      "summary_zh": "文章网址：https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635 评论网址：https://news.ycombinator.com/item?id=50929378 积分：48 # 评论：7",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-17T09:49:38+08:00"
+      "title_en": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "title_zh": "英伟达董事会被要求明年就芯片走私问题公开作证",
+      "summary_zh": "愤怒的立法者希望获得有关英伟达在涉嫌向中国走私人工智能芯片中所扮演角色的更多答案。",
+      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "source": "TechCrunch AI",
+      "source_type": "media",
+      "category": "端侧 AI 与硬件",
+      "published_at": "2026-12-18T01:42:57+08:00"
     },
     {
-      "title_en": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-      "title_zh": "PgBouncer 1.26.2 修复了 10 个 CVE，包括使用密码“MD5”登录",
-      "summary_zh": "文章网址：https://www.pgbouncer.org/changelog.html#pgbouncer-126x 评论网址：https://news.ycombinator.com/item?id=50928992 积分：112 # 评论：13",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-17T09:12:08+08:00"
+      "title_en": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "title_zh": "走进全方位：开发人员如何利用前沿人工智能代理将想法转化为模拟",
+      "summary_zh": "将模拟想法转变为可行的应用程序意味着组装资源、连接物理和渲染，并检查场景是否按预期运行。开发人员正在将前沿 AI 模型与 NVIDIA Omniverse 库相结合，以帮助完成这项工作——构建用于探索场景、调查故障和改进设计的应用程序。开发人员通过 [...] 指导人工智能代理",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "source": "NVIDIA Blog",
+      "source_type": "official",
+      "category": "AI Agent",
+      "published_at": "2026-12-18T01:00:35+08:00"
+    },
+    {
+      "title_en": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "title_zh": "Pocket 表示已售出 60 万台设备，准备推出工作自动化代理",
+      "summary_zh": "Pocket 目前的年化运行收入为 2 亿美元，高于今年早些时候的 1 亿美元，软件占其收入的 30% 至 40%。",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "source": "TechCrunch AI",
+      "source_type": "media",
+      "category": "AI Agent",
+      "published_at": "2026-12-18T01:00:00+08:00"
     },
     {
       "title_en": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
@@ -63,26 +140,15 @@
       "published_at": "2026-12-17T09:09:22+08:00"
     },
     {
-      "title_en": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "title_zh": "前人工智能研究人员声称 OpenAI 和 Anthropic 扭曲安全标准以保持竞争力",
-      "summary_zh": "前 OpenAI 和 Anthropic 研究人员的宣誓声明提出了商业压力、员工经济激励和激烈竞争是否会削弱公司监管自身人工智能安全实践的能力的问题。",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "category": "行业与研究",
-      "published_at": "2026-12-17T08:21:58+08:00"
-    },
-    {
-      "title_en": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "title_zh": "Cyera 是一家专注于代理安全的网络安全初创公司，筹集了 10 亿美元",
-      "summary_zh": "Cyera 销售一款旨在帮助公司监控和批准代理行为的软件平台，目前估值为 200 亿美元。",
+      "title_en": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "title_zh": "谁对人工智能代理用你的钱做什么负责？没有人确定",
+      "summary_zh": "过去几个月，包括花旗银行、美国银行和摩根大通在内的金融机构都警告他们的客户：如果你让人工智能代理访问你的账户，请不要向我们哭诉。随着用户开始允许代理访问他们生活中的几乎所有内容，机构正在专门为策略添加部分[...]",
       "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "source": "TechCrunch AI",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "source": "The Verge AI",
       "source_type": "media",
       "category": "AI Agent",
-      "published_at": "2026-12-17T03:13:34+08:00"
+      "published_at": "2026-12-17T06:15:17+08:00"
     },
     {
       "title_en": "OpenAI thinks AI agents need to get simpler",
@@ -96,17 +162,6 @@
       "published_at": "2026-12-17T02:36:51+08:00"
     },
     {
-      "title_en": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "title_zh": "Cognition 收购 Zellic，这是几个月内第二次网络收购",
-      "summary_zh": "人工智能编码代理 Devin 的制造商收购了另一家初创公司，以开发其网络安全产品。",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "category": "AI Agent",
-      "published_at": "2026-12-17T02:00:00+08:00"
-    },
-    {
       "title_en": "How to use evals to make GitHub Copilot more effective",
       "title_zh": "如何使用 evals 使 GitHub Copilot 更有效",
       "summary_zh": "本分步指南将帮助您培养和提高日常使用的技能。 How to use evals to make GitHub Copilot more effective 这篇文章首先出现在 GitHub 博客上。",
@@ -116,28 +171,6 @@
       "source_type": "official",
       "category": "AI Coding",
       "published_at": "2026-12-17T01:31:44+08:00"
-    },
-    {
-      "title_en": "Gemini’s computer use is now free on Mac",
-      "title_zh": "Gemini 的电脑现在在 Mac 上免费使用",
-      "summary_zh": "谷歌表示，既然 macOS Gemini 应用程序中可以免费使用计算机，那么您可以让 Gemini 在桌面上处理繁琐或重复的任务。它在后台窗口中运行，您可以从聊天中观看实时预览，例如“从 PDF 中提取规格以填写网络 [...]",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "source": "The Verge AI",
-      "source_type": "media",
-      "category": "AI Agent",
-      "published_at": "2026-12-16T07:20:39+08:00"
-    },
-    {
-      "title_en": "Will a cuter robot get physical AI into homes faster?",
-      "title_zh": "更可爱的机器人会更快地将物理人工智能带入家庭吗？",
-      "summary_zh": "Tuesday Labs 押注，可爱又让人产生共鸣的机器人将比终结者之类的机器人更快地进入家庭。",
-      "why_it_matters": "关注系统在真实物理环境中的感知、规划和动作能力，而不只看演示视频。",
-      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "category": "AI 具身智能",
-      "published_at": "2026-12-16T04:28:45+08:00"
     },
     {
       "title_en": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
@@ -160,17 +193,6 @@
       "source_type": "media",
       "category": "AI 具身智能",
       "published_at": "2026-12-15T21:10:00+08:00"
-    },
-    {
-      "title_en": "AI taught robots to think. Now they need to learn to move.",
-      "title_zh": "人工智能教会了机器人思考。现在，它们需要学会移动。",
-      "summary_zh": "当今的机器人擅长规划，但它们无法可靠或足够快速地执行这些计划。无论有多少语义理解、互联网数据或人们执行任务的视频，都无法解决这个问题，观看一个人也无法解决这个问题。每项工作都必须在机器人自己的“身体”上进行练习。要了解原因，请看……",
-      "why_it_matters": "关注系统在真实物理环境中的感知、规划和动作能力，而不只看演示视频。",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "source": "MIT Technology Review",
-      "source_type": "media",
-      "category": "AI 具身智能",
-      "published_at": "2026-12-15T16:24:23+08:00"
     },
     {
       "title_en": "How teams across MIXI build software with Codex",
