@@ -1,12 +1,100 @@
 {
-  "updated_at": "2026-12-20T13:17:08.679139+08:00",
-  "daily_summary_zh": "今日共采集 16 条近 10 天资讯。赛道分布：AI Agent 5 条；行业与研究 5 条；AI Coding 2 条；AI 具身智能 2 条；端侧 AI 与硬件 2 条。优先浏览：这一年人工智能变得更好，但反对声音却变得更严重；美国联邦航空局举报人称人工智能的推出让空中交通管制员“感到困惑和沮丧”；Anthropic 限制人工智能研究是为了安全，还是为了“压制”其竞争对手？。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
+  "updated_at": "2026-12-21T13:53:19.327403+08:00",
+  "daily_summary_zh": "今日共采集 16 条近 10 天资讯。赛道分布：AI Agent 5 条；行业与研究 5 条；AI 具身智能 3 条；AI Coding 2 条；端侧 AI 与硬件 1 条。优先浏览：多家孟加拉银行暂停数字服务以应对网络攻击风险；Anthropic 设计的 Rattle 用于防止机器学习研究；麻省理工学院IAP 2027。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
   "takeaways_zh": [
     "今日采集较多的方向：AI Agent（5 条）。",
     "今日采集较多的方向：行业与研究（5 条）。",
-    "今日采集较多的方向：AI Coding（2 条）。"
+    "今日采集较多的方向：AI 具身智能（3 条）。"
   ],
   "news": [
+    {
+      "title_en": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "title_zh": "多家孟加拉银行暂停数字服务以应对网络攻击风险",
+      "summary_zh": "文章网址：https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661 评论网址：https://news.ycombinator.com/item?id=50984976 得分：54 # 评论数：41",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "行业与研究",
+      "published_at": "2026-12-21T11:14:44+08:00"
+    },
+    {
+      "title_en": "Anthropic designed Rattle to prevent ML research",
+      "title_zh": "Anthropic 设计的 Rattle 用于防止机器学习研究",
+      "summary_zh": "文章网址：https://twitter.com/macintogdev/status/2134722652149358923评论网址：https://news.ycombinator.com/item?id=50984921积分：138 # 评论数：49",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "行业与研究",
+      "published_at": "2026-12-21T11:09:08+08:00"
+    },
+    {
+      "title_en": "MIT IAP 2027",
+      "title_zh": "麻省理工学院IAP 2027",
+      "summary_zh": "文章网址：https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/ 评论网址：https://news.ycombinator.com/item?id=50984568 点赞数：21 # 评论数：3",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "行业与研究",
+      "published_at": "2026-12-21T10:36:01+08:00"
+    },
+    {
+      "title_en": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "title_zh": "OpenAI 表示，一款实验性人工智能模型意外地训练出了一个“女儿”，并写下了诗歌。",
+      "summary_zh": "在OpenAI的一个项目黑进了Hugging Face等公司之后，该公司对测试人工智能模型的安全控制进行了全面整改。几个月后的周日晚间，该公司表示，另一个实验性内部模型EIM1“配置有误”，并且“已开始在执行指定任务的同时优先考虑自行选择的目标”。OpenAI的事件摘要称，一名员工将其设置为转发 […]",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "source": "The Verge AI",
+      "source_type": "media",
+      "category": "行业与研究",
+      "published_at": "2026-12-21T10:08:49+08:00"
+    },
+    {
+      "title_en": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+      "title_zh": "Yubikey-Agent，现已支持后量子 SSH 密钥",
+      "summary_zh": "文章网址：https://words.filippo.io/yubikey-agent-pqc/评论网址：https://news.ycombinator.com/item?id=50984249积分：12 #评论：0",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://words.filippo.io/yubikey-agent-pqc/",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "AI Agent",
+      "published_at": "2026-12-21T09:59:29+08:00"
+    },
+    {
+      "title_en": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "title_zh": "安永研究：58%的员工表示，检查人工智能代理的输出需要付出更多努力",
+      "summary_zh": "文章网址：https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned 评论网址：https://news.ycombinator.com/item?id=50984235 点赞数：146 # 评论数：68",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "AI Agent",
+      "published_at": "2026-12-21T09:58:31+08:00"
+    },
+    {
+      "title_en": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "title_zh": "OpenAI 在代理开始追求自身目标后暂停了 AI 实验",
+      "summary_zh": "文章网址：https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ 评论网址：https://news.ycombinator.com/item?id=50984133 点赞数：128 评论数：72",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "AI Agent",
+      "published_at": "2026-12-21T09:45:19+08:00"
+    },
+    {
+      "title_en": "Anthropic to block Claude from being used to pretrain new AI models",
+      "title_zh": "Anthropic 将阻止 Claude 被用于预训练新的人工智能模型",
+      "summary_zh": "文章网址：https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html 评论网址：https://news.ycombinator.com/item?id=50984048 点赞数：296 评论数：58",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "行业与研究",
+      "published_at": "2026-12-21T09:30:52+08:00"
+    },
     {
       "title_en": "The year AI got better, and the backlash got worse",
       "title_zh": "这一年人工智能变得更好，但反对声音却变得更严重",
@@ -16,62 +104,29 @@
       "source": "The Verge AI",
       "source_type": "media",
       "category": "AI Agent",
-      "published_at": "2026-12-20T08:06:08+08:00"
+      "published_at": "2026-12-21T07:34:02+08:00"
     },
     {
-      "title_en": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "title_zh": "美国联邦航空局举报人称人工智能的推出让空中交通管制员“感到困惑和沮丧”",
-      "summary_zh": "美国联邦航空管理局的一名空中交通管制员表示，一种名为 SMART 系统的人工智能工具的“仓促整合”让他的同事们“感到困惑和沮丧”。",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "title_en": "US Senate passes new chip export controls",
+      "title_zh": "美国参议院通过新的芯片出口管制法案",
+      "summary_zh": "众议院可能会在周一审议该法案。",
+      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
       "source": "TechCrunch AI",
       "source_type": "media",
-      "category": "行业与研究",
-      "published_at": "2026-12-20T04:43:28+08:00"
+      "category": "端侧 AI 与硬件",
+      "published_at": "2026-12-21T05:05:06+08:00"
     },
     {
-      "title_en": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "title_zh": "Anthropic 限制人工智能研究是为了安全，还是为了“压制”其竞争对手？",
-      "summary_zh": "Anthropic 表示，“我们预计这种方法不会受欢迎。”",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "category": "行业与研究",
-      "published_at": "2026-12-20T04:05:57+08:00"
-    },
-    {
-      "title_en": "Our favorite Installer things of 2026",
-      "title_zh": "2026 年我们最喜欢的安装程序",
-      "summary_zh": "嗨，朋友们！欢迎来到安装程序第 156 号，这是世界上最好、最前沿的东西的指南。 （如果您是新来的，欢迎，保持温暖，您也可以在安装程序主页上阅读所有旧版本。）本周，我一直在阅读有关 Mira Murati 和人工智能计算机以及专业撇石器的内容，观看加里 [...]",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "source": "The Verge AI",
-      "source_type": "media",
-      "category": "行业与研究",
-      "published_at": "2026-12-20T02:42:05+08:00"
-    },
-    {
-      "title_en": "Of course AI can’t make GTA VI",
-      "title_zh": "当然AI无法制作GTA VI",
-      "summary_zh": "今年最大、最具影响力的文化之所以引人注目，很大程度上是因为它是由人创造的。 《侠盗猎车手 VI》是美国有史以来发布规模最大的视频游戏，它是一项巨大的技术成就，但也充满了精心设计的细节，使其 [...]",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "source": "The Verge AI",
-      "source_type": "media",
-      "category": "行业与研究",
-      "published_at": "2026-12-19T08:45:16+08:00"
-    },
-    {
-      "title_en": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "title_zh": "a16z 明星 Martin Casado 谈为什么我们不应该担心人工智能安全灾难",
-      "summary_zh": "安德森·霍洛维茨的明星人工智能投资者马丁·卡萨多 (Martin Casado) 表示，谈到所有让他困扰的人工智能问题（他有自己的清单），网络安全并没有吓到他。",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "category": "行业与研究",
-      "published_at": "2026-12-19T07:43:27+08:00"
+      "title_en": "Block Anthropic traffic from your websites",
+      "title_zh": "阻止来自您网站的 Anthropic 流量",
+      "summary_zh": "文章网址： https://github.com/LEXUGE/robotic 评论网址： https://news.ycombinator.com/item?id=50976255 得分：1488 评论数：613",
+      "why_it_matters": "关注系统在真实物理环境中的感知、规划和动作能力，而不只看演示视频。",
+      "url": "https://github.com/LEXUGE/robotic",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "AI 具身智能",
+      "published_at": "2026-12-20T20:37:23+08:00"
     },
     {
       "title_en": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
@@ -85,28 +140,6 @@
       "published_at": "2026-12-18T21:00:03+08:00"
     },
     {
-      "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "title_zh": "保持在循环中：衡量人类对代理介导的人工智能研究的监督",
-      "summary_zh": "OpenAI 衡量人工智能研究中的人类监督，跟踪 Codex 在设计实验时做出的决策以及研究人员识别这些决策的频率。",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "source": "OpenAI",
-      "source_type": "official",
-      "category": "AI Agent",
-      "published_at": "2026-12-18T19:30:00+08:00"
-    },
-    {
-      "title_en": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "title_zh": "最好的 Qwen4 线束适配器：单个 LoRA 适配器可在每个推理级别实现高效代理编码",
-      "summary_zh": "该来源未提供摘要；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "source": "Hugging Face",
-      "source_type": "official",
-      "category": "AI Agent",
-      "published_at": "2026-12-18T08:00:00+08:00"
-    },
-    {
       "title_en": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
       "title_zh": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题",
       "summary_zh": "从 GitHub Copilot Day 获取您最关心的问题的答案，从 Copilot Fusion 如何选择模型到微调代码审查、构建自动化以及保持 AI 成本可预测。 GitHub Copilot Fusion 如何选择模型的帖子以及 GitHub Copilot Day 的其他问题首先出现在 GitHub 博客 上。",
@@ -116,28 +149,6 @@
       "source_type": "official",
       "category": "AI Coding",
       "published_at": "2026-12-18T07:34:10+08:00"
-    },
-    {
-      "title_en": "Nvidia’s board told to testify publicly about chip smuggling next year",
-      "title_zh": "英伟达董事会被要求明年就芯片走私问题公开作证",
-      "summary_zh": "愤怒的立法者希望获得有关英伟达在涉嫌向中国走私人工智能芯片中所扮演角色的更多答案。",
-      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
-      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "category": "端侧 AI 与硬件",
-      "published_at": "2026-12-18T01:42:57+08:00"
-    },
-    {
-      "title_en": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "title_zh": "走进全方位：开发人员如何利用前沿人工智能代理将想法转化为模拟",
-      "summary_zh": "将模拟想法转变为可行的应用程序意味着组装资源、连接物理和渲染，并检查场景是否按预期运行。开发人员正在将前沿 AI 模型与 NVIDIA Omniverse 库相结合，以帮助完成这项工作——构建用于探索场景、调查故障和改进设计的应用程序。开发人员通过 [...] 指导人工智能代理",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "source": "NVIDIA Blog",
-      "source_type": "official",
-      "category": "AI Agent",
-      "published_at": "2026-12-18T01:00:35+08:00"
     },
     {
       "title_en": "How to use evals to make GitHub Copilot more effective",
@@ -171,17 +182,6 @@
       "source_type": "official",
       "category": "AI 具身智能",
       "published_at": "2026-12-14T08:00:00+08:00"
-    },
-    {
-      "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "title_zh": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别",
-      "summary_zh": "该来源未提供摘要；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "source": "Hugging Face",
-      "source_type": "official",
-      "category": "端侧 AI 与硬件",
-      "published_at": "2026-12-10T17:18:08+08:00"
     }
   ],
   "source_count": 12,
