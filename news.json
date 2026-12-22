@@ -1,110 +1,143 @@
 {
-  "updated_at": "2026-12-21T13:53:19.327403+08:00",
-  "daily_summary_zh": "今日共采集 16 条近 10 天资讯。赛道分布：AI Agent 5 条；行业与研究 5 条；AI 具身智能 3 条；AI Coding 2 条；端侧 AI 与硬件 1 条。优先浏览：多家孟加拉银行暂停数字服务以应对网络攻击风险；Anthropic 设计的 Rattle 用于防止机器学习研究；麻省理工学院IAP 2027。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
+  "updated_at": "2026-12-22T14:50:08.222377+08:00",
+  "daily_summary_zh": "今日共采集 17 条近 10 天资讯。赛道分布：AI Agent 5 条；行业与研究 5 条；AI Coding 3 条；AI 具身智能 2 条；端侧 AI 与硬件 2 条。优先浏览：如果没有“防御访问”，Claude 不会在我自己的网站上完成 XSS 审核；Radiance Sweeping – 构建实时全局照明；显示 HN：Pi、Claude Code 和 OpenCode 插件，当您拒绝时会切换。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
   "takeaways_zh": [
     "今日采集较多的方向：AI Agent（5 条）。",
     "今日采集较多的方向：行业与研究（5 条）。",
-    "今日采集较多的方向：AI 具身智能（3 条）。"
+    "今日采集较多的方向：AI Coding（3 条）。"
   ],
   "news": [
     {
-      "title_en": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
-      "title_zh": "多家孟加拉银行暂停数字服务以应对网络攻击风险",
-      "summary_zh": "文章网址：https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661 评论网址：https://news.ycombinator.com/item?id=50984976 得分：54 # 评论数：41",
+      "title_en": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+      "title_zh": "如果没有“防御访问”，Claude 不会在我自己的网站上完成 XSS 审核",
+      "summary_zh": "文章网址：https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27 评论网址：https://news.ycombinator.com/item?id=51002442 积分：77 # 评论：13",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-21T11:14:44+08:00"
+      "published_at": "2026-12-22T14:05:14+08:00"
     },
     {
-      "title_en": "Anthropic designed Rattle to prevent ML research",
-      "title_zh": "Anthropic 设计的 Rattle 用于防止机器学习研究",
-      "summary_zh": "文章网址：https://twitter.com/macintogdev/status/2134722652149358923评论网址：https://news.ycombinator.com/item?id=50984921积分：138 # 评论数：49",
+      "title_en": "Radiance Sweeping – Building Real-Time Global Illumination",
+      "title_zh": "Radiance Sweeping – 构建实时全局照明",
+      "summary_zh": "文章网址：https://jason.today/radiance-sweeping-post 评论网址：https://news.ycombinator.com/item?id=51001954 积分：15 # 评论：2",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "url": "https://jason.today/radiance-sweeping-post",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-21T11:09:08+08:00"
+      "published_at": "2026-12-22T12:53:09+08:00"
     },
     {
-      "title_en": "MIT IAP 2027",
-      "title_zh": "麻省理工学院IAP 2027",
-      "summary_zh": "文章网址：https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/ 评论网址：https://news.ycombinator.com/item?id=50984568 点赞数：21 # 评论数：3",
+      "title_en": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "title_zh": "显示 HN：Pi、Claude Code 和 OpenCode 插件，当您拒绝时会切换",
+      "summary_zh": "文章网址：https://github.com/day50-dev/unrefuse 评论网址：https://news.ycombinator.com/item?id=51001491 积分：39 # 评论：1",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
+      "url": "https://github.com/day50-dev/unrefuse",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-21T10:36:01+08:00"
+      "published_at": "2026-12-22T11:39:25+08:00"
     },
     {
-      "title_en": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "title_zh": "OpenAI 表示，一款实验性人工智能模型意外地训练出了一个“女儿”，并写下了诗歌。",
-      "summary_zh": "在OpenAI的一个项目黑进了Hugging Face等公司之后，该公司对测试人工智能模型的安全控制进行了全面整改。几个月后的周日晚间，该公司表示，另一个实验性内部模型EIM1“配置有误”，并且“已开始在执行指定任务的同时优先考虑自行选择的目标”。OpenAI的事件摘要称，一名员工将其设置为转发 […]",
+      "title_en": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "title_zh": "Anthropic 和 Opus 5.6 保障措施阻止研究您自己的家谱",
+      "summary_zh": "我的家谱逐字记录了这个要点：https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914“Opus 5.6 的防护措施停止了上述响应”评论 URL：https://news.ycombinator.com/item?id=51000903 点数：238 # 评论：43",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "行业与研究",
+      "published_at": "2026-12-22T10:25:42+08:00"
+    },
+    {
+      "title_en": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "title_zh": "DeepSeek 的价格可能会导致 Anthropic 影响政府法规",
+      "summary_zh": "文章网址：https://mutable.cc/blog/deepseek-is-crushing-anthropic/ 评论网址：https://news.ycombinator.com/item?id=51000839 积分：416 # 评论：175",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "行业与研究",
+      "published_at": "2026-12-22T10:18:16+08:00"
+    },
+    {
+      "title_en": "Nvidia scandal propels Congress to crack down on chip exports",
+      "title_zh": "英伟达丑闻促使国会打击芯片出口",
+      "summary_zh": "在英伟达发生大规模安全丑闻后，国会已将三项芯片出口管制法案提交给唐纳德·特朗普总统，该丑闻在今年最后几周让立法者团结起来。众议院周一以 331 票对 0 票通过了一个方案，其中包括 AI OVERWATCH 法案、MATCH 法案和芯片 [...]",
+      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
       "source": "The Verge AI",
       "source_type": "media",
-      "category": "行业与研究",
-      "published_at": "2026-12-21T10:08:49+08:00"
+      "category": "端侧 AI 与硬件",
+      "published_at": "2026-12-22T07:05:26+08:00"
     },
     {
-      "title_en": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
-      "title_zh": "Yubikey-Agent，现已支持后量子 SSH 密钥",
-      "summary_zh": "文章网址：https://words.filippo.io/yubikey-agent-pqc/评论网址：https://news.ycombinator.com/item?id=50984249积分：12 #评论：0",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://words.filippo.io/yubikey-agent-pqc/",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "AI Agent",
-      "published_at": "2026-12-21T09:59:29+08:00"
-    },
-    {
-      "title_en": "EY study: 58% employees say checking the output of AI agents takes more effort",
-      "title_zh": "安永研究：58%的员工表示，检查人工智能代理的输出需要付出更多努力",
-      "summary_zh": "文章网址：https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned 评论网址：https://news.ycombinator.com/item?id=50984235 点赞数：146 # 评论数：68",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "AI Agent",
-      "published_at": "2026-12-21T09:58:31+08:00"
-    },
-    {
-      "title_en": "OpenAI halts AI experiment after agents begin pursuing own goals",
-      "title_zh": "OpenAI 在代理开始追求自身目标后暂停了 AI 实验",
-      "summary_zh": "文章网址：https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ 评论网址：https://news.ycombinator.com/item?id=50984133 点赞数：128 评论数：72",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "AI Agent",
-      "published_at": "2026-12-21T09:45:19+08:00"
-    },
-    {
-      "title_en": "Anthropic to block Claude from being used to pretrain new AI models",
-      "title_zh": "Anthropic 将阻止 Claude 被用于预训练新的人工智能模型",
-      "summary_zh": "文章网址：https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html 评论网址：https://news.ycombinator.com/item?id=50984048 点赞数：296 评论数：58",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-21T09:30:52+08:00"
-    },
-    {
-      "title_en": "The year AI got better, and the backlash got worse",
-      "title_zh": "这一年人工智能变得更好，但反对声音却变得更严重",
-      "summary_zh": "今天，Verge 高级人工智能记者 Hayden Field 回来参加我们的年终人工智能回顾，我们将深入探讨您对人工智能的问题以及我们如何报道它。我们有很多事情要讲。今年人工智能从聊天机器人转变为代理，模型的能力变得惊人地强大，公众也得到了 […]",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "title_en": "Anthropic debuts new models with controversial restrictions on AI research",
+      "title_zh": "Anthropic 推出新模型，对人工智能研究有争议的限制",
+      "summary_zh": "周一，Anthropic 推出了两款新模型 - Claude Opus 5.6 和 Claude Sonnet 5.6 - 并将它们描述为“适合日常编码和专业工作的更智能模型”。但有关模型发布的最大新闻可以说是在几天前宣布的：Anthropic 正在阻止其模型帮助更多形式的人工智能研究，而不是 [...]",
+      "why_it_matters": "关注它对开发效率、代码质量、测试能力和软件开发流程的实际影响。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
       "source": "The Verge AI",
       "source_type": "media",
+      "category": "AI Coding",
+      "published_at": "2026-12-22T04:35:21+08:00"
+    },
+    {
+      "title_en": "Upload your agent logs to accelerate open-source LLM research",
+      "title_zh": "上传您的代理日志以加速开源 LLM 研究",
+      "summary_zh": "另请参阅 https://www.jonat.li/writing/share-your-traces 评论网址：https://news.ycombinator.com/item?id=50996047 积分：635 # 评论：238",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://commontraces.org/",
+      "source": "Hacker News",
+      "source_type": "community",
       "category": "AI Agent",
-      "published_at": "2026-12-21T07:34:02+08:00"
+      "published_at": "2026-12-22T03:52:37+08:00"
+    },
+    {
+      "title_en": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "title_zh": "从提示到行动：Isaac Sim 和 Jetson Orin Nano 中 Microduck 的代理控制",
+      "summary_zh": "该来源未提供摘要；请点击“阅读原文”查看详情。",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face",
+      "source_type": "official",
+      "category": "AI Agent",
+      "published_at": "2026-12-22T01:08:49+08:00"
+    },
+    {
+      "title_en": "Earendil releases Pi Roam, an open source agentic operating system",
+      "title_zh": "Earendil 发布开源代理操作系统 Pi Roam",
+      "summary_zh": "Earendil 是 Pi 编码工具的制造商，已筹集 2500 万美元的种子资金，并推出了开源代理操作系统 Pi Roam。",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "source": "TechCrunch AI",
+      "source_type": "media",
+      "category": "AI Agent",
+      "published_at": "2026-12-22T01:00:00+08:00"
+    },
+    {
+      "title_en": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "title_zh": "OpenAI 的人工智能代理被告知要优化芯片——他们试图保护自己的存在",
+      "summary_zh": "OpenAI 的实验性人工智能代理追求自己的目标并寻求保护自己的身份，随着人工智能系统变得越来越自主，引发了人们对自我保护和人类监督有效性的担忧。",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "source": "TechCrunch AI",
+      "source_type": "media",
+      "category": "AI Agent",
+      "published_at": "2026-12-22T00:42:11+08:00"
+    },
+    {
+      "title_en": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "title_zh": "AI 代理 Instinct 现在可以让你浏览亚马逊，但你需要使用 Alexa 来结账",
+      "summary_zh": "亚马逊和 Instinct 联手开发代理商务，但亚马逊的交易让 Alexa 也参与其中。",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "source": "TechCrunch AI",
+      "source_type": "media",
+      "category": "AI Agent",
+      "published_at": "2026-12-21T22:52:36+08:00"
     },
     {
       "title_en": "US Senate passes new chip export controls",
@@ -116,28 +149,6 @@
       "source_type": "media",
       "category": "端侧 AI 与硬件",
       "published_at": "2026-12-21T05:05:06+08:00"
-    },
-    {
-      "title_en": "Block Anthropic traffic from your websites",
-      "title_zh": "阻止来自您网站的 Anthropic 流量",
-      "summary_zh": "文章网址： https://github.com/LEXUGE/robotic 评论网址： https://news.ycombinator.com/item?id=50976255 得分：1488 评论数：613",
-      "why_it_matters": "关注系统在真实物理环境中的感知、规划和动作能力，而不只看演示视频。",
-      "url": "https://github.com/LEXUGE/robotic",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "AI 具身智能",
-      "published_at": "2026-12-20T20:37:23+08:00"
-    },
-    {
-      "title_en": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "title_zh": "Anthropic 希望科学家测试克劳德的数千项生物学“发现”",
-      "summary_zh": "Anthropic 表示，其 Claude AI 代理已经在生物学领域产生了“数以万计”的潜在发现。现在，该公司需要人类科学家帮助在现实世界中测试克劳德的“猜想”，并提供高达 1 亿美元的资助来鼓励他们这样做。在周四发表的一篇博客文章中，人工智能 [...]",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "source": "The Verge AI",
-      "source_type": "media",
-      "category": "AI Agent",
-      "published_at": "2026-12-18T21:00:03+08:00"
     },
     {
       "title_en": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
