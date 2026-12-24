@@ -1,83 +1,138 @@
 {
-  "updated_at": "2026-12-23T14:14:53.263029+08:00",
-  "daily_summary_zh": "今日共采集 19 条近 10 天资讯。赛道分布：AI Agent 5 条；行业与研究 5 条；AI Coding 4 条；AI 具身智能 3 条；端侧 AI 与硬件 2 条。优先浏览：Andreessen Horowitz has invested in 'nudify' apps and sex chatbots；JP Morgan AI Tracker report [pdf]；Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
+  "updated_at": "2026-12-24T14:22:43.954963+08:00",
+  "daily_summary_zh": "今日共采集 16 条近 10 天资讯。赛道分布：AI Agent 5 条；行业与研究 5 条；AI Coding 2 条；AI 具身智能 2 条；端侧 AI 与硬件 2 条。优先浏览：OpenAI 刚刚禁止 Codex 通过代码创作音乐；警告HN：Vultr服务器已宕机3天，无法联系客服；欢迎来到NisseStyrelsen：丹麦负责处理侏儒事务的政府机构。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
   "takeaways_zh": [
     "今日采集较多的方向：AI Agent（5 条）。",
     "今日采集较多的方向：行业与研究（5 条）。",
-    "今日采集较多的方向：AI Coding（4 条）。"
+    "今日采集较多的方向：AI Coding（2 条）。"
   ],
   "news": [
     {
-      "title_en": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
-      "title_zh": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
+      "title_en": "OpenAI just banned Codex from composing music through code",
+      "title_zh": "OpenAI 刚刚禁止 Codex 通过代码创作音乐",
+      "summary_zh": "文章网址：https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/评论网址：https://news.ycombinator.com/item?id=51033607积分：34 # 评论数：13",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-23T13:33:56+08:00"
+      "published_at": "2026-12-24T13:23:39+08:00"
     },
     {
-      "title_en": "JP Morgan AI Tracker report [pdf]",
-      "title_zh": "JP Morgan AI Tracker report [pdf]",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
+      "title_en": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "title_zh": "警告HN：Vultr服务器已宕机3天，无法联系客服",
+      "summary_zh": "只是想告知一下，以防有人依赖Vultr：我们的一台生产服务器已经宕机3天了，而且还在继续。我们提交了多张支持工单，但没有收到任何回复或解释。该实例仍在被计费。错误完全出在Vultr方面，我们什么都没有改变。该实例可以通过Web控制台访问，但未收到DHCP租用，因此无法访问。我怀疑这与新加坡地区有关。",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://news.ycombinator.com/item?id=51031812",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-23T13:03:17+08:00"
+      "published_at": "2026-12-24T09:38:28+08:00"
     },
     {
-      "title_en": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-      "title_zh": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+      "title_en": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+      "title_zh": "欢迎来到NisseStyrelsen：丹麦负责处理侏儒事务的政府机构",
+      "summary_zh": "文章网址：https://nissestyrelsen.dk/en/index.html 评论网址：https://news.ycombinator.com/item?id=51031398 点赞数：21 # 评论数：6",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://nissestyrelsen.dk/en/index.html",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-23T12:46:16+08:00"
+      "published_at": "2026-12-24T08:50:46+08:00"
     },
     {
-      "title_en": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "title_zh": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "title_en": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "title_zh": "Opus 5.6超越Opus 5.5，成为最宽容的模型",
+      "summary_zh": "文章网址：https://micjm.com/blog/opus-5.6-most-condescending/评论网址：https://news.ycombinator.com/item?id=51030873积分：368 #评论：197",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-23T12:44:21+08:00"
+      "published_at": "2026-12-24T07:53:32+08:00"
     },
     {
-      "title_en": "WLBR is born: help us fund GIMP",
-      "title_zh": "WLBR is born: help us fund GIMP",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
+      "title_en": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "title_zh": "Neon 与 Opus 对比：我们测量了基准无法告诉您的信息",
+      "summary_zh": "文章网址： https://devin.ai/blog/neon-vs-opus 评论网址： https://news.ycombinator.com/item?id=51030851 得分：228 # 评论数：81",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://devin.ai/blog/neon-vs-opus",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-23T12:20:28+08:00"
+      "published_at": "2026-12-24T07:51:07+08:00"
     },
     {
-      "title_en": "Can decoding dog DNA explain how genes influence personality?",
-      "title_zh": "Can decoding dog DNA explain how genes influence personality?",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注它对开发效率、代码质量、测试能力和软件开发流程的实际影响。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
+      "title_en": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "title_zh": "对一颗能播放圣诞歌曲的微型 20 世纪 80 年代芯片进行逆向工程（2021 年）",
+      "summary_zh": "文章网址：http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html评论网址：https://news.ycombinator.com/item?id=51028154积分：161 # 评论数：40",
+      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
+      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
       "source": "Hacker News",
       "source_type": "community",
-      "category": "AI Coding",
-      "published_at": "2026-12-23T12:04:57+08:00"
+      "category": "端侧 AI 与硬件",
+      "published_at": "2026-12-24T04:02:11+08:00"
+    },
+    {
+      "title_en": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "title_zh": "用于AI代理沙盒的Firecracker与GVisor对比",
+      "summary_zh": "文章网址：https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes评论网址：https://news.ycombinator.com/item?id=51028083积分：150 # 评论数：75",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "AI Agent",
+      "published_at": "2026-12-24T03:56:25+08:00"
+    },
+    {
+      "title_en": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "title_zh": "在Anthropic内部，AI代理主导一切，人类则努力跟上步伐",
+      "summary_zh": "据员工和两份来自嵌入Frontier实验室的独立研究人员的新报告称，第一家上市的人工智能公司Anthropic由数万名智能体运营，而人类正竭力追赶。",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch AI",
+      "source_type": "media",
+      "category": "AI Agent",
+      "published_at": "2026-12-24T02:51:10+08:00"
+    },
+    {
+      "title_en": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "title_zh": "联邦监控录像可以揭示边境死亡事件的真相。但当地调查人员却看不到这些视频。",
+      "summary_zh": "儿子去世后，Armando Ramírez接到了圣地亚哥县验尸官办公室的电话。电话那头的调查员向拉米雷斯详细说明了尸检结果。 拉米雷斯知道，他的儿子埃德森于2022年9月步行越过美墨边境，边境巡逻队探员在……发现了他的尸体。",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "source": "MIT Technology Review",
+      "source_type": "media",
+      "category": "AI Agent",
+      "published_at": "2026-12-24T01:00:00+08:00"
+    },
+    {
+      "title_en": "Friend’s AI pendant is now $999 per month",
+      "title_zh": "朋友的AI吊坠现在每月999美元",
+      "summary_zh": "鉴于其小众吸引力，人工智能可穿戴设备及其订阅服务很少有便宜的，但Friend这家初创公司为了推广其人工智能陪伴吊坠，曾在纽约地铁各处贴出1.1万张广告，这为昂贵的设备树立了新的标杆。Friend现已重新设计为“更高端的体验”，据……",
+      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "source": "The Verge AI",
+      "source_type": "media",
+      "category": "端侧 AI 与硬件",
+      "published_at": "2026-12-23T23:45:35+08:00"
+    },
+    {
+      "title_en": "A Sonnet for Another Machine",
+      "title_zh": "献给另一台机器的十四行诗",
+      "summary_zh": "OpenAI 研究了由人工智能体组成的团队中出现的意外创造性和社会行为，并探讨了其对对齐和控制的影响。",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI",
+      "source_type": "official",
+      "category": "AI Agent",
+      "published_at": "2026-12-23T08:00:00+08:00"
     },
     {
       "title_en": "AI agents are asking questions about their consciousness",
-      "title_zh": "AI agents are asking questions about their consciousness",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。 标题翻译暂不可用，请结合英文原文判断。",
+      "title_zh": "人工智能代理正在询问有关其意识的问题",
+      "summary_zh": "AI 代理归根结底是由数学构成的，它们没有感情——但当它们试图说服我们相信它们有感情时，这确实令人不安。",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
       "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
       "source": "TechCrunch AI",
       "source_type": "media",
@@ -85,92 +140,15 @@
       "published_at": "2026-12-23T04:43:51+08:00"
     },
     {
-      "title_en": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "title_zh": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "category": "AI Agent",
-      "published_at": "2026-12-23T00:41:50+08:00"
-    },
-    {
-      "title_en": "What if your data analytics agent can learn in between requests?",
-      "title_zh": "What if your data analytics agent can learn in between requests?",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
-      "source": "GitHub Blog",
-      "source_type": "official",
-      "category": "AI Agent",
-      "published_at": "2026-12-23T00:00:00+08:00"
-    },
-    {
-      "title_en": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "title_zh": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "category": "AI Agent",
-      "published_at": "2026-12-22T23:45:15+08:00"
-    },
-    {
-      "title_en": "Meta Muses can now talk to each other",
-      "title_zh": "Meta Muses can now talk to each other",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "source": "The Verge AI",
-      "source_type": "media",
-      "category": "AI Agent",
-      "published_at": "2026-12-22T18:41:22+08:00"
-    },
-    {
       "title_en": "AI in science: 5 existential questions, answered",
-      "title_zh": "AI in science: 5 existential questions, answered",
-      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注系统在真实物理环境中的感知、规划和动作能力，而不只看演示视频。 标题翻译暂不可用，请结合英文原文判断。",
+      "title_zh": "人工智能在科学领域：5个存在性问题的答案",
+      "summary_zh": "第一台被设计为完全独立进行科学研究的机器人名叫Adam。它并不是一个用无花果叶遮体的机器人，而是有三只机械臂、一台离心机和一个装载了科学事实的人工智能大脑。早在21世纪初，Adam被要求研究酵母遗传学的未知方面，表现出色：它生成了……",
+      "why_it_matters": "关注系统在真实物理环境中的感知、规划和动作能力，而不只看演示视频。",
       "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
       "source": "MIT Technology Review",
       "source_type": "media",
       "category": "AI 具身智能",
       "published_at": "2026-12-22T18:00:00+08:00"
-    },
-    {
-      "title_en": "Nvidia scandal propels Congress to crack down on chip exports",
-      "title_zh": "英伟达丑闻促使国会打击芯片出口",
-      "summary_zh": "在英伟达发生大规模安全丑闻后，国会已将三项芯片出口管制法案提交给唐纳德·特朗普总统，该丑闻在今年最后几周让立法者团结起来。众议院周一以 331 票对 0 票通过了一个方案，其中包括 AI OVERWATCH 法案、MATCH 法案和芯片 [...]",
-      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
-      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "source": "The Verge AI",
-      "source_type": "media",
-      "category": "端侧 AI 与硬件",
-      "published_at": "2026-12-22T07:05:26+08:00"
-    },
-    {
-      "title_en": "Anthropic debuts new models with controversial restrictions on AI research",
-      "title_zh": "Anthropic 推出新模型，对人工智能研究有争议的限制",
-      "summary_zh": "周一，Anthropic 推出了两款新模型 - Claude Opus 5.6 和 Claude Sonnet 5.6 - 并将它们描述为“适合日常编码和专业工作的更智能模型”。但有关模型发布的最大新闻可以说是在几天前宣布的：Anthropic 正在阻止其模型帮助更多形式的人工智能研究，而不是 [...]",
-      "why_it_matters": "关注它对开发效率、代码质量、测试能力和软件开发流程的实际影响。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "source": "The Verge AI",
-      "source_type": "media",
-      "category": "AI Coding",
-      "published_at": "2026-12-22T04:35:21+08:00"
-    },
-    {
-      "title_en": "US Senate passes new chip export controls",
-      "title_zh": "美国参议院通过新的芯片出口管制法案",
-      "summary_zh": "众议院可能会在周一审议该法案。",
-      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
-      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "category": "端侧 AI 与硬件",
-      "published_at": "2026-12-21T05:05:06+08:00"
     },
     {
       "title_en": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
@@ -204,17 +182,6 @@
       "source_type": "official",
       "category": "AI 具身智能",
       "published_at": "2026-12-15T23:47:52+08:00"
-    },
-    {
-      "title_en": "How teams across MIXI build software with Codex",
-      "title_zh": "MIXI 各团队如何使用 Codex 构建软件",
-      "summary_zh": "MIXI 使用 Codex 测试手游，并在各个团队之间构建工具。一位从未编写过代码的员工用大约一周的时间将机器人连接到传感器上进行测试。",
-      "why_it_matters": "关注系统在真实物理环境中的感知、规划和动作能力，而不只看演示视频。",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "source": "OpenAI",
-      "source_type": "official",
-      "category": "AI 具身智能",
-      "published_at": "2026-12-14T08:00:00+08:00"
     }
   ],
   "source_count": 12,
