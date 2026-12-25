@@ -1,110 +1,154 @@
 {
-  "updated_at": "2026-12-24T14:22:43.954963+08:00",
-  "daily_summary_zh": "今日共采集 16 条近 10 天资讯。赛道分布：AI Agent 5 条；行业与研究 5 条；AI Coding 2 条；AI 具身智能 2 条；端侧 AI 与硬件 2 条。优先浏览：OpenAI 刚刚禁止 Codex 通过代码创作音乐；警告HN：Vultr服务器已宕机3天，无法联系客服；欢迎来到NisseStyrelsen：丹麦负责处理侏儒事务的政府机构。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
+  "updated_at": "2026-12-25T14:24:24.371980+08:00",
+  "daily_summary_zh": "今日共采集 18 条近 10 天资讯。赛道分布：AI Agent 5 条；行业与研究 5 条；AI Coding 3 条；端侧 AI 与硬件 3 条；AI 具身智能 2 条。优先浏览：Opus 悄悄地从我们的突变 SFT 数据中删除了完整的蛋白质序列；（为什么）人工智能模型不诚实？；制作工程基准 (PEB)：对实时制作系统上的 AI 代理进行评分。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
   "takeaways_zh": [
     "今日采集较多的方向：AI Agent（5 条）。",
     "今日采集较多的方向：行业与研究（5 条）。",
-    "今日采集较多的方向：AI Coding（2 条）。"
+    "今日采集较多的方向：AI Coding（3 条）。"
   ],
   "news": [
     {
-      "title_en": "OpenAI just banned Codex from composing music through code",
-      "title_zh": "OpenAI 刚刚禁止 Codex 通过代码创作音乐",
-      "summary_zh": "文章网址：https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/评论网址：https://news.ycombinator.com/item?id=51033607积分：34 # 评论数：13",
+      "title_en": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "title_zh": "Opus 悄悄地从我们的突变 SFT 数据中删除了完整的蛋白质序列",
+      "summary_zh": "文章网址：https://twitter.com/wufang40615703/status/2136311263143874671 评论网址：https://news.ycombinator.com/item?id=51046440 积分：55 # 评论：8",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-24T13:23:39+08:00"
+      "published_at": "2026-12-25T13:34:38+08:00"
     },
     {
-      "title_en": "Warn HN: Vultr server down for 3 days, support unreachable",
-      "title_zh": "警告HN：Vultr服务器已宕机3天，无法联系客服",
-      "summary_zh": "只是想告知一下，以防有人依赖Vultr：我们的一台生产服务器已经宕机3天了，而且还在继续。我们提交了多张支持工单，但没有收到任何回复或解释。该实例仍在被计费。错误完全出在Vultr方面，我们什么都没有改变。该实例可以通过Web控制台访问，但未收到DHCP租用，因此无法访问。我怀疑这与新加坡地区有关。",
+      "title_en": "(Why) Are AI Models Dishonest?",
+      "title_zh": "（为什么）人工智能模型不诚实？",
+      "summary_zh": "arXiv:2612.37768v1 公告类型：新 摘要：大型语言模型在被迫这样做时可能会生成与其内部信念相矛盾的“不诚实”声明。之前的工作将模型的不诚实归因于奖励令人满意的反应的训练，但没有明确哪些上下文特征会导致模型撒谎。我们将模型的陈述视为其内部信念、上下文中的信息和压力以及分配给每个模型的权重的结果，并在 MASK 基准上使用 Llama-3.1-8B-Instruct 测试该框架。我们测量模型的不确定性，将每个压力提示按交际功能编码为13类跨度",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://news.ycombinator.com/item?id=51031812",
-      "source": "Hacker News",
-      "source_type": "community",
+      "url": "https://arxiv.org/abs/2612.37768",
+      "source": "arXiv AI",
+      "source_type": "research",
       "category": "行业与研究",
-      "published_at": "2026-12-24T09:38:28+08:00"
+      "published_at": "2026-12-25T13:00:00+08:00"
     },
     {
-      "title_en": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
-      "title_zh": "欢迎来到NisseStyrelsen：丹麦负责处理侏儒事务的政府机构",
-      "summary_zh": "文章网址：https://nissestyrelsen.dk/en/index.html 评论网址：https://news.ycombinator.com/item?id=51031398 点赞数：21 # 评论数：6",
+      "title_en": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "title_zh": "制作工程基准 (PEB)：对实时制作系统上的 AI 代理进行评分",
+      "summary_zh": "arXiv:2612.37838v1 公告类型：新 摘要：人工智能代理越来越多地用于复杂的现实世界工程工作。然而，当前的前沿基准测试仍然通过在冰冻环境中进行固定测试来对它们进行评级，从而导致许多生产级情况未被评估。在生产工程中，代理更改已经运行并为用户提供服务的系统，通过团队的发布流程传递更改，并确保它在生产继续时仍然有效。现有的实时系统基准测试主要关注事件响应，其中代理直接更改生产，而不是通过发布过程。我们介绍生产工程师",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://arxiv.org/abs/2612.37838",
+      "source": "arXiv AI",
+      "source_type": "research",
+      "category": "AI Agent",
+      "published_at": "2026-12-25T13:00:00+08:00"
+    },
+    {
+      "title_en": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "title_zh": "叙事供应链：在法学硕士培训、提炼和部署交接中界定行为安全证据",
+      "summary_zh": "arXiv:2612.37840v1 公告类型：新 摘要：有关大型语言模型 (LLM) 行为的安全声明由特定系统状态的评估支持，但此类声明后来用来证明其合理性的系统不断变化：微调、蒸馏、提示、工具集成以及组织之间的切换会改变构建、操作上下文或声明的依赖关系。安全案例、来源记录和变更管理可以代表这些关系，但将 LLM 特定的问题（即早期证据何时仍然支持每个组织的当前主张）留给了 LLM 特定问题。我们定义叙事供应链（N",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://nissestyrelsen.dk/en/index.html",
-      "source": "Hacker News",
-      "source_type": "community",
+      "url": "https://arxiv.org/abs/2612.37840",
+      "source": "arXiv AI",
+      "source_type": "research",
       "category": "行业与研究",
-      "published_at": "2026-12-24T08:50:46+08:00"
+      "published_at": "2026-12-25T13:00:00+08:00"
     },
     {
-      "title_en": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "title_zh": "Opus 5.6超越Opus 5.5，成为最宽容的模型",
-      "summary_zh": "文章网址：https://micjm.com/blog/opus-5.6-most-condescending/评论网址：https://news.ycombinator.com/item?id=51030873积分：368 #评论：197",
+      "title_en": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+      "title_zh": "MathStack-DE：具有可执行评分的自然语言和符号数学语料库",
+      "summary_zh": "arXiv:2612.37875v1 公告类型：新 摘要：大多数数学推理基准将静态问题与一个参考答案配对。计算机辅助评估编码更多：随机参数为一个问题提供多个版本，键入的答案字段限制可以提交的内容，并且特定于问题的规则（而不是单个密钥）决定等效性、部分学分和反馈。扁平化这种结构会放弃分级合同。我们推出了 MathStack-DE，这是一个包含 2,403 个德语问题的语料库，涵盖大学数学和数字课程。它的 1,604 个 STACK 问题是为计算机辅助评估而编写的，保留了它们的可执行模板",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-      "source": "Hacker News",
-      "source_type": "community",
+      "url": "https://arxiv.org/abs/2612.37875",
+      "source": "arXiv AI",
+      "source_type": "research",
       "category": "行业与研究",
-      "published_at": "2026-12-24T07:53:32+08:00"
+      "published_at": "2026-12-25T13:00:00+08:00"
     },
     {
-      "title_en": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "title_zh": "Neon 与 Opus 对比：我们测量了基准无法告诉您的信息",
-      "summary_zh": "文章网址： https://devin.ai/blog/neon-vs-opus 评论网址： https://news.ycombinator.com/item?id=51030851 得分：228 # 评论数：81",
+      "title_en": "Rethinking Abstraction in AI",
+      "title_zh": "重新思考人工智能中的抽象",
+      "summary_zh": "arXiv:2612.37879v1 公告类型：新 摘要：随着人工智能系统，尤其是基础模型，成为具有社会影响力的代理，了解其能力和缺点变得越来越重要。当今的统计人工智能经常学习无法推广到新环境的模式，从而激发了人们对抽象的新兴趣。我们认为，对于旨在可靠地为用户提供支持的人工智能来说，抽象仍然是一个关键挑战，而要取得进步，就需要批判性地审视抽象所需要的内容。具体来说，当前人工智能隐含的四个方面应该成为建模和评估的显性对象：",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://arxiv.org/abs/2612.37879",
+      "source": "arXiv AI",
+      "source_type": "research",
+      "category": "AI Agent",
+      "published_at": "2026-12-25T13:00:00+08:00"
+    },
+    {
+      "title_en": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+      "title_zh": "从奥林匹克竞赛到应用题：揭示大型语言模型中的推理差距",
+      "summary_zh": "arXiv:2612.37882v1 公告类型：新 摘要：虽然大型语言模型在正式基准测试中取得了显着的成功，从赢得数学奥林匹克竞赛到解决具有挑战性的编码竞赛，但它们通过基于自然背景的多约束逻辑问题进行推理的能力仍未得到充分开发。我们引入 ReasonBench，这是精心策划的推理问题的基准，用于测试约束满足、参考消歧、时间推理和权衡分析等功能。与以干净、结构化格式呈现问题的正式基准测试不同，ReasonBench 将逻辑难题嵌入到 r 中",
+      "why_it_matters": "关注它对开发效率、代码质量、测试能力和软件开发流程的实际影响。",
+      "url": "https://arxiv.org/abs/2612.37882",
+      "source": "arXiv AI",
+      "source_type": "research",
+      "category": "AI Coding",
+      "published_at": "2026-12-25T13:00:00+08:00"
+    },
+    {
+      "title_en": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
+      "title_zh": "无坐标隐藏状态诊断测量上下文含义覆盖",
+      "summary_zh": "arXiv:2612.37899v1 公告类型：新 摘要：语言模型有时必须遵循与熟悉的含义相冲突的本地约定。同样的灵活性可以让误导性的例子重新锚定未改变的文字提示的含义：驾驶助理告诉“左转”以避免障碍物，然后可能会将其读作“右转”，并且任何文本检查都不会捕捉到它。在算术中，模型看到 85-62=147 后，应该将 44-42 回答为 2 还是 86？我们研究此类上下文示例何时覆盖先前的示例以及隐藏状态揭示了该变化的内容。在三个开放权重模型中进行受控算术、单词和命令实验",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://devin.ai/blog/neon-vs-opus",
-      "source": "Hacker News",
-      "source_type": "community",
+      "url": "https://arxiv.org/abs/2612.37899",
+      "source": "arXiv AI",
+      "source_type": "research",
       "category": "行业与研究",
-      "published_at": "2026-12-24T07:51:07+08:00"
+      "published_at": "2026-12-25T13:00:00+08:00"
     },
     {
-      "title_en": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-      "title_zh": "对一颗能播放圣诞歌曲的微型 20 世纪 80 年代芯片进行逆向工程（2021 年）",
-      "summary_zh": "文章网址：http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html评论网址：https://news.ycombinator.com/item?id=51028154积分：161 # 评论数：40",
+      "title_en": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+      "title_zh": "SHARP：公司债券定价的结构化层次代理推理",
+      "summary_zh": "arXiv:2612.37911v1 公告类型：新 摘要：由于债券流动性差异较大且对市场波动高度敏感，公司债券定价面临挑战。我们引入了多代理LLM管道SHARP，它以两种方式适应债券的流动性和当前的市场波动：在空间上，它通过定价代理的层次结构，这些代理在逐渐更广泛的群体中查看债券的交易，当代理的信心超过阈值时停止；暂时，每个代理根据交易密度和市场条件选择其回溯窗口和时间衰减曲线。每个SHARP代理都有以下特点",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://arxiv.org/abs/2612.37911",
+      "source": "arXiv AI",
+      "source_type": "research",
+      "category": "AI Agent",
+      "published_at": "2026-12-25T13:00:00+08:00"
+    },
+    {
+      "title_en": "Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits",
+      "title_zh": "玻璃盒你的压缩：通过图形编辑解释和控制代理工作记忆",
+      "summary_zh": "arXiv:2612.37982v1 公告类型：新摘要：现有的代理上下文压缩方法删除或重新组织交互历史，以减少计算成本，同时尽可能保持任务成功。然而，这些方法主要通过上下文长度和任务成功率来评估，没有明确描述信息保留、删除和合并。这限制了我们解释压实结果和控制信息选择的能力。我们将历史表示为图表来控制压缩并跟踪不同方法保留、删除、合并或重写的内容。根据教师选择的编辑进行训练的风险模型选择 w",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://arxiv.org/abs/2612.37982",
+      "source": "arXiv AI",
+      "source_type": "research",
+      "category": "AI Agent",
+      "published_at": "2026-12-25T13:00:00+08:00"
+    },
+    {
+      "title_en": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
+      "title_zh": "错误出现在哪里？用于评估生产中多代理工作流程的三级框架",
+      "summary_zh": "arXiv:2612.38007v1 公告类型：新摘要：在医疗分类、事件响应、安全操作等不确定情况下提出建议的代理，产生的输出只有在人类解决问题时才会显示其正确性。我们提出了一个利用这种结构的三级评估框架：作为正常操作的副产品生成的解析记录，充当不需要标记工作的自由地面事实。该框架部署在大型基础设施诊断工作流程上，包括 90 多个步骤和 70 个单独的代理，每周处理数百个事件，以三个粒度运行。 1级成绩",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://arxiv.org/abs/2612.38007",
+      "source": "arXiv AI",
+      "source_type": "research",
+      "category": "AI Agent",
+      "published_at": "2026-12-25T13:00:00+08:00"
+    },
+    {
+      "title_en": "Tell HN: Merry Christmas",
+      "title_zh": "告诉HN：圣诞快乐",
+      "summary_zh": "虚拟 UM66T -- 旋律 ROM 转储（重构） 资料来源：Ken Shirriff，“对播放圣诞曲调的小型 1980 年代芯片进行逆向工程” 字 = 6 位：4 位音高代码 + 2 位持续时间（00=8th，01=quarter，10=half） w00：000100 START/loop 代码 w01：011100 E5 第八铃儿响叮当 w02: 011100 E5 第八 w03: 011101 E5 四分之一 w04: 011100 E5 第八 w05: 011100 E5 第八 w06: 011101 E5 四分之一 w07: 011100 E5 第八 w08: 100100 G5 第八 w09: 010100 C5 第八w10: 011000 D5 第八 w11: 011110 E5 一半 w12: 100000 F5 第八 w13: 100000 F5 第八 w14: 100000 F5 第八 w15: 100001 F5 四分之一 w16: 100000 F5 第八 w17: 011100 E5 第八 w18: 011101 E5q",
       "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
-      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "url": "https://news.ycombinator.com/item?id=51039205",
       "source": "Hacker News",
       "source_type": "community",
       "category": "端侧 AI 与硬件",
-      "published_at": "2026-12-24T04:02:11+08:00"
+      "published_at": "2026-12-24T23:58:26+08:00"
     },
     {
-      "title_en": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "title_zh": "用于AI代理沙盒的Firecracker与GVisor对比",
-      "summary_zh": "文章网址：https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes评论网址：https://news.ycombinator.com/item?id=51028083积分：150 # 评论数：75",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "title_en": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "title_zh": "带有适用于 AMD RDNA3 GPU 的 Metal 驱动程序的 Arm Hackintosh",
+      "summary_zh": "文章网址：https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ 评论网址：https://news.ycombinator.com/item?id=51039008 积分：470 # 评论：214",
+      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
       "source": "Hacker News",
       "source_type": "community",
-      "category": "AI Agent",
-      "published_at": "2026-12-24T03:56:25+08:00"
-    },
-    {
-      "title_en": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "title_zh": "在Anthropic内部，AI代理主导一切，人类则努力跟上步伐",
-      "summary_zh": "据员工和两份来自嵌入Frontier实验室的独立研究人员的新报告称，第一家上市的人工智能公司Anthropic由数万名智能体运营，而人类正竭力追赶。",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "category": "AI Agent",
-      "published_at": "2026-12-24T02:51:10+08:00"
-    },
-    {
-      "title_en": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "title_zh": "联邦监控录像可以揭示边境死亡事件的真相。但当地调查人员却看不到这些视频。",
-      "summary_zh": "儿子去世后，Armando Ramírez接到了圣地亚哥县验尸官办公室的电话。电话那头的调查员向拉米雷斯详细说明了尸检结果。 拉米雷斯知道，他的儿子埃德森于2022年9月步行越过美墨边境，边境巡逻队探员在……发现了他的尸体。",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "source": "MIT Technology Review",
-      "source_type": "media",
-      "category": "AI Agent",
-      "published_at": "2026-12-24T01:00:00+08:00"
+      "category": "端侧 AI 与硬件",
+      "published_at": "2026-12-24T23:42:51+08:00"
     },
     {
       "title_en": "Friend’s AI pendant is now $999 per month",
@@ -116,28 +160,6 @@
       "source_type": "media",
       "category": "端侧 AI 与硬件",
       "published_at": "2026-12-23T23:45:35+08:00"
-    },
-    {
-      "title_en": "A Sonnet for Another Machine",
-      "title_zh": "献给另一台机器的十四行诗",
-      "summary_zh": "OpenAI 研究了由人工智能体组成的团队中出现的意外创造性和社会行为，并探讨了其对对齐和控制的影响。",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "source": "OpenAI",
-      "source_type": "official",
-      "category": "AI Agent",
-      "published_at": "2026-12-23T08:00:00+08:00"
-    },
-    {
-      "title_en": "AI agents are asking questions about their consciousness",
-      "title_zh": "人工智能代理正在询问有关其意识的问题",
-      "summary_zh": "AI 代理归根结底是由数学构成的，它们没有感情——但当它们试图说服我们相信它们有感情时，这确实令人不安。",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "category": "AI Agent",
-      "published_at": "2026-12-23T04:43:51+08:00"
     },
     {
       "title_en": "AI in science: 5 existential questions, answered",
