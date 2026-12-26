@@ -1,154 +1,176 @@
 {
-  "updated_at": "2026-12-25T14:24:24.371980+08:00",
-  "daily_summary_zh": "今日共采集 18 条近 10 天资讯。赛道分布：AI Agent 5 条；行业与研究 5 条；AI Coding 3 条；端侧 AI 与硬件 3 条；AI 具身智能 2 条。优先浏览：Opus 悄悄地从我们的突变 SFT 数据中删除了完整的蛋白质序列；（为什么）人工智能模型不诚实？；制作工程基准 (PEB)：对实时制作系统上的 AI 代理进行评分。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
+  "updated_at": "2026-12-26T14:12:08.778245+08:00",
+  "daily_summary_zh": "今日共采集 19 条近 10 天资讯。赛道分布：AI Agent 5 条；行业与研究 5 条；AI Coding 4 条；AI 具身智能 3 条；多模态与视频生成 1 条。优先浏览：语言模型代理可以从 DNA 和蛋白质模型的权重中推断出什么；安全的自动化研究；纳米医学基础模型的设计与分析。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
   "takeaways_zh": [
     "今日采集较多的方向：AI Agent（5 条）。",
     "今日采集较多的方向：行业与研究（5 条）。",
-    "今日采集较多的方向：AI Coding（3 条）。"
+    "今日采集较多的方向：AI Coding（4 条）。"
   ],
   "news": [
     {
-      "title_en": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "title_zh": "Opus 悄悄地从我们的突变 SFT 数据中删除了完整的蛋白质序列",
-      "summary_zh": "文章网址：https://twitter.com/wufang40615703/status/2136311263143874671 评论网址：https://news.ycombinator.com/item?id=51046440 积分：55 # 评论：8",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-25T13:34:38+08:00"
-    },
-    {
-      "title_en": "(Why) Are AI Models Dishonest?",
-      "title_zh": "（为什么）人工智能模型不诚实？",
-      "summary_zh": "arXiv:2612.37768v1 公告类型：新 摘要：大型语言模型在被迫这样做时可能会生成与其内部信念相矛盾的“不诚实”声明。之前的工作将模型的不诚实归因于奖励令人满意的反应的训练，但没有明确哪些上下文特征会导致模型撒谎。我们将模型的陈述视为其内部信念、上下文中的信息和压力以及分配给每个模型的权重的结果，并在 MASK 基准上使用 Llama-3.1-8B-Instruct 测试该框架。我们测量模型的不确定性，将每个压力提示按交际功能编码为13类跨度",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://arxiv.org/abs/2612.37768",
-      "source": "arXiv AI",
-      "source_type": "research",
-      "category": "行业与研究",
-      "published_at": "2026-12-25T13:00:00+08:00"
-    },
-    {
-      "title_en": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
-      "title_zh": "制作工程基准 (PEB)：对实时制作系统上的 AI 代理进行评分",
-      "summary_zh": "arXiv:2612.37838v1 公告类型：新 摘要：人工智能代理越来越多地用于复杂的现实世界工程工作。然而，当前的前沿基准测试仍然通过在冰冻环境中进行固定测试来对它们进行评级，从而导致许多生产级情况未被评估。在生产工程中，代理更改已经运行并为用户提供服务的系统，通过团队的发布流程传递更改，并确保它在生产继续时仍然有效。现有的实时系统基准测试主要关注事件响应，其中代理直接更改生产，而不是通过发布过程。我们介绍生产工程师",
+      "title_en": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "title_zh": "语言模型代理可以从 DNA 和蛋白质模型的权重中推断出什么",
+      "summary_zh": "arXiv:2612.39780v1 公告类型：新摘要：近期研究表明，语言模型代理可以直接从神经网络的权重推断其属性。对于生物序列模型，我们通常关心模型从训练数据中学到了什么，包括哪些生物体提供了序列、模型学习了哪项任务以及模型识别了哪些基序。我们测试了五个大型语言模型（LLM），其中两个是前沿模型，三个是开源权重模型。",
       "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://arxiv.org/abs/2612.37838",
+      "url": "https://arxiv.org/abs/2612.39780",
       "source": "arXiv AI",
       "source_type": "research",
       "category": "AI Agent",
-      "published_at": "2026-12-25T13:00:00+08:00"
+      "published_at": "2026-12-26T13:00:00+08:00"
     },
     {
-      "title_en": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
-      "title_zh": "叙事供应链：在法学硕士培训、提炼和部署交接中界定行为安全证据",
-      "summary_zh": "arXiv:2612.37840v1 公告类型：新 摘要：有关大型语言模型 (LLM) 行为的安全声明由特定系统状态的评估支持，但此类声明后来用来证明其合理性的系统不断变化：微调、蒸馏、提示、工具集成以及组织之间的切换会改变构建、操作上下文或声明的依赖关系。安全案例、来源记录和变更管理可以代表这些关系，但将 LLM 特定的问题（即早期证据何时仍然支持每个组织的当前主张）留给了 LLM 特定问题。我们定义叙事供应链（N",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://arxiv.org/abs/2612.37840",
-      "source": "arXiv AI",
-      "source_type": "research",
-      "category": "行业与研究",
-      "published_at": "2026-12-25T13:00:00+08:00"
-    },
-    {
-      "title_en": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
-      "title_zh": "MathStack-DE：具有可执行评分的自然语言和符号数学语料库",
-      "summary_zh": "arXiv:2612.37875v1 公告类型：新 摘要：大多数数学推理基准将静态问题与一个参考答案配对。计算机辅助评估编码更多：随机参数为一个问题提供多个版本，键入的答案字段限制可以提交的内容，并且特定于问题的规则（而不是单个密钥）决定等效性、部分学分和反馈。扁平化这种结构会放弃分级合同。我们推出了 MathStack-DE，这是一个包含 2,403 个德语问题的语料库，涵盖大学数学和数字课程。它的 1,604 个 STACK 问题是为计算机辅助评估而编写的，保留了它们的可执行模板",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://arxiv.org/abs/2612.37875",
-      "source": "arXiv AI",
-      "source_type": "research",
-      "category": "行业与研究",
-      "published_at": "2026-12-25T13:00:00+08:00"
-    },
-    {
-      "title_en": "Rethinking Abstraction in AI",
-      "title_zh": "重新思考人工智能中的抽象",
-      "summary_zh": "arXiv:2612.37879v1 公告类型：新 摘要：随着人工智能系统，尤其是基础模型，成为具有社会影响力的代理，了解其能力和缺点变得越来越重要。当今的统计人工智能经常学习无法推广到新环境的模式，从而激发了人们对抽象的新兴趣。我们认为，对于旨在可靠地为用户提供支持的人工智能来说，抽象仍然是一个关键挑战，而要取得进步，就需要批判性地审视抽象所需要的内容。具体来说，当前人工智能隐含的四个方面应该成为建模和评估的显性对象：",
+      "title_en": "Safe Automated Research",
+      "title_zh": "安全的自动化研究",
+      "summary_zh": "arXiv:2612.39815v1 公告类型：新摘要：随着人工智能系统在推理和解决问题方面接近人类水平的能力，我们面临着一个前所未有的机遇：对齐研究的自动化。本论文将超级对齐问题从控制超级智能重新定义为创造值得信赖的自动化研究助理，这些助理能够投入数千小时来解决对齐问题。关键的见解是，解决这一更直接的问题",
       "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://arxiv.org/abs/2612.37879",
+      "url": "https://arxiv.org/abs/2612.39815",
       "source": "arXiv AI",
       "source_type": "research",
       "category": "AI Agent",
-      "published_at": "2026-12-25T13:00:00+08:00"
+      "published_at": "2026-12-26T13:00:00+08:00"
     },
     {
-      "title_en": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
-      "title_zh": "从奥林匹克竞赛到应用题：揭示大型语言模型中的推理差距",
-      "summary_zh": "arXiv:2612.37882v1 公告类型：新 摘要：虽然大型语言模型在正式基准测试中取得了显着的成功，从赢得数学奥林匹克竞赛到解决具有挑战性的编码竞赛，但它们通过基于自然背景的多约束逻辑问题进行推理的能力仍未得到充分开发。我们引入 ReasonBench，这是精心策划的推理问题的基准，用于测试约束满足、参考消歧、时间推理和权衡分析等功能。与以干净、结构化格式呈现问题的正式基准测试不同，ReasonBench 将逻辑难题嵌入到 r 中",
+      "title_en": "Design and Analysis of Nano Medical Foundation Models",
+      "title_zh": "纳米医学基础模型的设计与分析",
+      "summary_zh": "arXiv:2612.39824v1 公告类型：新摘要：本研究提出了一种可重复的工作流程，用于从头开始设计和分析参数少于1亿的纯解码器语言模型（LM），以用于医学问答（QA）。该工作流程集成了合成数据生成、架构超参数调优以及三级评估方法，用于衡量训练集记忆、释义泛化和基于知识的泛化。",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://arxiv.org/abs/2612.39824",
+      "source": "arXiv AI",
+      "source_type": "research",
+      "category": "行业与研究",
+      "published_at": "2026-12-26T13:00:00+08:00"
+    },
+    {
+      "title_en": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+      "title_zh": "针对移动船舶滚动卫星排程的增量观测机会生成",
+      "summary_zh": "arXiv:2612.39826v1 公告类型：新摘要：针对移动船舶的滚动时域卫星调度需要随着自动识别系统 (AIS) 报告和成像请求的变化而更新观测机会。本文针对几何可见性窗口和受请求约束的执行包络，提出了依赖性感知增量维护（DAIM）方法。对特定对的依赖关系签名可识别需要……的可视性状态。",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://arxiv.org/abs/2612.39826",
+      "source": "arXiv AI",
+      "source_type": "research",
+      "category": "行业与研究",
+      "published_at": "2026-12-26T13:00:00+08:00"
+    },
+    {
+      "title_en": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+      "title_zh": "可扩展性定律能否外推？逆行性能曲线的跨域基准",
+      "summary_zh": "arXiv:2612.39836v1 公告类型：新摘要：可扩展性定律在不同学科中以不同的名称出现，从Amdahl定律到群机器人学中的干扰模型。这些传统在很大程度上仍然是相互割裂的，特别是在达到最优值后性能下降的情况下。我们想知道，基于数据的函数形式选择是否能够预测超出测量尺度范围的最佳值，还是仅仅描述了测量范围内的情形。我们汇集了……",
+      "why_it_matters": "关注系统在真实物理环境中的感知、规划和动作能力，而不只看演示视频。",
+      "url": "https://arxiv.org/abs/2612.39836",
+      "source": "arXiv AI",
+      "source_type": "research",
+      "category": "AI 具身智能",
+      "published_at": "2026-12-26T13:00:00+08:00"
+    },
+    {
+      "title_en": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+      "title_zh": "MateriAl：用于短纤维增强复合材料的虚拟表征工程师",
+      "summary_zh": "arXiv:2612.39837v1 公告类型：新摘要：复合材料领域正日益探索大型语言模型辅助的知识检索和代理模拟，但其大部分数据受ITAR/EAR的约束，限制了基于云的模型的使用。我们假设，该社区可以从物理学而非模型规模中获得大部分代理价值，我们通过推出虚拟表征工程师MateriAl来验证这一假设。",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://arxiv.org/abs/2612.39837",
+      "source": "arXiv AI",
+      "source_type": "research",
+      "category": "AI Agent",
+      "published_at": "2026-12-26T13:00:00+08:00"
+    },
+    {
+      "title_en": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
+      "title_zh": "BV-SALA 节约层：对大型语言模型应用成本节约的可验证衡量（开源版）",
+      "summary_zh": "arXiv:2612.39856v1 公告类型：新摘要：大型语言模型（LLM）应用的成本主张需要明确的工作负载、成本基准和反事实。BV-SALA 是一款开源 SDK 和网关，将成熟的优化机制与使用量核算相结合。我们将提供商使用情况指定为互不相交的计费类别，将观察到的成本与参考值和估计的反事实区分开来，并对机制诊断进行区分。",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://arxiv.org/abs/2612.39856",
+      "source": "arXiv AI",
+      "source_type": "research",
+      "category": "行业与研究",
+      "published_at": "2026-12-26T13:00:00+08:00"
+    },
+    {
+      "title_en": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
+      "title_zh": "GRAM：用于知识图谱增强生成（Knowledge Graph-Augmented Generation）的图感知关系条件多模态检索（Graph-Aware Relation-Conditioned Multimodal Retrieval）",
+      "summary_zh": "arXiv:2612.39857v1 公告类型：新摘要：目前用于多模态知识图谱的主流密集检索器对孤立的三元组应用固定的加性融合，而忽略了两个图谱特有信号：候选体的关系（决定证据模态）及其局部拓扑结构（用于消岐通用的候选体）。我们提出了图感知关系条件多模态检索（GRAM），这是一个无需训练、无需参数的框架，它将",
       "why_it_matters": "关注它对开发效率、代码质量、测试能力和软件开发流程的实际影响。",
-      "url": "https://arxiv.org/abs/2612.37882",
+      "url": "https://arxiv.org/abs/2612.39857",
       "source": "arXiv AI",
       "source_type": "research",
       "category": "AI Coding",
-      "published_at": "2026-12-25T13:00:00+08:00"
+      "published_at": "2026-12-26T13:00:00+08:00"
     },
     {
-      "title_en": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
-      "title_zh": "无坐标隐藏状态诊断测量上下文含义覆盖",
-      "summary_zh": "arXiv:2612.37899v1 公告类型：新 摘要：语言模型有时必须遵循与熟悉的含义相冲突的本地约定。同样的灵活性可以让误导性的例子重新锚定未改变的文字提示的含义：驾驶助理告诉“左转”以避免障碍物，然后可能会将其读作“右转”，并且任何文本检查都不会捕捉到它。在算术中，模型看到 85-62=147 后，应该将 44-42 回答为 2 还是 86？我们研究此类上下文示例何时覆盖先前的示例以及隐藏状态揭示了该变化的内容。在三个开放权重模型中进行受控算术、单词和命令实验",
+      "title_en": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+      "title_zh": "GeoTENET：当计划与证据在地理空间代理推理中相遇时",
+      "summary_zh": "arXiv:2612.39907v1 公告类型：新摘要：地理空间代理可以执行有效的工具调用，但却回答了错误的问题。要纠正这些错误，需要区分预期工作流程中的错误与执行过程中的错误。我们推出了GeoTENET，这是一个规划-执行-评审框架，能够明确区分这两种错误。规划器指定操作及其依赖关系，而执行器则根据观察结果将工具参数与现实情况相联系，因为它们",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://arxiv.org/abs/2612.39907",
+      "source": "arXiv AI",
+      "source_type": "research",
+      "category": "AI Agent",
+      "published_at": "2026-12-26T13:00:00+08:00"
+    },
+    {
+      "title_en": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
+      "title_zh": "面向大型语言模型的策略驱动型自动化红队演练框架",
+      "summary_zh": "arXiv:2612.39937v1 公告类型：新摘要：自动化红队演练对于LLM的安全至关重要，但大多数现有方法仅涵盖从安全策略到攻击及其评估的路径的一部分，这使得各种方法难以比较。我们介绍了策略驱动的自动化红蓝对抗框架（PARF），该框架将自动化红蓝对抗划分为四个阶段：目标生成、提示生成、攻击构建和响应评估。",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://arxiv.org/abs/2612.37899",
+      "url": "https://arxiv.org/abs/2612.39937",
       "source": "arXiv AI",
       "source_type": "research",
       "category": "行业与研究",
-      "published_at": "2026-12-25T13:00:00+08:00"
+      "published_at": "2026-12-26T13:00:00+08:00"
     },
     {
-      "title_en": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
-      "title_zh": "SHARP：公司债券定价的结构化层次代理推理",
-      "summary_zh": "arXiv:2612.37911v1 公告类型：新 摘要：由于债券流动性差异较大且对市场波动高度敏感，公司债券定价面临挑战。我们引入了多代理LLM管道SHARP，它以两种方式适应债券的流动性和当前的市场波动：在空间上，它通过定价代理的层次结构，这些代理在逐渐更广泛的群体中查看债券的交易，当代理的信心超过阈值时停止；暂时，每个代理根据交易密度和市场条件选择其回溯窗口和时间衰减曲线。每个SHARP代理都有以下特点",
+      "title_en": "OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds",
+      "title_zh": "OOCO：离散符号流形上的目标导向内容优化",
+      "summary_zh": "arXiv:2612.39938v1 公告类型：新摘要：我们将可控文本修订重新定义为目标导向型内容优化，这是一个在离散序列空间上的受约束随机优化问题。在给定源文本和上下文的情况下，我们在语义保真度和困惑度约束条件下，最大化预期读者行为效用。为了绕过不可导的标记空间，我们计算替代目标函数的方向导数。",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://arxiv.org/abs/2612.39938",
+      "source": "arXiv AI",
+      "source_type": "research",
+      "category": "行业与研究",
+      "published_at": "2026-12-26T13:00:00+08:00"
+    },
+    {
+      "title_en": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
+      "title_zh": "QuickGameBench：对实时“看、想、行”的AI系统进行基准测试",
+      "summary_zh": "arXiv:2612.40075v1 公告类型：新摘要：大多数人工智能基准会在模型思考时暂停环境，但机器人和实时软件等现实世界任务则会按时钟运行。我们推出了QuickGameBench，这是一个由20款短小精悍的浏览器游戏（每款游戏最多一分钟）组成的基准测试，在其中，人类和人工智能通过同一屏幕和控件进行游戏，且不会暂停。在18个人工智能系统（每个系统每款游戏进行3次试玩）和一个由5人组成的人类小组中，仍然存在明显的差距。",
       "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://arxiv.org/abs/2612.37911",
+      "url": "https://arxiv.org/abs/2612.40075",
       "source": "arXiv AI",
       "source_type": "research",
       "category": "AI Agent",
-      "published_at": "2026-12-25T13:00:00+08:00"
+      "published_at": "2026-12-26T13:00:00+08:00"
     },
     {
-      "title_en": "Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits",
-      "title_zh": "玻璃盒你的压缩：通过图形编辑解释和控制代理工作记忆",
-      "summary_zh": "arXiv:2612.37982v1 公告类型：新摘要：现有的代理上下文压缩方法删除或重新组织交互历史，以减少计算成本，同时尽可能保持任务成功。然而，这些方法主要通过上下文长度和任务成功率来评估，没有明确描述信息保留、删除和合并。这限制了我们解释压实结果和控制信息选择的能力。我们将历史表示为图表来控制压缩并跟踪不同方法保留、删除、合并或重写的内容。根据教师选择的编辑进行训练的风险模型选择 w",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://arxiv.org/abs/2612.37982",
+      "title_en": "Chain-of-Thought Helps Multimodal LLMs See Through Degraded Images",
+      "title_zh": "“思维链”有助于多模态大语言模型看清降质图像",
+      "summary_zh": "arXiv:2612.40152v1 公告类型：新摘要：链式思维（CoT）推理提高了大型语言模型的问题解决能力，但其对多模态模型的好处仍不尽相同，尤其是在视觉空间推理方面。在本研究中，我们表明图像质量是理解这一差异的关键因素。跨越五个基准、九种图像退化类型、三个严重程度级别和七种多模态大型语言模型",
+      "why_it_matters": "关注图像、视频和声音处理能力，以及生成质量、可控性与应用成本。",
+      "url": "https://arxiv.org/abs/2612.40152",
       "source": "arXiv AI",
       "source_type": "research",
-      "category": "AI Agent",
-      "published_at": "2026-12-25T13:00:00+08:00"
+      "category": "多模态与视频生成",
+      "published_at": "2026-12-26T13:00:00+08:00"
     },
     {
-      "title_en": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
-      "title_zh": "错误出现在哪里？用于评估生产中多代理工作流程的三级框架",
-      "summary_zh": "arXiv:2612.38007v1 公告类型：新摘要：在医疗分类、事件响应、安全操作等不确定情况下提出建议的代理，产生的输出只有在人类解决问题时才会显示其正确性。我们提出了一个利用这种结构的三级评估框架：作为正常操作的副产品生成的解析记录，充当不需要标记工作的自由地面事实。该框架部署在大型基础设施诊断工作流程上，包括 90 多个步骤和 70 个单独的代理，每周处理数百个事件，以三个粒度运行。 1级成绩",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://arxiv.org/abs/2612.38007",
+      "title_en": "Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding",
+      "title_zh": "在运行时弥合量化差距：用于 MoE 推测性解码的在线误差补偿和动态精度",
+      "summary_zh": "arXiv:2612.40254v1 公告类型：新文 摘要：量化自猜测解码通过使用低比特路由专家进行草稿生成，并与全精度权重并行进行验证，从而加速混合专家（MoE）语言模型，但低比特量化会显著降低平均接受长度 $E[\\tau]$。通过对Granite-3.1-3B-A800M-Instruct进行层级和组件级诊断研究，我们表明，在共享目标KV缓存后，大约90%",
+      "why_it_matters": "关注它对开发效率、代码质量、测试能力和软件开发流程的实际影响。",
+      "url": "https://arxiv.org/abs/2612.40254",
       "source": "arXiv AI",
       "source_type": "research",
-      "category": "AI Agent",
-      "published_at": "2026-12-25T13:00:00+08:00"
+      "category": "AI Coding",
+      "published_at": "2026-12-26T13:00:00+08:00"
     },
     {
-      "title_en": "Tell HN: Merry Christmas",
-      "title_zh": "告诉HN：圣诞快乐",
-      "summary_zh": "虚拟 UM66T -- 旋律 ROM 转储（重构） 资料来源：Ken Shirriff，“对播放圣诞曲调的小型 1980 年代芯片进行逆向工程” 字 = 6 位：4 位音高代码 + 2 位持续时间（00=8th，01=quarter，10=half） w00：000100 START/loop 代码 w01：011100 E5 第八铃儿响叮当 w02: 011100 E5 第八 w03: 011101 E5 四分之一 w04: 011100 E5 第八 w05: 011100 E5 第八 w06: 011101 E5 四分之一 w07: 011100 E5 第八 w08: 100100 G5 第八 w09: 010100 C5 第八w10: 011000 D5 第八 w11: 011110 E5 一半 w12: 100000 F5 第八 w13: 100000 F5 第八 w14: 100000 F5 第八 w15: 100001 F5 四分之一 w16: 100000 F5 第八 w17: 011100 E5 第八 w18: 011101 E5q",
-      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
-      "url": "https://news.ycombinator.com/item?id=51039205",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "端侧 AI 与硬件",
-      "published_at": "2026-12-24T23:58:26+08:00"
-    },
-    {
-      "title_en": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "title_zh": "带有适用于 AMD RDNA3 GPU 的 Metal 驱动程序的 Arm Hackintosh",
-      "summary_zh": "文章网址：https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ 评论网址：https://news.ycombinator.com/item?id=51039008 积分：470 # 评论：214",
-      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "端侧 AI 与硬件",
-      "published_at": "2026-12-24T23:42:51+08:00"
+      "title_en": "MOSAIC: Multi-task Orchestration via Sparse Atomic Interpolated Control",
+      "title_zh": "MOSAIC：通过稀疏原子插值控制实现多任务编排",
+      "summary_zh": "arXiv:2612.40343v1 公告类型：新摘要：多任务机器人学习不仅受策略能力的限制，还受任务共享控制的结构限制。密集共享将不兼容的任务动态耦合在一条共同的路径上，而专家隔离则会减少迁移，且扩展性不佳。我们推出了MOSAIC，这是一个用于可扩展多任务操纵的稀疏基共享框架。MOSAIC学习一个共享的低相干原子字典",
+      "why_it_matters": "关注系统在真实物理环境中的感知、规划和动作能力，而不只看演示视频。",
+      "url": "https://arxiv.org/abs/2612.40343",
+      "source": "arXiv AI",
+      "source_type": "research",
+      "category": "AI 具身智能",
+      "published_at": "2026-12-26T13:00:00+08:00"
     },
     {
       "title_en": "Friend’s AI pendant is now $999 per month",
@@ -193,17 +215,6 @@
       "source_type": "official",
       "category": "AI Coding",
       "published_at": "2026-12-17T01:31:44+08:00"
-    },
-    {
-      "title_en": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "title_zh": "Ash 使用 8 GB Jetson 驱动一个真实的机器人手臂，并运用了在模拟中习得的技能。",
-      "summary_zh": "该来源未提供摘要；请点击“阅读原文”查看详情。",
-      "why_it_matters": "关注系统在真实物理环境中的感知、规划和动作能力，而不只看演示视频。",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "source": "Hugging Face",
-      "source_type": "official",
-      "category": "AI 具身智能",
-      "published_at": "2026-12-15T23:47:52+08:00"
     }
   ],
   "source_count": 12,
