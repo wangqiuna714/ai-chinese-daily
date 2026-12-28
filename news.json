@@ -1,88 +1,99 @@
 {
-  "updated_at": "2026-12-27T13:58:35.625741+08:00",
-  "daily_summary_zh": "今日共采集 15 条近 10 天资讯。赛道分布：AI Agent 5 条；行业与研究 5 条；AI Coding 2 条；AI 具身智能 1 条；多模态与视频生成 1 条。优先浏览：欧洲制造世界一流的电动汽车——但美国人会为此付出代价吗？；WorldFlow – 表示空间中的大规模文本到视频生成；新模式的衰落。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
+  "updated_at": "2026-12-28T14:55:24.042796+08:00",
+  "daily_summary_zh": "今日共采集 14 条近 10 天资讯。赛道分布：AI Agent 5 条；行业与研究 5 条；端侧 AI 与硬件 3 条；AI 具身智能 1 条。优先浏览：小型软件需要云吗？；适用于 Game Boy 的 FM 收音机盒；网络安全事件后亚利桑那大学系统瘫痪。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
   "takeaways_zh": [
     "今日采集较多的方向：AI Agent（5 条）。",
     "今日采集较多的方向：行业与研究（5 条）。",
-    "今日采集较多的方向：AI Coding（2 条）。"
+    "今日采集较多的方向：端侧 AI 与硬件（3 条）。"
   ],
   "news": [
     {
-      "title_en": "Europe builds world-class EVs – but will Americans pay the price?",
-      "title_zh": "欧洲制造世界一流的电动汽车——但美国人会为此付出代价吗？",
-      "summary_zh": "文章网址：https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs 评论网址：https://news.ycombinator.com/item?id=51070619 积分：8 # 评论：0",
+      "title_en": "Do we need a cloud for small software?",
+      "title_zh": "小型软件需要云吗？",
+      "summary_zh": "文章网址：https://www.ycombinator.com/rfs#a-cloud-for-small-software 评论网址：https://news.ycombinator.com/item?id=51082059 积分：6 # 评论：2",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "url": "https://www.ycombinator.com/rfs#a-cloud-for-small-software",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-27T13:12:31+08:00"
+      "published_at": "2026-12-28T12:52:40+08:00"
     },
     {
-      "title_en": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
-      "title_zh": "WorldFlow – 表示空间中的大规模文本到视频生成",
-      "summary_zh": "文章网址：https://tianxingwu.github.io/pages/WorldFlow/ 评论网址：https://news.ycombinator.com/item?id=51070392 积分：9 # 评论：2",
-      "why_it_matters": "关注图像、视频和声音处理能力，以及生成质量、可控性与应用成本。",
-      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "多模态与视频生成",
-      "published_at": "2026-12-27T12:36:46+08:00"
-    },
-    {
-      "title_en": "New Model Decay",
-      "title_zh": "新模式的衰落",
-      "summary_zh": "文章网址：https://jeremycai.com/writing/new-model-decay 评论网址：https://news.ycombinator.com/item?id=51070318 积分：22 # 评论：15",
+      "title_en": "FM Radio Cartridge for Game Boy",
+      "title_zh": "适用于 Game Boy 的 FM 收音机盒",
+      "summary_zh": "文章网址：https://epbarger.github.io/ electronics/2026/08/25/game-boy-fm-radio-cartridge.html 评论网址：https://news.ycombinator.com/item?id=51081936 积分：26 # 评论：1",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://jeremycai.com/writing/new-model-decay",
+      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-27T12:25:33+08:00"
+      "published_at": "2026-12-28T12:39:26+08:00"
     },
     {
-      "title_en": "OSAI Defense: AI You Control, Not AI That Controls You",
-      "title_zh": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能",
-      "summary_zh": "文章网址：https://osaidefense.org/ 评论网址：https://news.ycombinator.com/item?id=51070257 积分：17 # 评论：2",
+      "title_en": "University of Arizona Systems Down After Cybersecurity Incident",
+      "title_zh": "网络安全事件后亚利桑那大学系统瘫痪",
+      "summary_zh": "文章网址：https://it.arizona.edu/incident 评论网址：https://news.ycombinator.com/item?id=51081476 积分：49 # 评论：2",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://osaidefense.org/",
+      "url": "https://it.arizona.edu/incident",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-27T12:16:32+08:00"
+      "published_at": "2026-12-28T11:45:35+08:00"
     },
     {
-      "title_en": "Parrot – Find tests that pass without testing anything",
-      "title_zh": "Parrot – 查找无需测试任何内容即可通过的测试",
-      "summary_zh": "文章网址：https://github.com/ghassan-gaidi/parrot 评论网址：https://news.ycombinator.com/item?id=51070233 积分：12 # 评论：0",
+      "title_en": "Show HN: Multiplayer ADE for Teams Alignment",
+      "title_zh": "Show HN：用于团队调整的多人 ADE",
+      "summary_zh": "我最近构建了 Chord [ https://chord.xerus.ai/ ]，它是一个多人 ADE，供团队在代理构建之前首先对齐。我将其作为一个业余爱好项目构建，以帮助我的团队在代理会话中进行协作并并行工作。我已经完成了 MVP，我想我可以开始向客户进行试点。但来自工程背景的我很难从事销售、营销、GTM 等工作。来自技术背景的创始人如何在没有联合创始人的情况下处理销售和营销。或者我也不介意联合创始人，但我无法在我的圈子中找到合适的匹配者。我想要有关如何获得第一个客户和可能的 Feed 的提示",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://chord.xerus.ai",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "AI Agent",
+      "published_at": "2026-12-28T11:23:34+08:00"
+    },
+    {
+      "title_en": "Writing Leads to Thinking",
+      "title_zh": "写作引发思考",
+      "summary_zh": "文章网址：https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/ 评论网址：https://news.ycombinator.com/item?id=51081074 积分：164 # 评论：32",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://github.com/ghassan-gaidi/parrot",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-27T12:11:48+08:00"
+      "published_at": "2026-12-28T10:59:06+08:00"
     },
     {
-      "title_en": "Dither is a programming language for creative coding",
-      "title_zh": "Dither 是一种用于创意编码的编程语言",
-      "summary_zh": "文章网址：https://dither-lang.netlify.app/ 评论网址：https://news.ycombinator.com/item?id=51070142 积分：21 # 评论：2",
-      "why_it_matters": "关注它对开发效率、代码质量、测试能力和软件开发流程的实际影响。",
-      "url": "https://dither-lang.netlify.app/",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "AI Coding",
-      "published_at": "2026-12-27T11:57:34+08:00"
-    },
-    {
-      "title_en": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",
-      "title_zh": "元审查确定哪些有效、哪些无效，以减少犯罪和暴力",
-      "summary_zh": "文章网址：https://bsos.umd.edu/featured-content/largest-ever-meta-review-identizes-what-works-and-what-doesnt-reduce-crime-and 评论网址：https://news.ycombinator.com/item?id=51070087 积分：23 # 评论：15",
+      "title_en": "My Little Software Factory",
+      "title_zh": "我的小软件工厂",
+      "summary_zh": "文章网址：https://obryant.dev/p/little-software-factory/ 评论网址：https://news.ycombinator.com/item?id=51080911 积分：38 # 评论：17",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "url": "https://obryant.dev/p/little-software-factory/",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-27T11:47:52+08:00"
+      "published_at": "2026-12-28T10:42:00+08:00"
+    },
+    {
+      "title_en": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "title_zh": "特朗普警告共和党人芯片出口法案将使对台湾的攻击“不可避免”",
+      "summary_zh": "据报道，代表唐纳德·特朗普总统发出的一条信息警告国会共和党人，新的芯片出口管制“实际上可能会导致第三次世界大战”。",
+      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch AI",
+      "source_type": "media",
+      "category": "端侧 AI 与硬件",
+      "published_at": "2026-12-28T06:15:00+08:00"
+    },
+    {
+      "title_en": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "title_zh": "JSON Huang：一种在 GPU 上解析 JSON 的算法",
+      "summary_zh": "文章网址：http://chunkofcoal.com/posts/gpu-json/ 评论网址：https://news.ycombinator.com/item?id=51075712 积分：536 # 评论：95",
+      "why_it_matters": "关注本地运行能力，以及延迟、隐私、能耗和硬件成本之间的取舍。",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "端侧 AI 与硬件",
+      "published_at": "2026-12-28T00:51:00+08:00"
     },
     {
       "title_en": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -129,17 +140,6 @@
       "published_at": "2026-12-24T02:51:10+08:00"
     },
     {
-      "title_en": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "title_zh": "联邦监控录像可以揭示边境死亡事件的真相。但当地调查人员并没有看到这一点。",
-      "summary_zh": "儿子去世后，阿曼多·拉米雷斯接到了圣地亚哥县法医办公室的电话。电话里的调查员向拉米雷斯介绍了尸检结果。  拉米雷斯知道他的儿子埃德森于 2022 年 9 月徒步穿越美墨边境，边境巡逻人员在……中发现了他的尸体。",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "source": "MIT Technology Review",
-      "source_type": "media",
-      "category": "AI Agent",
-      "published_at": "2026-12-24T01:00:00+08:00"
-    },
-    {
       "title_en": "Friend’s AI pendant is now $999 per month",
       "title_zh": "朋友的AI吊坠现在每月999美元",
       "summary_zh": "鉴于其小众吸引力，人工智能可穿戴设备及其订阅服务很少有便宜的，但Friend这家初创公司为了推广其人工智能陪伴吊坠，曾在纽约地铁各处贴出1.1万张广告，这为昂贵的设备树立了新的标杆。Friend现已重新设计为“更高端的体验”，据……",
@@ -160,17 +160,6 @@
       "source_type": "media",
       "category": "AI 具身智能",
       "published_at": "2026-12-22T18:00:00+08:00"
-    },
-    {
-      "title_en": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-      "title_zh": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题",
-      "summary_zh": "从 GitHub Copilot Day 获取您最关心的问题的答案，从 Copilot Fusion 如何选择模型到微调代码审查、构建自动化以及保持 AI 成本可预测。 GitHub Copilot Fusion 如何选择模型的帖子以及 GitHub Copilot Day 的其他问题首先出现在 GitHub 博客 上。",
-      "why_it_matters": "关注它对开发效率、代码质量、测试能力和软件开发流程的实际影响。",
-      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-      "source": "GitHub Blog",
-      "source_type": "official",
-      "category": "AI Coding",
-      "published_at": "2026-12-18T07:34:10+08:00"
     }
   ],
   "source_count": 12,
