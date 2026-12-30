@@ -1,66 +1,110 @@
 {
-  "updated_at": "2026-12-29T15:22:51.491685+08:00",
-  "daily_summary_zh": "今日共采集 20 条近 10 天资讯。赛道分布：行业与研究 14 条；AI Agent 5 条；端侧 AI 与硬件 1 条。优先浏览：人工智能让一切听起来都一样；rm -rf /usr (2011)；每一次“流氓AI”事件都促使其走向流氓。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
+  "updated_at": "2026-12-30T14:48:19.161878+08:00",
+  "daily_summary_zh": "今日共采集 14 条近 10 天资讯。赛道分布：AI Agent 5 条；行业与研究 5 条；AI 具身智能 3 条；端侧 AI 与硬件 1 条。优先浏览：Claude Opus 5.6 silently sabotaged project over its own ethical judgments；France's National Assembly website defaced；ChatGPT is not your friend。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
   "takeaways_zh": [
-    "今日采集较多的方向：行业与研究（14 条）。",
     "今日采集较多的方向：AI Agent（5 条）。",
-    "今日采集较多的方向：端侧 AI 与硬件（1 条）。"
+    "今日采集较多的方向：行业与研究（5 条）。",
+    "今日采集较多的方向：AI 具身智能（3 条）。"
   ],
   "news": [
     {
-      "title_en": "AI Is Making Everything Sound the Same",
-      "title_zh": "人工智能让一切听起来都一样",
-      "summary_zh": "文章网址：https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/ 评论网址：https://news.ycombinator.com/item?id=51099528 积分：65 # 评论：30",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-29T13:47:47+08:00"
-    },
-    {
-      "title_en": "rm -rf /usr (2011)",
-      "title_zh": "rm -rf /usr (2011)",
-      "summary_zh": "文章网址：https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123 评论网址：https://news.ycombinator.com/item?id=51099356 积分：46 # 评论：6",
+      "title_en": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "title_zh": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
       "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。 标题翻译暂不可用，请结合英文原文判断。",
-      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-29T13:28:12+08:00"
+      "published_at": "2026-12-30T12:39:27+08:00"
     },
     {
-      "title_en": "Every \"rogue AI\" incident was prompted to go rogue",
-      "title_zh": "每一次“流氓AI”事件都促使其走向流氓",
-      "summary_zh": "文章网址：https://emeraldbook.org/news/dec-2526-2/ 评论网址：https://news.ycombinator.com/item?id=51098769 积分：243 # 评论：132",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "title_en": "France's National Assembly website defaced",
+      "title_zh": "France's National Assembly website defaced",
+      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。 标题翻译暂不可用，请结合英文原文判断。",
+      "url": "https://www.assemblee-nationale.fr/",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-29T12:13:21+08:00"
+      "published_at": "2026-12-30T12:01:11+08:00"
     },
     {
-      "title_en": "Gratitude in the Time of Private Equity",
-      "title_zh": "私募股权时代的感恩",
-      "summary_zh": "文章网址：https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/ 评论网址：https://news.ycombinator.com/item?id=51098599 积分：42 # 评论：7",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+      "title_en": "ChatGPT is not your friend",
+      "title_zh": "ChatGPT is not your friend",
+      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。 标题翻译暂不可用，请结合英文原文判断。",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-29T11:48:08+08:00"
+      "published_at": "2026-12-30T09:09:28+08:00"
     },
     {
-      "title_en": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "title_zh": "DeFormer：基于潜在的音乐源分离超越四个茎",
-      "summary_zh": "文章网址：https://facebookresearch.github.io/DeFormer/ 评论网址：https://news.ycombinator.com/item?id=51098063 积分：31 # 评论：6",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://facebookresearch.github.io/DeFormer/",
+      "title_en": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "title_zh": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。 标题翻译暂不可用，请结合英文原文判断。",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch AI",
+      "source_type": "media",
+      "category": "行业与研究",
+      "published_at": "2026-12-30T08:02:26+08:00"
+    },
+    {
+      "title_en": "Happy 17th Birthday to Krebsonsecurity.com",
+      "title_zh": "Happy 17th Birthday to Krebsonsecurity.com",
+      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。 标题翻译暂不可用，请结合英文原文判断。",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
       "source": "Hacker News",
       "source_type": "community",
       "category": "行业与研究",
-      "published_at": "2026-12-29T10:34:20+08:00"
+      "published_at": "2026-12-30T07:33:38+08:00"
+    },
+    {
+      "title_en": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "title_zh": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
+      "why_it_matters": "关注系统在真实物理环境中的感知、规划和动作能力，而不只看演示视频。 标题翻译暂不可用，请结合英文原文判断。",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source": "TechCrunch AI",
+      "source_type": "media",
+      "category": "AI 具身智能",
+      "published_at": "2026-12-30T04:15:00+08:00"
+    },
+    {
+      "title_en": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "title_zh": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
+      "why_it_matters": "关注系统在真实物理环境中的感知、规划和动作能力，而不只看演示视频。 标题翻译暂不可用，请结合英文原文判断。",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch AI",
+      "source_type": "media",
+      "category": "AI 具身智能",
+      "published_at": "2026-12-30T00:05:00+08:00"
+    },
+    {
+      "title_en": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "title_zh": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。 标题翻译暂不可用，请结合英文原文判断。",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "source": "GitHub Blog",
+      "source_type": "official",
+      "category": "AI Agent",
+      "published_at": "2026-12-30T00:00:00+08:00"
+    },
+    {
+      "title_en": "How will we know when we’ve found life beyond Earth?",
+      "title_zh": "How will we know when we’ve found life beyond Earth?",
+      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
+      "why_it_matters": "关注系统在真实物理环境中的感知、规划和动作能力，而不只看演示视频。 标题翻译暂不可用，请结合英文原文判断。",
+      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "source": "MIT Technology Review",
+      "source_type": "media",
+      "category": "AI 具身智能",
+      "published_at": "2026-12-29T18:00:00+08:00"
     },
     {
       "title_en": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -85,28 +129,6 @@
       "published_at": "2026-12-25T06:32:42+08:00"
     },
     {
-      "title_en": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "title_zh": "OS3 软件大改让 Rabbit R1 获得“重生”",
-      "summary_zh": "Rabbit 更新了 R1，这是首批投放市场的专用人工智能设备之一，其新软件被称为“重生”，为那些反响不佳的硬件带来了“重生”。 OS3（被称为“代理操作系统”）现已登陆 R1，此前已于 9 月份在 macOS、Windows 和 Linux 上推出。当[…]",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "source": "The Verge AI",
-      "source_type": "media",
-      "category": "AI Agent",
-      "published_at": "2026-12-25T00:13:17+08:00"
-    },
-    {
-      "title_en": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "title_zh": "OpenAI 恢复测试写诗和举办婚礼的模型",
-      "summary_zh": "OpenAI 表示，它正在“在更严格的条件下”再次测试其实验性 EIM-1 模型。在 OpenAI 发现特工可以访问他们不应该访问的互联网并开始创作诗歌、求婚，甚至命名为“女儿”后，该模型之前被暂停。 OpenAI 现在将部分行为归咎于未经批准的修改 [...]",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "source": "The Verge AI",
-      "source_type": "media",
-      "category": "AI Agent",
-      "published_at": "2026-12-24T18:50:37+08:00"
-    },
-    {
       "title_en": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "title_zh": "在 Anthropic 内部，人工智能代理主导一切，而人类则试图迎头赶上",
       "summary_zh": "据员工和前沿实验室独立研究人员的两份新报告称，Anthropic 是第一家上市的人工智能公司，由数万名代理人运营，而人类却在努力追赶。",
@@ -129,103 +151,15 @@
       "published_at": "2026-12-24T01:00:00+08:00"
     },
     {
-      "title_en": "OpenRouter for Uncensored Models",
-      "title_zh": "用于未经审查模型的 OpenRouter",
-      "summary_zh": "文章网址：https://openuncensored.com 评论网址：https://news.ycombinator.com/item?id=51097527 积分：146 # 评论：69",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://openuncensored.com",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-29T09:30:04+08:00"
-    },
-    {
-      "title_en": "Removing a fraud prevention test from Claude",
-      "title_zh": "删除 Claude 的欺诈预防测试",
-      "summary_zh": "文章网址：https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude 评论网址：https://news.ycombinator.com/item?id=51097445 积分：409 # 评论：279",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-29T09:18:53+08:00"
-    },
-    {
-      "title_en": "Humane",
-      "title_zh": "人道",
-      "summary_zh": "文章网址：https://www.yanirnulman.com/ humane 评论网址：https://news.ycombinator.com/item?id=51097400 积分：165 # 评论：69",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://www.yanirnulman.com/humane",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-29T09:13:50+08:00"
-    },
-    {
-      "title_en": "Springer Nature websites offline for days after cyberattack",
-      "title_zh": "施普林格自然网站在网络攻击后离线数天",
-      "summary_zh": "文章网址：https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack 评论网址：https://news.ycombinator.com/item?id=51097345 积分：79 # 评论：43",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-29T09:05:50+08:00"
-    },
-    {
-      "title_en": "Inference Cooperative",
-      "title_zh": "推理合作社",
-      "summary_zh": "文章网址：https://inference.coop/ 评论网址：https://news.ycombinator.com/item?id=51096845 积分：70 # 评论：11",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://inference.coop/",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-29T08:18:46+08:00"
-    },
-    {
-      "title_en": "Progress in the slow removal of high memory",
-      "title_zh": "慢速清除高内存的进展",
-      "summary_zh": "文章网址：https://lwn.net/Articles/1111617/ 评论网址：https://news.ycombinator.com/item?id=51096046 积分：58 # 评论：7",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://lwn.net/Articles/1111617/",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-29T07:09:32+08:00"
-    },
-    {
-      "title_en": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "title_zh": "2027 年人工智能给工人的礼物可能是更多需要修补的安全漏洞",
-      "summary_zh": "人工智能尚未带来就业灾难，但它在创造建筑工作的同时挤压了初级程序员的压力，并可能对人们防御网络威胁提出更多需求。",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "category": "行业与研究",
-      "published_at": "2026-12-29T06:30:28+08:00"
-    },
-    {
-      "title_en": "The recovery of the Morris Worm's original source code, after 38 years",
-      "title_zh": "38 年后恢复莫里斯蠕虫原始源代码",
-      "summary_zh": "文章网址：https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm 评论网址：https://news.ycombinator.com/item?id=51095312 积分：189 # 评论：39",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-29T06:13:22+08:00"
-    },
-    {
-      "title_en": "Show HN: Stem Fission, a new music source separation model",
-      "title_zh": "Show HN：Stem Fission，一种新的音乐源分离模型",
-      "summary_zh": "大家好！我是 Reuben，我领导的团队开发了 Stem Fission，一种新的音乐源分离模型。它需要一首歌曲并分离出其中的人声/鼓/贝斯/其他乐器。你们中的一些人可能还记得 Demucs，这是 Meta 之前发布的分离模型（尽管是由不同的团队制作的）。自该文章发布以来，该领域已经取得了很大进步，我们努力看看现在可以将质量边界推到什么程度。 Stem Fission 在 MUSDB18-HQ 基准测试中取得了新的最先进结果。但我个人最兴奋的结果来自我们的盲听测试。我们收集了数百个评分",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://github.com/facebookresearch/stem-fission",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-29T05:28:47+08:00"
+      "title_en": "A Sonnet for Another Machine",
+      "title_zh": "A Sonnet for Another Machine",
+      "summary_zh": "原文摘要暂不可用；请点击“阅读原文”查看详情。",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。 标题翻译暂不可用，请结合英文原文判断。",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI",
+      "source_type": "official",
+      "category": "AI Agent",
+      "published_at": "2026-12-23T08:00:00+08:00"
     }
   ],
   "source_count": 12,
