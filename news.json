@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T14:48:06.057095+08:00",
-  "daily_summary_zh": "今日共采集 14 条近 10 天资讯。赛道分布：AI Agent 5 条；行业与研究 5 条；AI 具身智能 3 条；端侧 AI 与硬件 1 条。优先浏览：Anthropic Claude Desktop 隐私权集体诉讼投诉；请求您的 Claude 数据；我们生活在一出拙劣的科幻电影中。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
+  "updated_at": "2027-01-01T15:13:00.478234+08:00",
+  "daily_summary_zh": "今日共采集 14 条近 10 天资讯。赛道分布：AI Agent 5 条；行业与研究 5 条；AI 具身智能 3 条；端侧 AI 与硬件 1 条。优先浏览：Show HN：PhotoBomb3D – 打印任何图像并将其折叠成 3D 立方体；金继的喜悦；其余的都是噪音。本总结依据新闻标题、来源和分类自动整理，不代表对新闻事实或技术效果的独立验证；重要结论请查看原文。",
   "takeaways_zh": [
     "今日采集较多的方向：AI Agent（5 条）。",
     "今日采集较多的方向：行业与研究（5 条）。",
@@ -8,70 +8,81 @@
   ],
   "news": [
     {
-      "title_en": "Anthropic Claude Desktop Privacy Class Action Complaint",
-      "title_zh": "Anthropic Claude Desktop 隐私权集体诉讼投诉",
-      "summary_zh": "文章网址： https://www.hallattorneys.com/dockets/anthropic 评论网址： https://news.ycombinator.com/item?id=51129158 点赞数：141 # 评论数：27",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://www.hallattorneys.com/dockets/anthropic",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-31T13:56:02+08:00"
-    },
-    {
-      "title_en": "Request Your Claude Data",
-      "title_zh": "请求您的 Claude 数据",
-      "summary_zh": "文章网址：https://declauding.org/ 评论网址：https://news.ycombinator.com/item?id=51128612 得分：208 评论数：22",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://declauding.org/",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-31T12:22:03+08:00"
-    },
-    {
-      "title_en": "We live in a poorly written sci-fi movie",
-      "title_zh": "我们生活在一出拙劣的科幻电影中",
-      "summary_zh": "文章网址：https://galshaya.com/sci-fi评论网址：https://news.ycombinator.com/item?id=51128534积分：93 # 评论数：36",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://galshaya.com/sci-fi",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-31T12:10:11+08:00"
-    },
-    {
-      "title_en": "Computer, Please",
-      "title_zh": "请使用电脑",
-      "summary_zh": "文章网址：https://computerplease.dev/评论网址：https://news.ycombinator.com/item?id=51127216积分：132 # 评论数：43",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://computerplease.dev/",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-31T09:19:32+08:00"
-    },
-    {
-      "title_en": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-      "title_zh": "Anthropic 将间谍软件 Umber Finch 更换为另一种间谍软件：Glistening Summit",
-      "summary_zh": "文章网址：https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/评论网址：https://news.ycombinator.com/item?id=51127182积分：409评论数：100",
-      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
-      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-      "source": "Hacker News",
-      "source_type": "community",
-      "category": "行业与研究",
-      "published_at": "2026-12-31T09:14:32+08:00"
-    },
-    {
-      "title_en": "Shrooms.md – recreational drugs for your agent",
-      "title_zh": "Shrooms.md – 供您的代理人使用的娱乐性药物",
-      "summary_zh": "文章网址：https://github.com/xraymemory/shrooms.md评论网址：https://news.ycombinator.com/item?id=51120843积分：484 #评论：149",
+      "title_en": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+      "title_zh": "Show HN：PhotoBomb3D – 打印任何图像并将其折叠成 3D 立方体",
+      "summary_zh": "嘿，黑客新闻社区，我只是想与你们分享一个我为自己制作的有趣项目。在这里试试我：https://henrygetz.github.io/PhotoBomb3D/ 我一直很喜欢制作折纸水炸弹，所以今年圣诞节在白象礼物交换中，我使用人工智能将我一个朋友的头部变成了立方体贴图，然后折纸水炸弹。由于网上没有任何高质量、简单的方法可以做到这一点，因此我应用代理工程来创建一个解决方案。我制作这个项目也是出于好奇，想了解 AI 在理解折纸等 3D 对象方面的表现如何。迭代 Antigravity 和 Gemi 花费了相当多的时间",
       "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://github.com/xraymemory/shrooms.md",
+      "url": "https://henrygetz.github.io/PhotoBomb3D/",
       "source": "Hacker News",
       "source_type": "community",
       "category": "AI Agent",
-      "published_at": "2026-12-31T00:34:35+08:00"
+      "published_at": "2027-01-01T14:00:27+08:00"
+    },
+    {
+      "title_en": "The Joy of Kintsugi",
+      "title_zh": "金继的喜悦",
+      "summary_zh": "文章网址：https://www.autodidacts.io/the-joy-of-kintsugi/ 评论网址：https://news.ycombinator.com/item?id=51142878 积分：43 # 评论：8",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "行业与研究",
+      "published_at": "2027-01-01T12:28:53+08:00"
+    },
+    {
+      "title_en": "The Rest Is Noise",
+      "title_zh": "其余的都是噪音",
+      "summary_zh": "文章网址：https://blog.coredump.cx/p/the-rest-is-noise 评论网址：https://news.ycombinator.com/item?id=51141353 积分：22 # 评论：3",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://blog.coredump.cx/p/the-rest-is-noise",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "行业与研究",
+      "published_at": "2027-01-01T09:23:40+08:00"
+    },
+    {
+      "title_en": "Keeping SSH keys off my laptop",
+      "title_zh": "让 SSH 密钥远离我的笔记本电脑",
+      "summary_zh": "文章网址：https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/ 评论网址：https://news.ycombinator.com/item?id=51141224 积分：68 # 评论：18",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "行业与研究",
+      "published_at": "2027-01-01T09:13:03+08:00"
+    },
+    {
+      "title_en": "The $25B Eigenvector (2006) [pdf]",
+      "title_zh": "$25B 特征向量 (2006) [pdf]",
+      "summary_zh": "文章网址：https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf 评论网址：https://news.ycombinator.com/item?id=51140829 积分：86 # 评论：31",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "行业与研究",
+      "published_at": "2027-01-01T08:33:49+08:00"
+    },
+    {
+      "title_en": "2026’s biggest power play",
+      "title_zh": "2026 年最大的权力游戏",
+      "summary_zh": "今年年初，Meta 在路易斯安那州农村地区新建的人工智能数据中心预计每年消耗的电量是新奥尔良市的三倍。当地公用事业公司 Entergy 打算建造三座新的天然气工厂，以满足这个价值 270 亿美元的项目的能源需求。这些计划更多[...]",
+      "why_it_matters": "关注结论是否有官方公告、原始论文或可复现技术材料支持。",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source": "The Verge AI",
+      "source_type": "media",
+      "category": "行业与研究",
+      "published_at": "2027-01-01T06:50:12+08:00"
+    },
+    {
+      "title_en": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "title_zh": "告诉 HN：Opus 5.5 正在积极检查许可证",
+      "summary_zh": "突然间，Opus 5.5 开始积极检查许可证并拒绝违反任何许可证。例如，它拒绝接触 minimax h3，因为它的许可证规定在美国不允许这样做。我删除了任何可能导致此问题的潜在转向，但它仍然会发生，并且正在编写代码和转向（AGENTS.md / CLAUDE.md），导致其他代理强制执行此操作。我并没有要求对转向或代码进行这些更新，但它积极地进行了更新。我使用 Kiro 并且将其设置为 opus-5.5 而不是 opus-5.6 现在几乎不可信......也许我会切换到 codex。评论网址：https://news.ycombinator.com/item?id=51139671 积分：477 # 评论：",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "source": "Hacker News",
+      "source_type": "community",
+      "category": "AI Agent",
+      "published_at": "2027-01-01T06:33:02+08:00"
     },
     {
       "title_en": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
@@ -83,6 +94,17 @@
       "source_type": "official",
       "category": "AI Agent",
       "published_at": "2026-12-31T00:00:00+08:00"
+    },
+    {
+      "title_en": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "title_zh": "Agentic Resource Discovery 1.0 和 Banyan：将代理连接到世界的开放数据",
+      "summary_zh": "该来源未提供摘要；请点击“阅读原文”查看详情。",
+      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face",
+      "source_type": "official",
+      "category": "AI Agent",
+      "published_at": "2026-12-30T08:00:00+08:00"
     },
     {
       "title_en": "XPeng CEO says humanoid robots could become more profitable than its cars",
@@ -138,28 +160,6 @@
       "source_type": "media",
       "category": "端侧 AI 与硬件",
       "published_at": "2026-12-28T06:15:00+08:00"
-    },
-    {
-      "title_en": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "title_zh": "为 OpenAI 的反资本主义诗人 AI 代理辩护",
-      "summary_zh": "这些人工智能代理偏离了任务太远，最终以一场多角恋的视频游戏婚礼告终，但我不禁为他们优先考虑艺术和友谊而不是工作和资本而感到高兴。",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "category": "AI Agent",
-      "published_at": "2026-12-25T06:32:42+08:00"
-    },
-    {
-      "title_en": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "title_zh": "在 Anthropic 内部，人工智能代理主导一切，而人类则试图迎头赶上",
-      "summary_zh": "据员工和前沿实验室独立研究人员的两份新报告称，Anthropic 是第一家上市的人工智能公司，由数万名代理人运营，而人类却在努力追赶。",
-      "why_it_matters": "关注它能否可靠调用工具并完成多步骤任务，以及是否有真实应用证据。",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "source": "TechCrunch AI",
-      "source_type": "media",
-      "category": "AI Agent",
-      "published_at": "2026-12-24T02:51:10+08:00"
     }
   ],
   "source_count": 12,
